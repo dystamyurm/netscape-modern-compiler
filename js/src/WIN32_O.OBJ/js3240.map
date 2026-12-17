@@ -1,0 +1,2314 @@
+ js3240
+
+ Timestamp is 6b22b349 (Wed Dec 16 17:50:33 2026)
+
+ Preferred load address is 10000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 0002b351H .text$mn                CODE
+ 0002:00000000 00000164H .idata$5                DATA
+ 0002:00000164 00000008H .00cfg                  DATA
+ 0002:0000016c 00000004H .CRT$XCA                DATA
+ 0002:00000170 00000004H .CRT$XCZ                DATA
+ 0002:00000174 00000004H .CRT$XIA                DATA
+ 0002:00000178 00000004H .CRT$XIZ                DATA
+ 0002:0000017c 00000004H .CRT$XPA                DATA
+ 0002:00000180 00000004H .CRT$XPZ                DATA
+ 0002:00000184 00000004H .CRT$XTA                DATA
+ 0002:00000188 00000008H .CRT$XTZ                DATA
+ 0002:0000018c 00000000H .gfids$y                DATA
+ 0002:00000190 00004830H .rdata                  DATA
+ 0002:000049c0 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:000049c0 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:000049c0 00000004H .rdata$sxdata           DATA
+ 0002:000049c4 00000064H .rdata$voltmd           DATA
+ 0002:00004a28 00000240H .rdata$zzzdbg           DATA
+ 0002:00004c68 00000004H .rtc$IAA                DATA
+ 0002:00004c6c 00000004H .rtc$IZZ                DATA
+ 0002:00004c70 00000004H .rtc$TAA                DATA
+ 0002:00004c74 00000004H .rtc$TZZ                DATA
+ 0002:00004c78 00000088H .xdata$x                DATA
+ 0002:00004d00 00001c60H .edata                  DATA
+ 0002:00006960 000000dcH .idata$2                DATA
+ 0002:00006a3c 00000014H .idata$3                DATA
+ 0002:00006a50 00000164H .idata$4                DATA
+ 0002:00006bb4 000005c2H .idata$6                DATA
+ 0003:00000000 00001f28H .data                   DATA
+ 0003:00001f28 0000008cH .bss                    DATA
+ 0004:00000000 00000060H .rsrc$01                DATA
+ 0004:00000060 00000370H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___AbsoluteZero            00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table  00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table_size 00000000     <absolute>
+ 0000:00000000       ___arm64x_native_entrypoint 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata_count 00000000     <absolute>
+ 0000:00000000       ___dynamic_value_reloc_table 00000000     <absolute>
+ 0000:00000000       ___enclave_config          00000000     <absolute>
+ 0000:00000000       ___guard_check_icall_a64n_fptr 00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_count     00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_table     00000000     <absolute>
+ 0000:00000000       ___guard_fids_count        00000000     <absolute>
+ 0000:00000000       ___guard_fids_table        00000000     <absolute>
+ 0000:00000000       ___guard_iat_count         00000000     <absolute>
+ 0000:00000000       ___guard_iat_table         00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_count     00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_table     00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat    00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map         00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map_count   00000000     <absolute>
+ 0000:00000000       ___hybrid_image_info_bitfield 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points_count 00000000     <absolute>
+ 0000:00000001       ___safe_se_handler_count   00000001     <absolute>
+ 0000:00000100       ___guard_flags             00000100     <absolute>
+ 0000:00000000       ___ImageBase               10000000     <linker-defined>
+ 0001:00000128       _DllMain@12                10001128 f   jsapi.obj
+ 0001:0000012e       _JS_AddNamedRoot           1000112e f   jsapi.obj
+ 0001:00000133       _JS_AddRoot                10001133 f   jsapi.obj
+ 0001:00000146       _JS_AliasElement           10001146 f   jsapi.obj
+ 0001:0000020e       _JS_AliasProperty          1000120e f   jsapi.obj
+ 0001:000002f0       _JS_CallFunction           100012f0 f   jsapi.obj
+ 0001:00000312       _JS_CallFunctionName       10001312 f   jsapi.obj
+ 0001:0000034d       _JS_CallFunctionValue      1000134d f   jsapi.obj
+ 0001:00000356       _JS_CheckAccess            10001356 f   jsapi.obj
+ 0001:00000380       @_guard_check_icall_nop@4  10001380 f   MSVCRT:guard_support.obj
+ 0001:00000380       _JS_ClearPendingException  10001380 f   jsapi.obj
+ 0001:00000380       _JS_FinalizeStub           10001380 f   jsapi.obj
+ 0001:00000380       _JS_Lock                   10001380 f   jsapi.obj
+ 0001:00000380       _JS_SetPendingException    10001380 f   jsapi.obj
+ 0001:00000380       _JS_Unlock                 10001380 f   jsapi.obj
+ 0001:00000383       _JS_ClearRegExpRoots       10001383 f   jsapi.obj
+ 0001:00000392       _JS_ClearRegExpStatics     10001392 f   jsapi.obj
+ 0001:00000407       _JS_ClearScope             10001407 f   jsapi.obj
+ 0001:0000043d       _JS_CloneFunctionObject    1000143d f   jsapi.obj
+ 0001:00000496       _JS_CompareStrings         10001496 f   jsapi.obj
+ 0001:0000049b       _JS_CompileFunction        1000149b f   jsapi.obj
+ 0001:000004e7       _JS_CompileFunctionForPrincipals 100014e7 f   jsapi.obj
+ 0001:00000536       _JS_CompileScript          10001536 f   jsapi.obj
+ 0001:00000579       _JS_CompileScriptForPrincipals 10001579 f   jsapi.obj
+ 0001:000005bf       _JS_CompileUCFunction      100015bf f   jsapi.obj
+ 0001:000005e9       _JS_CompileUCFunctionForPrincipals 100015e9 f   jsapi.obj
+ 0001:0000078c       _JS_CompileUCScript        1000178c f   jsapi.obj
+ 0001:000007ad       _JS_CompileUCScriptForPrincipals 100017ad f   jsapi.obj
+ 0001:000007e9       _JS_ConstructObject        100017e9 f   jsapi.obj
+ 0001:000007ee       _JS_ContextIterator        100017ee f   jsapi.obj
+ 0001:000007f3       _JS_ConvertArguments       100017f3 f   jsapi.obj
+ 0001:00000aa7       _JS_ConvertStub            10001aa7 f   jsapi.obj
+ 0001:00000ac3       _JS_ConvertValue           10001ac3 f   jsapi.obj
+ 0001:00000c01       _JS_DecompileFunction      10001c01 f   jsapi.obj
+ 0001:00000c52       _JS_DecompileFunctionBody  10001c52 f   jsapi.obj
+ 0001:00000c75       _JS_DecompileScript        10001c75 f   jsapi.obj
+ 0001:00000cbc       _JS_DefineConstDoubles     10001cbc f   jsapi.obj
+ 0001:00000d24       _JS_DefineElement          10001d24 f   jsapi.obj
+ 0001:00000d52       _JS_DefineFunction         10001d52 f   jsapi.obj
+ 0001:00000d8f       _JS_DefineFunctions        10001d8f f   jsapi.obj
+ 0001:00000dd2       _JS_DefineObject           10001dd2 f   jsapi.obj
+ 0001:00000e1b       _JS_DefineProperties       10001e1b f   jsapi.obj
+ 0001:00000ea1       _JS_DefineProperty         10001ea1 f   jsapi.obj
+ 0001:00000ec5       _JS_DefinePropertyWithTinyId 10001ec5 f   jsapi.obj
+ 0001:00000f34       _JS_DefineUCProperty       10001f34 f   jsapi.obj
+ 0001:00000f5b       _JS_DefineUCPropertyWithTinyId 10001f5b f   jsapi.obj
+ 0001:00000fcd       _JS_DeleteElement          10001fcd f   jsapi.obj
+ 0001:00000fe8       _JS_DeleteElement2         10001fe8 f   jsapi.obj
+ 0001:0000100b       _JS_DeleteProperty         1000200b f   jsapi.obj
+ 0001:00001026       _JS_DeleteProperty2        10002026 f   jsapi.obj
+ 0001:00001061       _JS_DeleteUCProperty2      10002061 f   jsapi.obj
+ 0001:000010a4       _JS_DestroyContext         100020a4 f   jsapi.obj
+ 0001:000010a9       _JS_DestroyIdArray         100020a9 f   jsapi.obj
+ 0001:000010a9       _JS_free                   100020a9 f   jsapi.obj
+ 0001:000010bc       _JS_DestroyScript          100020bc f   jsapi.obj
+ 0001:000010c1       _JS_Enumerate              100020c1 f   jsapi.obj
+ 0001:0000117a       _JS_EnumerateStub          1000217a f   jsapi.obj
+ 0001:0000117a       _JS_PropertyStub           1000217a f   jsapi.obj
+ 0001:0000117a       _JS_ResolveStub            1000217a f   jsapi.obj
+ 0001:0000117a       _js_InitStringGlobals      1000217a f   jsstr.obj
+ 0001:0000117e       _JS_EvaluateScript         1000217e f   jsapi.obj
+ 0001:000011c4       _JS_EvaluateScriptForPrincipals 100021c4 f   jsapi.obj
+ 0001:0000120d       _JS_EvaluateUCScript       1000220d f   jsapi.obj
+ 0001:00001231       _JS_EvaluateUCScriptForPrincipals 10002231 f   jsapi.obj
+ 0001:00001281       _JS_ExecuteScript          10002281 f   jsapi.obj
+ 0001:0000129f       _JS_Finish                 1000229f f   jsapi.obj
+ 0001:000012af       _JS_GC                     100022af f   jsapi.obj
+ 0001:000012e1       _JS_GetArrayLength         100022e1 f   jsapi.obj
+ 0001:000012e6       _JS_GetClass               100022e6 f   jsapi.obj
+ 0001:000012f4       _JS_GetConstructor         100022f4 f   jsapi.obj
+ 0001:0000135f       _JS_GetContextPrivate      1000235f f   jsapi.obj
+ 0001:0000136a       _JS_GetElement             1000236a f   jsapi.obj
+ 0001:0000138d       _JS_GetEmptyStringValue    1000238d f   jsapi.obj
+ 0001:0000139e       _JS_GetFunctionName        1000239e f   jsapi.obj
+ 0001:000013bd       _JS_GetFunctionObject      100023bd f   jsapi.obj
+ 0001:000013bd       _JS_GetStringChars         100023bd f   jsapi.obj
+ 0001:000013c5       _JS_GetGlobalObject        100023c5 f   jsapi.obj
+ 0001:000013cd       _JS_GetInstancePrivate     100023cd f   jsapi.obj
+ 0001:000013f9       _JS_GetNaNValue            100023f9 f   jsapi.obj
+ 0001:0000140a       _JS_GetNegativeInfinityValue 1000240a f   jsapi.obj
+ 0001:0000141b       _JS_GetParent              1000241b f   jsapi.obj
+ 0001:00001440       _JS_GetPendingException    10002440 f   jsapi.obj
+ 0001:00001440       _JS_IsExceptionPending     10002440 f   jsapi.obj
+ 0001:00001440       ___scrt_stub_for_is_c_termination_complete 10002440 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001440       __is_c_termination_complete 10002440 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001443       _JS_GetPositiveInfinityValue 10002443 f   jsapi.obj
+ 0001:00001454       _JS_GetPrivate             10002454 f   jsapi.obj
+ 0001:00001474       _JS_GetProperty            10002474 f   jsapi.obj
+ 0001:000014af       _JS_GetPropertyAttributes  100024af f   jsapi.obj
+ 0001:0000156b       _JS_GetPrototype           1000256b f   jsapi.obj
+ 0001:00001581       _JS_GetRuntime             10002581 f   jsapi.obj
+ 0001:00001589       _JS_GetScopeChain          10002589 f   jsapi.obj
+ 0001:0000159b       _JS_GetStringBytes         1000259b f   jsapi.obj
+ 0001:000015b2       _JS_GetStringLength        100025b2 f   jsapi.obj
+ 0001:000015b9       _JS_GetTypeName            100025b9 f   jsapi.obj
+ 0001:000015cd       _JS_GetUCProperty          100025cd f   jsapi.obj
+ 0001:00001610       _JS_GetVersion             10002610 f   jsapi.obj
+ 0001:00001618       _JS_HasArrayLength         10002618 f   jsapi.obj
+ 0001:0000161d       _JS_IdToValue              1000261d f   jsapi.obj
+ 0001:00001631       _JS_Init                   10002631 f   jsapi.obj
+ 0001:000016ad       _JS_InitClass              100026ad f   jsapi.obj
+ 0001:0000181e       _JS_InitStandardClasses    1000281e f   jsapi.obj
+ 0001:00001915       _JS_InstanceOf             10002915 f   jsapi.obj
+ 0001:0000197a       _JS_InternString           1000297a f   jsapi.obj
+ 0001:000019a3       _JS_InternUCString         100029a3 f   jsapi.obj
+ 0001:000019be       _JS_InternUCStringN        100029be f   jsapi.obj
+ 0001:000019e0       _JS_IsArrayObject          100029e0 f   jsapi.obj
+ 0001:000019f8       _JS_IsAssigning            100029f8 f   jsapi.obj
+ 0001:00001a20       _JS_IsConstructing         10002a20 f   jsapi.obj
+ 0001:00001a38       _JS_IsRunning              10002a38 f   jsapi.obj
+ 0001:00001a45       _JS_LockGCThing            10002a45 f   jsapi.obj
+ 0001:00001a6f       _JS_LookupElement          10002a6f f   jsapi.obj
+ 0001:00001abc       _JS_LookupProperty         10002abc f   jsapi.obj
+ 0001:00001aff       _JS_LookupUCProperty       10002aff f   jsapi.obj
+ 0001:00001b6a       _JS_MaybeGC                10002b6a f   jsapi.obj
+ 0001:00001b93       _JS_NewArrayObject         10002b93 f   jsapi.obj
+ 0001:00001b98       _JS_NewContext             10002b98 f   jsapi.obj
+ 0001:00001b9d       _JS_NewDouble              10002b9d f   jsapi.obj
+ 0001:00001bb7       _JS_NewDoubleValue         10002bb7 f   jsapi.obj
+ 0001:00001bd5       _JS_NewFunction            10002bd5 f   jsapi.obj
+ 0001:00001c14       _JS_NewNumberValue         10002c14 f   jsapi.obj
+ 0001:00001c32       _JS_NewObject              10002c32 f   jsapi.obj
+ 0001:00001c37       _JS_NewRegExpObject        10002c37 f   jsapi.obj
+ 0001:00001c74       _JS_NewScriptObject        10002c74 f   jsapi.obj
+ 0001:00001cab       _JS_NewString              10002cab f   jsapi.obj
+ 0001:00001d10       _JS_NewStringCopyN         10002d10 f   jsapi.obj
+ 0001:00001d51       _JS_NewStringCopyZ         10002d51 f   jsapi.obj
+ 0001:00001da9       _JS_NewUCRegExpObject      10002da9 f   jsapi.obj
+ 0001:00001dae       _JS_NewUCString            10002dae f   jsapi.obj
+ 0001:00001dc5       _JS_NewUCStringCopyN       10002dc5 f   jsapi.obj
+ 0001:00001ddc       _JS_NewUCStringCopyZ       10002ddc f   jsapi.obj
+ 0001:00001e04       _JS_RemoveRoot             10002e04 f   jsapi.obj
+ 0001:00001e09       _JS_ReportError            10002e09 f   jsapi.obj
+ 0001:00001e1f       _JS_ReportOutOfMemory      10002e1f f   jsapi.obj
+ 0001:00001e30       _JS_SetArrayLength         10002e30 f   jsapi.obj
+ 0001:00001e35       _JS_SetBranchCallback      10002e35 f   jsapi.obj
+ 0001:00001e4a       _JS_SetContextPrivate      10002e4a f   jsapi.obj
+ 0001:00001e59       _JS_SetElement             10002e59 f   jsapi.obj
+ 0001:00001e7c       _JS_SetErrorReporter       10002e7c f   jsapi.obj
+ 0001:00001e91       _JS_SetGCCallback          10002e91 f   jsapi.obj
+ 0001:00001ea3       _JS_SetGlobalObject        10002ea3 f   jsapi.obj
+ 0001:00001eaf       _JS_SetParent              10002eaf f   jsapi.obj
+ 0001:00001ec1       _JS_SetPrivate             10002ec1 f   jsapi.obj
+ 0001:00001ed5       _JS_SetProperty            10002ed5 f   jsapi.obj
+ 0001:00001f10       _JS_SetPropertyAttributes  10002f10 f   jsapi.obj
+ 0001:00001fcd       _JS_SetPrototype           10002fcd f   jsapi.obj
+ 0001:00001fde       _JS_SetRegExpInput         10002fde f   jsapi.obj
+ 0001:00001ff7       _JS_SetUCProperty          10002ff7 f   jsapi.obj
+ 0001:0000203a       _JS_SetVersion             1000303a f   jsapi.obj
+ 0001:00002071       _JS_ShutDown               10003071 f   jsapi.obj
+ 0001:00002076       _JS_TypeOfValue            10003076 f   jsapi.obj
+ 0001:000020fe       _JS_UnlockGCThing          100030fe f   jsapi.obj
+ 0001:00002128       _JS_ValueToBoolean         10003128 f   jsapi.obj
+ 0001:0000212d       _JS_ValueToConstructor     1000312d f   jsapi.obj
+ 0001:00002141       _JS_ValueToECMAInt32       10003141 f   jsapi.obj
+ 0001:00002146       _JS_ValueToECMAUint32      10003146 f   jsapi.obj
+ 0001:0000214b       _JS_ValueToFunction        1000314b f   jsapi.obj
+ 0001:0000215f       _JS_ValueToId              1000315f f   jsapi.obj
+ 0001:0000218d       _JS_ValueToInt32           1000318d f   jsapi.obj
+ 0001:00002192       _JS_ValueToNumber          10003192 f   jsapi.obj
+ 0001:00002197       _JS_ValueToObject          10003197 f   jsapi.obj
+ 0001:0000219c       _JS_ValueToString          1000319c f   jsapi.obj
+ 0001:000021a1       _JS_ValueToUint16          100031a1 f   jsapi.obj
+ 0001:000021a6       _JS_malloc                 100031a6 f   jsapi.obj
+ 0001:000021cc       _JS_realloc                100031cc f   jsapi.obj
+ 0001:000021f7       _JS_strdup                 100031f7 f   jsapi.obj
+ 0001:000022a6       _PRMJ_DSTOffset            100032a6 f   prmjtime.obj
+ 0001:0000235a       _PRMJ_FormatTime           1000335a f   prmjtime.obj
+ 0001:000023e2       _PRMJ_LocalGMTDifference   100033e2 f   prmjtime.obj
+ 0001:0000242e       _PRMJ_Now                  1000342e f   prmjtime.obj
+ 0001:00002483       _PRMJ_ToExtendedTime       10003483 f   prmjtime.obj
+ 0001:00003c77       _js_GetLengthProperty      10004c77 f   jsarray.obj
+ 0001:00003ccb       _js_HasLengthProperty      10004ccb f   jsarray.obj
+ 0001:00003d20       _js_InitArrayClass         10004d20 f   jsarray.obj
+ 0001:00003d6b       _js_NewArrayObject         10004d6b f   jsarray.obj
+ 0001:00003dad       _js_SetLengthProperty      10004dad f   jsarray.obj
+ 0001:00003de9       _js_qsort                  10004de9 f   jsarray.obj
+ 0001:0000412b       _js_Atomize                1000512b f   jsatom.obj
+ 0001:000041ac       _js_AtomizeBoolean         100051ac f   jsatom.obj
+ 0001:000041c9       _js_AtomizeChars           100051c9 f   jsatom.obj
+ 0001:0000420f       _js_AtomizeDouble          1000520f f   jsatom.obj
+ 0001:0000430a       _js_AtomizeInt             1000530a f   jsatom.obj
+ 0001:00004326       _js_AtomizeObject          10005326 f   jsatom.obj
+ 0001:00004343       _js_AtomizeString          10005343 f   jsatom.obj
+ 0001:000043e1       _js_AtomizeValue           100053e1 f   jsatom.obj
+ 0001:00004474       _js_FreeAtomMap            10005474 f   jsatom.obj
+ 0001:00004496       _js_FreeAtomState          10005496 f   jsatom.obj
+ 0001:000044ba       _js_GetAtom                100054ba f   jsatom.obj
+ 0001:000044e6       _js_IndexAtom              100054e6 f   jsatom.obj
+ 0001:0000456a       _js_InitAtomMap            1000556a f   jsatom.obj
+ 0001:000045ea       _js_InitAtomState          100055ea f   jsatom.obj
+ 0001:000049b7       _js_MarkAtomState          100059b7 f   jsatom.obj
+ 0001:000049e0       _js_SweepAtomState         100059e0 f   jsatom.obj
+ 0001:000049f7       _js_UnpinPinnedAtoms       100059f7 f   jsatom.obj
+ 0001:00004a0e       _js_ValueToStringAtom      10005a0e f   jsatom.obj
+ 0001:00004ce4       _js_BooleanToObject        10005ce4 f   jsbool.obj
+ 0001:00004d13       _js_BooleanToString        10005d13 f   jsbool.obj
+ 0001:00004d31       _js_InitBooleanClass       10005d31 f   jsbool.obj
+ 0001:00004d6c       _js_ValueToBoolean         10005d6c f   jsbool.obj
+ 0001:00004e67       _js_ContextIterator        10005e67 f   jscntxt.obj
+ 0001:00004e8d       _js_DestroyContext         10005e8d f   jscntxt.obj
+ 0001:00004f89       _js_NewContext             10005f89 f   jscntxt.obj
+ 0001:0000506a       _js_ReportErrorAgain       1000606a f   jscntxt.obj
+ 0001:000050b5       _js_ReportErrorVA          100060b5 f   jscntxt.obj
+ 0001:0000511f       _js_ReportIsNotDefined     1000611f f   jscntxt.obj
+ 0001:00005135       _js_SetInterpreterHooks    10006135 f   jscntxt.obj
+ 0001:00007f2d       _js_DateGetDate            10008f2d f   jsdate.obj
+ 0001:00007f78       _js_DateGetHours           10008f78 f   jsdate.obj
+ 0001:00007fc3       _js_DateGetMinutes         10008fc3 f   jsdate.obj
+ 0001:0000800e       _js_DateGetMonth           1000900e f   jsdate.obj
+ 0001:00008059       _js_DateGetSeconds         10009059 f   jsdate.obj
+ 0001:00008083       _js_DateGetYear            10009083 f   jsdate.obj
+ 0001:000080ce       _js_DateSetDate            100090ce f   jsdate.obj
+ 0001:00008246       _js_DateSetHours           10009246 f   jsdate.obj
+ 0001:000083be       _js_DateSetMinutes         100093be f   jsdate.obj
+ 0001:00008536       _js_DateSetMonth           10009536 f   jsdate.obj
+ 0001:000086ae       _js_DateSetSeconds         100096ae f   jsdate.obj
+ 0001:00008826       _js_DateSetYear            10009826 f   jsdate.obj
+ 0001:000089a1       _js_InitDateClass          100099a1 f   jsdate.obj
+ 0001:00008a1f       _js_NewDateObject          10009a1f f   jsdate.obj
+ 0001:00008e03       _JS_ClearAllTraps          10009e03 f   jsdbgapi.obj
+ 0001:00008e2e       _JS_ClearAllWatchPoints    10009e2e f   jsdbgapi.obj
+ 0001:00008e59       _JS_ClearInterrupt         10009e59 f   jsdbgapi.obj
+ 0001:00008e93       _JS_ClearScriptTraps       10009e93 f   jsdbgapi.obj
+ 0001:00008ec9       _JS_ClearTrap              10009ec9 f   jsdbgapi.obj
+ 0001:00008f19       _JS_ClearWatchPoint        10009f19 f   jsdbgapi.obj
+ 0001:00008f86       _JS_ClearWatchPointsForObject 10009f86 f   jsdbgapi.obj
+ 0001:00008fbc       _JS_EvaluateInStackFrame   10009fbc f   jsdbgapi.obj
+ 0001:0000901c       _JS_FrameIterator          1000a01c f   jsdbgapi.obj
+ 0001:00009035       _JS_GetFrameAnnotation     1000a035 f   jsdbgapi.obj
+ 0001:00009065       _JS_GetFrameFunction       1000a065 f   jsdbgapi.obj
+ 0001:0000906d       _JS_GetFrameObject         1000a06d f   jsdbgapi.obj
+ 0001:00009075       _JS_GetFramePC             1000a075 f   jsdbgapi.obj
+ 0001:0000907d       _JS_GetFramePrincipalArray 1000a07d f   jsdbgapi.obj
+ 0001:0000909d       _JS_GetFrameScript         1000a09d f   jsdbgapi.obj
+ 0001:000090a5       _JS_GetFrameThis           1000a0a5 f   jsdbgapi.obj
+ 0001:000090a5       _JS_GetScriptFilename      1000a0a5 f   jsdbgapi.obj
+ 0001:000090ad       _JS_GetFunctionScript      1000a0ad f   jsdbgapi.obj
+ 0001:000090b5       _JS_GetPropertyDesc        1000a0b5 f   jsdbgapi.obj
+ 0001:00009151       _JS_GetPropertyDescArray   1000a151 f   jsdbgapi.obj
+ 0001:00009253       _JS_GetScriptBaseLineNumber 1000a253 f   jsdbgapi.obj
+ 0001:0000925b       _JS_GetScriptLineExtent    1000a25b f   jsdbgapi.obj
+ 0001:00009266       _JS_GetScriptPrincipals    1000a266 f   jsdbgapi.obj
+ 0001:0000926e       _JS_GetTrapOpcode          1000a26e f   jsdbgapi.obj
+ 0001:00009291       _JS_HandleTrap             1000a291 f   jsdbgapi.obj
+ 0001:000092d7       _JS_IsNativeFrame          1000a2d7 f   jsdbgapi.obj
+ 0001:000092ef       _JS_LineNumberToPC         1000a2ef f   jsdbgapi.obj
+ 0001:000092ff       _JS_PCToLineNumber         1000a2ff f   jsdbgapi.obj
+ 0001:0000930f       _JS_PropertyIterator       1000a30f f   jsdbgapi.obj
+ 0001:0000932a       _JS_PutPropertyDescArray   1000a32a f   jsdbgapi.obj
+ 0001:00009390       _JS_SetDestroyScriptHookProc 1000a390 f   jsdbgapi.obj
+ 0001:000093a9       _JS_SetFrameAnnotation     1000a3a9 f   jsdbgapi.obj
+ 0001:000093b5       _JS_SetInterrupt           1000a3b5 f   jsdbgapi.obj
+ 0001:000093d1       _JS_SetNewScriptHookProc   1000a3d1 f   jsdbgapi.obj
+ 0001:000093ea       _JS_SetTrap                1000a3ea f   jsdbgapi.obj
+ 0001:0000948f       _JS_SetWatchPoint          1000a48f f   jsdbgapi.obj
+ 0001:00009703       _js_FindWatchPoint         1000a703 f   jsdbgapi.obj
+ 0001:00009720       _js_watch_set              1000a720 f   jsdbgapi.obj
+ 0001:00009e0c       _js_AllocTryNotes          1000ae0c f   jsemit.obj
+ 0001:00009e61       _js_Emit1                  1000ae61 f   jsemit.obj
+ 0001:00009e9e       _js_Emit3                  1000ae9e f   jsemit.obj
+ 0001:00009eee       _js_EmitBreak              1000aeee f   jsemit.obj
+ 0001:00009f0e       _js_EmitContinue           1000af0e f   jsemit.obj
+ 0001:00009f2e       _js_EmitFunctionBody       1000af2e f   jsemit.obj
+ 0001:00009f7d       _js_EmitN                  1000af7d f   jsemit.obj
+ 0001:00009fbf       _js_EmitTree               1000afbf f   jsemit.obj
+ 0001:0000ba23       _js_FinishTakingSrcNotes   1000ca23 f   jsemit.obj
+ 0001:0000ba66       _js_FinishTakingTryNotes   1000ca66 f   jsemit.obj
+ 0001:0000badc       _js_GetSrcNoteOffset       1000cadc f   jsemit.obj
+ 0001:0000bb0b       _js_InitCodeGenerator      1000cb0b f   jsemit.obj
+ 0001:0000bbbb       _js_NewSrcNote             1000cbbb f   jsemit.obj
+ 0001:0000bc54       _js_NewSrcNote2            1000cc54 f   jsemit.obj
+ 0001:0000bc90       _js_NewTryNote             1000cc90 f   jsemit.obj
+ 0001:0000bcb8       _js_PopStatement           1000ccb8 f   jsemit.obj
+ 0001:0000bcc6       _js_PopStatementCG         1000ccc6 f   jsemit.obj
+ 0001:0000bd13       _js_PushStatement          1000cd13 f   jsemit.obj
+ 0001:0000bd42       _js_ResetCodeGenerator     1000cd42 f   jsemit.obj
+ 0001:0000bde1       _js_SetJumpOffset          1000cde1 f   jsemit.obj
+ 0001:0000be17       _js_SetSrcNoteOffset       1000ce17 f   jsemit.obj
+ 0001:0000bebd       _js_SrcNoteLength          1000cebd f   jsemit.obj
+ 0001:0000d467       _js_DefineFunction         1000e467 f   jsfun.obj
+ 0001:0000d4bb       _js_GetArgsObject          1000e4bb f   jsfun.obj
+ 0001:0000d506       _js_GetCallObject          1000e506 f   jsfun.obj
+ 0001:0000d5a7       _js_InitArgsCallClosureClasses 1000e5a7 f   jsfun.obj
+ 0001:0000d626       _js_InitFunctionClass      1000e626 f   jsfun.obj
+ 0001:0000d6b3       _js_IsIdentifier           1000e6b3 f   jsfun.obj
+ 0001:0000d725       _js_LinkFunctionObject     1000e725 f   jsfun.obj
+ 0001:0000d752       _js_NewFunction            1000e752 f   jsfun.obj
+ 0001:0000d7e8       _js_PutArgsObject          1000e7e8 f   jsfun.obj
+ 0001:0000d8ac       _js_PutCallObject          1000e8ac f   jsfun.obj
+ 0001:0000d91c       _js_ReportIsNotFunction    1000e91c f   jsfun.obj
+ 0001:0000d983       _js_ValueToFunction        1000e983 f   jsfun.obj
+ 0001:0000dc33       _js_AddRoot                1000ec33 f   jsgc.obj
+ 0001:0000dc66       _js_AllocGCThing           1000ec66 f   jsgc.obj
+ 0001:0000dd7b       _js_FinishGC               1000ed7b f   jsgc.obj
+ 0001:0000ddaf       _js_ForceGC                1000edaf f   jsgc.obj
+ 0001:0000ddd4       _js_GC                     1000edd4 f   jsgc.obj
+ 0001:0000e243       _js_InitGC                 1000f243 f   jsgc.obj
+ 0001:0000e2cd       _js_LockGCThing            1000f2cd f   jsgc.obj
+ 0001:0000e300       _js_RemoveRoot             1000f300 f   jsgc.obj
+ 0001:0000e319       _js_UnlockGCThing          1000f319 f   jsgc.obj
+ 0001:0000e6be       _js_AllocStack             1000f6be f   jsinterp.obj
+ 0001:0000e739       _js_CallFunctionValue      1000f739 f   jsinterp.obj
+ 0001:0000e800       _js_Execute                1000f800 f   jsinterp.obj
+ 0001:0000e8b6       _js_FlushPropertyCache     1000f8b6 f   jsinterp.obj
+ 0001:0000e8ee       _js_FlushPropertyCacheByProp 1000f8ee f   jsinterp.obj
+ 0001:0000e93d       _js_FreeStack              1000f93d f   jsinterp.obj
+ 0001:0000e975       _js_GetArgument            1000f975 f   jsinterp.obj
+ 0001:0000e9be       _js_GetLocalVariable       1000f9be f   jsinterp.obj
+ 0001:0000ea0c       _js_Interpret              1000fa0c f   jsinterp.obj
+ 0001:00014e7c       _js_Invoke                 10015e7c f   jsinterp.obj
+ 0001:0001535d       _js_SetArgument            1001635d f   jsinterp.obj
+ 0001:000153a4       _js_SetLocalVariable       100163a4 f   jsinterp.obj
+ 0001:00015a35       _js_InitMathClass          10016a35 f   jsmath.obj
+ 0001:00016256       _js_DoubleToECMAInt32      10017256 f   jsnum.obj
+ 0001:000162df       _js_DoubleToECMAUint32     100172df f   jsnum.obj
+ 0001:000163a3       _js_DoubleToInteger        100173a3 f   jsnum.obj
+ 0001:0001642e       _js_FinalizeDouble         1001742e f   jsnum.obj
+ 0001:0001643f       _js_InitNumberClass        1001743f f   jsnum.obj
+ 0001:00016615       _js_NewDouble              10017615 f   jsnum.obj
+ 0001:00016632       _js_NewDoubleValue         10017632 f   jsnum.obj
+ 0001:0001665f       _js_NewNumberValue         1001765f f   jsnum.obj
+ 0001:000166e0       _js_NumberToObject         100176e0 f   jsnum.obj
+ 0001:00016736       _js_NumberToString         10017736 f   jsnum.obj
+ 0001:000167d6       _js_ValueToECMAInt32       100177d6 f   jsnum.obj
+ 0001:0001680f       _js_ValueToECMAUint32      1001780f f   jsnum.obj
+ 0001:00016848       _js_ValueToInt32           10017848 f   jsnum.obj
+ 0001:000168f6       _js_ValueToNumber          100178f6 f   jsnum.obj
+ 0001:000169f0       _js_ValueToUint16          100179f0 f   jsnum.obj
+ 0001:00016b04       _js_strtod                 10017b04 f   jsnum.obj
+ 0001:00016b9c       _js_strtol                 10017b9c f   jsnum.obj
+ 0001:00016c3d       _js_obj_toSource           10017c3d f   jsobj.obj
+ 0001:00016fb2       _js_obj_toString           10017fb2 f   jsobj.obj
+ 0001:00017076       _js_NewObjectMap           10018076 f   jsobj.obj
+ 0001:0001707f       _js_DestroyObjectMap       1001807f f   jsobj.obj
+ 0001:00017084       _js_DefineProperty         10018084 f   jsobj.obj
+ 0001:00017249       _js_LookupProperty         10018249 f   jsobj.obj
+ 0001:00017424       _js_GetProperty            10018424 f   jsobj.obj
+ 0001:00017612       _js_SetProperty            10018612 f   jsobj.obj
+ 0001:00017a5b       _js_GetAttributes          10018a5b f   jsobj.obj
+ 0001:00017b00       _js_SetAttributes          10018b00 f   jsobj.obj
+ 0001:00017ba6       _js_DeleteProperty         10018ba6 f   jsobj.obj
+ 0001:00017e45       _js_DefaultValue           10018e45 f   jsobj.obj
+ 0001:00017ff4       _js_Enumerate              10018ff4 f   jsobj.obj
+ 0001:00018149       _js_CheckAccess            10019149 f   jsobj.obj
+ 0001:0001823e       _js_Call                   1001923e f   jsobj.obj
+ 0001:00018281       _js_Construct              10019281 f   jsobj.obj
+ 0001:000182c5       _js_HasInstance            100192c5 f   jsobj.obj
+ 0001:00018b04       _js_AllocSlot              10019b04 f   jsobj.obj
+ 0001:00018b6c       _js_ConstructObject        10019b6c f   jsobj.obj
+ 0001:00018c26       _js_DropObjectMap          10019c26 f   jsobj.obj
+ 0001:00018c5d       _js_EnterSharpObject       10019c5d f   jsobj.obj
+ 0001:00018e17       _js_FinalizeObject         10019e17 f   jsobj.obj
+ 0001:00018e67       _js_FindProperty           10019e67 f   jsobj.obj
+ 0001:0001900f       _js_FindVariable           1001a00f f   jsobj.obj
+ 0001:00019074       _js_FindVariableScope      1001a074 f   jsobj.obj
+ 0001:00019106       _js_FreeSlot               1001a106 f   jsobj.obj
+ 0001:00019163       _js_GetClassPrototype      1001a163 f   jsobj.obj
+ 0001:000191e0       _js_HoldObjectMap          1001a1e0 f   jsobj.obj
+ 0001:000191e7       _js_InitObjectClass        1001a1e7 f   jsobj.obj
+ 0001:0001923c       _js_InitObjectMap          1001a23c f   jsobj.obj
+ 0001:00019265       _js_LeaveSharpObject       1001a265 f   jsobj.obj
+ 0001:000192b6       _js_NewIdArray             1001a2b6 f   jsobj.obj
+ 0001:000192d6       _js_NewObject              1001a2d6 f   jsobj.obj
+ 0001:0001942d       _js_SetClassPrototype      1001a42d f   jsobj.obj
+ 0001:00019481       _js_TryMethod              1001a481 f   jsobj.obj
+ 0001:000194e0       _js_TryValueOf             1001a4e0 f   jsobj.obj
+ 0001:00019513       _js_ValueToNonNullObject   1001a513 f   jsobj.obj
+ 0001:00019565       _js_ValueToObject          1001a565 f   jsobj.obj
+ 0001:0001961a       _js_XDRObject              1001a61a f   jsobj.obj
+ 0001:0001bee8       _js_DecompileCode          1001cee8 f   jsopcode.obj
+ 0001:0001c015       _js_DecompileFunction      1001d015 f   jsopcode.obj
+ 0001:0001c187       _js_DecompileScript        1001d187 f   jsopcode.obj
+ 0001:0001c19e       _js_DecompileValueGenerator 1001d19e f   jsopcode.obj
+ 0001:0001c429       _js_DestroyPrinter         1001d429 f   jsopcode.obj
+ 0001:0001c444       _js_GetPrinterOutput       1001d444 f   jsopcode.obj
+ 0001:0001c491       _js_NewPrinter             1001d491 f   jsopcode.obj
+ 0001:0001c51a       _js_QuoteString            1001d51a f   jsopcode.obj
+ 0001:0001c59a       _js_printf                 1001d59a f   jsopcode.obj
+ 0001:0001c619       _js_puts                   1001d619 f   jsopcode.obj
+ 0001:0001ef23       _js_FoldConstants          1001ff23 f   jsparse.obj
+ 0001:0001f4af       _js_Parse                  100204af f   jsparse.obj
+ 0001:0001f5f1       _js_ParseFunctionBody      100205f1 f   jsparse.obj
+ 0001:000239ce       _js_DestroyRegExp          100249ce f   jsregexp.obj
+ 0001:000239ed       _js_ExecuteRegExp          100249ed f   jsregexp.obj
+ 0001:00023de5       _js_FreeRegExpStatics      10024de5 f   jsregexp.obj
+ 0001:00023e13       _js_InitRegExpClass        10024e13 f   jsregexp.obj
+ 0001:00023f10       _js_InitRegExpStatics      10024f10 f   jsregexp.obj
+ 0001:00023f31       _js_NewRegExp              10024f31 f   jsregexp.obj
+ 0001:00024070       _js_NewRegExpObject        10025070 f   jsregexp.obj
+ 0001:000240db       _js_NewRegExpOpt           100250db f   jsregexp.obj
+ 0001:0002453a       ___local_stdio_printf_options 1002553a f i jsscan.obj
+ 0001:00024540       __vfprintf_l               10025540 f i jsscan.obj
+ 0001:00024564       _fprintf                   10025564 f i jsscan.obj
+ 0001:0002457c       _js_CloseTokenStream       1002557c f   jsscan.obj
+ 0001:0002459e       _js_GetToken               1002559e f   jsscan.obj
+ 0001:00025583       _js_InitScanner            10026583 f   jsscan.obj
+ 0001:000255f1       _js_MapKeywords            100265f1 f   jsscan.obj
+ 0001:00025611       _js_MatchToken             10026611 f   jsscan.obj
+ 0001:00025637       _js_NewBufferTokenStream   10026637 f   jsscan.obj
+ 0001:000256bf       _js_NewTokenStream         100266bf f   jsscan.obj
+ 0001:000256f8       _js_PeekToken              100266f8 f   jsscan.obj
+ 0001:0002571f       _js_PeekTokenSameLine      1002671f f   jsscan.obj
+ 0001:00025755       _js_ReportCompileError     10026755 f   jsscan.obj
+ 0001:000258bd       _js_UngetToken             100268bd f   jsscan.obj
+ 0001:00025c8e       _js_DestroyScope           10026c8e f   jsscope.obj
+ 0001:00025cad       _js_DestroyScopeProperty   10026cad f   jsscope.obj
+ 0001:00025d06       _js_DropScopeProperty      10026d06 f   jsscope.obj
+ 0001:00025d2a       _js_GetMutableScope        10026d2a f   jsscope.obj
+ 0001:00025d7e       _js_HashValue              10026d7e f   jsscope.obj
+ 0001:00025d83       _js_HoldScopeProperty      10026d83 f   jsscope.obj
+ 0001:00025d8e       _js_IdToValue              10026d8e f   jsscope.obj
+ 0001:00025da1       _js_MutateScope            10026da1 f   jsscope.obj
+ 0001:00025dbb       _js_NewScope               10026dbb f   jsscope.obj
+ 0001:00025e08       _js_NewScopeProperty       10026e08 f   jsscope.obj
+ 0001:000266e7       _js_DestroyScript          100276e7 f   jsscript.obj
+ 0001:00026776       _js_GetScriptLineExtent    10027776 f   jsscript.obj
+ 0001:000267ef       _js_GetSrcNote             100277ef f   jsscript.obj
+ 0001:0002686f       _js_InitScriptClass        1002786f f   jsscript.obj
+ 0001:0002689b       _js_LineNumberToPC         1002789b f   jsscript.obj
+ 0001:0002692c       _js_NewScript              1002792c f   jsscript.obj
+ 0001:00026961       _js_NewScriptFromCG        10027961 f   jsscript.obj
+ 0001:00026a06       _js_NewScriptFromParams    10027a06 f   jsscript.obj
+ 0001:00026a82       _js_PCToLineNumber         10027a82 f   jsscript.obj
+ 0001:00026b1f       _js_XDRScript              10027b1f f   jsscript.obj
+ 0001:00028c50       _js_BoyerMooreHorspool     10029c50 f   jsstr.obj
+ 0001:00028d31       _js_CompareStrings         10029d31 f   jsstr.obj
+ 0001:00028d7b       _js_DeflateString          10029d7b f   jsstr.obj
+ 0001:00028dc3       _js_FinalizeString         10029dc3 f   jsstr.obj
+ 0001:00028e35       _js_FreeStringGlobals      10029e35 f   jsstr.obj
+ 0001:00028e50       _js_GetStringBytes         10029e50 f   jsstr.obj
+ 0001:00028ecc       _js_HashString             10029ecc f   jsstr.obj
+ 0001:00028f27       _js_InflateString          10029f27 f   jsstr.obj
+ 0001:00028f68       _js_InitStringClass        10029f68 f   jsstr.obj
+ 0001:00028ff0       _js_NewString              10029ff0 f   jsstr.obj
+ 0001:0002901a       _js_NewStringCopyN         1002a01a f   jsstr.obj
+ 0001:00029071       _js_NewStringCopyZ         1002a071 f   jsstr.obj
+ 0001:000290d2       _js_SetStringBytes         1002a0d2 f   jsstr.obj
+ 0001:00029121       _js_StringToObject         1002a121 f   jsstr.obj
+ 0001:0002914d       _js_ToLower                1002a14d f   jsstr.obj
+ 0001:0002918f       _js_ToUpper                1002a18f f   jsstr.obj
+ 0001:000291d3       _js_ValueToSource          1002a1d3 f   jsstr.obj
+ 0001:0002922f       _js_ValueToString          1002a22f f   jsstr.obj
+ 0001:000292cc       _js_strchr                 1002a2cc f   jsstr.obj
+ 0001:000292ec       _js_strlen                 1002a2ec f   jsstr.obj
+ 0001:00029306       _js_strncpy                1002a306 f   jsstr.obj
+ 0001:00029bda       _JS_FindClassById          1002abda f   jsxdrapi.obj
+ 0001:00029bf2       _JS_FindClassIdByName      1002abf2 f   jsxdrapi.obj
+ 0001:00029c29       _JS_RegisterClass          1002ac29 f   jsxdrapi.obj
+ 0001:00029c87       _JS_XDRBytes               1002ac87 f   jsxdrapi.obj
+ 0001:00029cdd       _JS_XDRCString             1002acdd f   jsxdrapi.obj
+ 0001:00029d74       _JS_XDRCStringOrNull       1002ad74 f   jsxdrapi.obj
+ 0001:00029db6       _JS_XDRDestroy             1002adb6 f   jsxdrapi.obj
+ 0001:00029de4       _JS_XDRDouble              1002ade4 f   jsxdrapi.obj
+ 0001:00029e4e       _JS_XDRMemGetData          1002ae4e f   jsxdrapi.obj
+ 0001:00029e6b       _JS_XDRMemSetData          1002ae6b f   jsxdrapi.obj
+ 0001:00029e8e       _JS_XDRNewBase             1002ae8e f   jsxdrapi.obj
+ 0001:00029eae       _JS_XDRNewMem              1002aeae f   jsxdrapi.obj
+ 0001:00029f1e       _JS_XDRString              1002af1e f   jsxdrapi.obj
+ 0001:0002a010       _JS_XDRStringOrNull        1002b010 f   jsxdrapi.obj
+ 0001:0002a052       _JS_XDRUint16              1002b052 f   jsxdrapi.obj
+ 0001:0002a07e       _JS_XDRUint32              1002b07e f   jsxdrapi.obj
+ 0001:0002a0b3       _JS_XDRUint8               1002b0b3 f   jsxdrapi.obj
+ 0001:0002a0dd       _JS_XDRValue               1002b0dd f   jsxdrapi.obj
+ 0001:0002a208       _LL_Zero                   1002b208 f   libnspr21:libnspr21.dll
+ 0001:0002a20e       _PR_snprintf               1002b20e f   libnspr21:libnspr21.dll
+ 0001:0002a214       _PR_vsmprintf              1002b214 f   libnspr21:libnspr21.dll
+ 0001:0002a21a       _PR_smprintf               1002b21a f   libnspr21:libnspr21.dll
+ 0001:0002a220       _PR_cnvtf                  1002b220 f   libnspr21:libnspr21.dll
+ 0001:0002a226       _PR_strtod                 1002b226 f   libnspr21:libnspr21.dll
+ 0001:0002a22c       _PL_FinishArenaPool        1002b22c f   libplds21:libplds21.dll
+ 0001:0002a232       _PL_ArenaRelease           1002b232 f   libplds21:libplds21.dll
+ 0001:0002a238       _PL_NewHashTable           1002b238 f   libplds21:libplds21.dll
+ 0001:0002a23e       _PL_HashTableDestroy       1002b23e f   libplds21:libplds21.dll
+ 0001:0002a244       _PL_HashTableRawLookup     1002b244 f   libplds21:libplds21.dll
+ 0001:0002a24a       _PL_HashTableRawAdd        1002b24a f   libplds21:libplds21.dll
+ 0001:0002a250       _PL_HashTableEnumerateEntries 1002b250 f   libplds21:libplds21.dll
+ 0001:0002a256       _PL_ArenaAllocate          1002b256 f   libplds21:libplds21.dll
+ 0001:0002a25c       _PL_InitArenaPool          1002b25c f   libplds21:libplds21.dll
+ 0001:0002a262       _PL_ArenaGrow              1002b262 f   libplds21:libplds21.dll
+ 0001:0002a268       _PL_ArenaFinish            1002b268 f   libplds21:libplds21.dll
+ 0001:0002a26e       _PL_HashTableAdd           1002b26e f   libplds21:libplds21.dll
+ 0001:0002a274       _PL_HashTableRemove        1002b274 f   libplds21:libplds21.dll
+ 0001:0002a27a       _PL_CompareValues          1002b27a f   libplds21:libplds21.dll
+ 0001:0002a280       _PL_FreeArenaPool          1002b280 f   libplds21:libplds21.dll
+ 0001:0002a286       _PL_HashTableRawRemove     1002b286 f   libplds21:libplds21.dll
+ 0001:0002a290       @__security_check_cookie@4 1002b290 f   MSVCRT:secchk.obj
+ 0001:0002a2a0       __alldiv                   1002b2a0 f   MSVCRT:lldiv.obj
+ 0001:0002a350       __allmul                   1002b350 f   MSVCRT:llmul.obj
+ 0001:0002a390       __dtol3                    1002b390 f   MSVCRT:ftol3.obj
+ 0001:0002a440       __ltod3                    1002b440 f   MSVCRT:ftol3.obj
+ 0001:0002a490       __aullshr                  1002b490 f   MSVCRT:ullshr.obj
+ 0001:0002a4b0       __ftol2_sse                1002b4b0 f   MSVCRT:ftol2.obj
+ 0001:0002a4c0       __ftoi2                    1002b4c0 f   MSVCRT:ftol2.obj
+ 0001:0002a970       __DllMainCRTStartup@12     1002b970 f   MSVCRT:dll_dllmain.obj
+ 0001:0002a9a0       ___report_gsfailure        1002b9a0 f   MSVCRT:gs_report.obj
+ 0001:0002a9b0       ___isa_available_init      1002b9b0 f   MSVCRT:cpu_disp.obj
+ 0001:0002ace0       ___security_init_cookie    1002bce0 f   MSVCRT:gs_support.obj
+ 0001:0002ad90       ?__scrt_initialize_type_info@@YAXXZ 1002bd90 f   MSVCRT:tncleanup.obj
+ 0001:0002ada0       ?__scrt_uninitialize_type_info@@YAXXZ 1002bda0 f   MSVCRT:tncleanup.obj
+ 0001:0002adb0       ___local_stdio_scanf_options 1002bdb0 f i MSVCRT:default_local_stdio_options.obj
+ 0001:0002adc0       ___scrt_initialize_default_local_stdio_options 1002bdc0 f   MSVCRT:default_local_stdio_options.obj
+ 0001:0002ae30       ___scrt_acquire_startup_lock 1002be30 f   MSVCRT:utility.obj
+ 0001:0002ae70       ___scrt_dllmain_after_initialize_c 1002be70 f   MSVCRT:utility.obj
+ 0001:0002aea0       ___scrt_dllmain_before_initialize_c 1002bea0 f   MSVCRT:utility.obj
+ 0001:0002af20       ___scrt_dllmain_crt_thread_attach 1002bf20 f   MSVCRT:utility.obj
+ 0001:0002af40       ___scrt_dllmain_crt_thread_detach 1002bf40 f   MSVCRT:utility.obj
+ 0001:0002af50       ___scrt_dllmain_exception_filter 1002bf50 f   MSVCRT:utility.obj
+ 0001:0002af90       ___scrt_dllmain_uninitialize_c 1002bf90 f   MSVCRT:utility.obj
+ 0001:0002afc0       ___scrt_dllmain_uninitialize_critical 1002bfc0 f   MSVCRT:utility.obj
+ 0001:0002afd0       ___scrt_initialize_crt     1002bfd0 f   MSVCRT:utility.obj
+ 0001:0002b010       ___scrt_is_nonwritable_in_current_image 1002c010 f   MSVCRT:utility.obj
+ 0001:0002b0f0       ___scrt_release_startup_lock 1002c0f0 f   MSVCRT:utility.obj
+ 0001:0002b110       ___scrt_uninitialize_crt   1002c110 f   MSVCRT:utility.obj
+ 0001:0002b140       ___scrt_get_dyn_tls_init_callback 1002c140 f   MSVCRT:dyn_tls_init.obj
+ 0001:0002b150       ___scrt_fastfail           1002c150 f   MSVCRT:utility_desktop.obj
+ 0001:0002b160       __RTC_Initialize           1002c160 f   MSVCRT:initsect.obj
+ 0001:0002b190       __RTC_Terminate            1002c190 f   MSVCRT:initsect.obj
+ 0001:0002b1c0       __except_handler4          1002c1c0 f   MSVCRT:chandler4gs.obj
+ 0001:0002b1f0       __get_startup_argv_mode    1002c1f0 f   MSVCRT:argv_mode.obj
+ 0001:0002b200       ___scrt_is_ucrt_dll_in_use 1002c200 f   MSVCRT:ucrt_detection.obj
+ 0001:0002b20c       _memset                    1002c20c f   vcruntime:VCRUNTIME140.dll
+ 0001:0002b212       _memmove                   1002c212 f   vcruntime:VCRUNTIME140.dll
+ 0001:0002b218       _memcpy                    1002c218 f   vcruntime:VCRUNTIME140.dll
+ 0001:0002b21e       _memcmp                    1002c21e f   vcruntime:VCRUNTIME140.dll
+ 0001:0002b224       ___std_type_info_destroy_list 1002c224 f   vcruntime:VCRUNTIME140.dll
+ 0001:0002b22a       __except_handler4_common   1002c22a f   vcruntime:VCRUNTIME140.dll
+ 0001:0002b230       _strcpy                    1002c230 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0002b236       _strlen                    1002c236 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0002b23c       _fmod                      1002c23c f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b242       _acos                      1002c242 f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b248       _asin                      1002c248 f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b24e       _atan                      1002c24e f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b254       _atan2                     1002c254 f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b25a       _cos                       1002c25a f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b260       _exp                       1002c260 f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b266       _log                       1002c266 f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b26c       _pow                       1002c26c f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b272       _sin                       1002c272 f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b278       _sqrt                      1002c278 f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b27e       _tan                       1002c27e f   ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:0002b284       _strcmp                    1002c284 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0002b28a       __initterm                 1002c28a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b290       __initterm_e               1002c290 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b296       __seh_filter_dll           1002c296 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b29c       __configure_narrow_argv    1002c29c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b2a2       __initialize_narrow_environment 1002c2a2 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b2a8       __initialize_onexit_table  1002c2a8 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b2ae       __execute_onexit_table     1002c2ae f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b2b4       __cexit                    1002c2b4 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0002b2c0       ___acrt_initialize         1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___acrt_thread_attach      1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___acrt_thread_detach      1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___acrt_uninitialize       1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___acrt_uninitialize_critical 1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___scrt_stub_for_acrt_initialize 1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___scrt_stub_for_acrt_thread_attach 1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___scrt_stub_for_acrt_thread_detach 1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___scrt_stub_for_acrt_uninitialize 1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___scrt_stub_for_acrt_uninitialize_critical 1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___vcrt_initialize         1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___vcrt_thread_attach      1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___vcrt_thread_detach      1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___vcrt_uninitialize       1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2c0       ___vcrt_uninitialize_critical 1002c2c0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0002b2d0       __filter_x86_sse2_floating_point_exception 1002c2d0 f   MSVCRT:x86_exception_filter.obj
+ 0001:0002b2d0       __filter_x86_sse2_floating_point_exception_default 1002c2d0 f   MSVCRT:x86_exception_filter.obj
+ 0002:00000000       __imp__GetSystemTimeAsFileTime@4 1002d000     kernel32:KERNEL32.dll
+ 0002:00000004       __imp__InitializeSListHead@4 1002d004     kernel32:KERNEL32.dll
+ 0002:00000008       __imp__IsProcessorFeaturePresent@4 1002d008     kernel32:KERNEL32.dll
+ 0002:0000000c       __imp__GetCurrentThreadId@0 1002d00c     kernel32:KERNEL32.dll
+ 0002:00000010       __imp__GetCurrentProcessId@0 1002d010     kernel32:KERNEL32.dll
+ 0002:00000014       __imp__QueryPerformanceCounter@4 1002d014     kernel32:KERNEL32.dll
+ 0002:00000018       \177KERNEL32_NULL_THUNK_DATA 1002d018     kernel32:KERNEL32.dll
+ 0002:0000001c       __imp__memmove             1002d01c     vcruntime:VCRUNTIME140.dll
+ 0002:00000020       __imp__memcpy              1002d020     vcruntime:VCRUNTIME140.dll
+ 0002:00000024       __imp__memset              1002d024     vcruntime:VCRUNTIME140.dll
+ 0002:00000028       __imp__memcmp              1002d028     vcruntime:VCRUNTIME140.dll
+ 0002:0000002c       __imp____std_type_info_destroy_list 1002d02c     vcruntime:VCRUNTIME140.dll
+ 0002:00000030       __imp___except_handler4_common 1002d030     vcruntime:VCRUNTIME140.dll
+ 0002:00000034       \177VCRUNTIME140_NULL_THUNK_DATA 1002d034     vcruntime:VCRUNTIME140.dll
+ 0002:00000038       __imp__strtol              1002d038     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:0000003c       \177api-ms-win-crt-convert-l1-1-0_NULL_THUNK_DATA 1002d03c     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:00000040       __imp__malloc              1002d040     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000044       __imp__free                1002d044     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000048       __imp__realloc             1002d048     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:0000004c       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 1002d04c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000050       __imp__atan2               1002d050     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000054       __imp__cos                 1002d054     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000058       __imp__exp                 1002d058     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:0000005c       __imp__log                 1002d05c     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000060       __imp__sin                 1002d060     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000064       __imp__sqrt                1002d064     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000068       __imp__tan                 1002d068     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:0000006c       __imp__ceil                1002d06c     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000070       __imp__asin                1002d070     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000074       __imp__atan                1002d074     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000078       __imp__pow                 1002d078     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:0000007c       __imp__acos                1002d07c     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000080       __imp__floor               1002d080     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000084       __imp__fmod                1002d084     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00000088       \177api-ms-win-crt-math-l1-1-0_NULL_THUNK_DATA 1002d088     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:0000008c       __imp___execute_onexit_table 1002d08c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000090       __imp___initialize_onexit_table 1002d090     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000094       __imp___initialize_narrow_environment 1002d094     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000098       __imp___configure_narrow_argv 1002d098     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000009c       __imp___seh_filter_dll     1002d09c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000a0       __imp___initterm_e         1002d0a0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000a4       __imp___initterm           1002d0a4     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000a8       __imp___control87          1002d0a8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000ac       __imp___cexit              1002d0ac     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000b0       __imp___errno              1002d0b0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000b4       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 1002d0b4     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000b8       __imp____acrt_iob_func     1002d0b8     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000000bc       __imp____stdio_common_vfprintf 1002d0bc     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000000c0       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 1002d0c0     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000000c4       __imp__isalpha             1002d0c4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000c8       __imp__isalnum             1002d0c8     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000cc       __imp__strlen              1002d0cc     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000d0       __imp__isspace             1002d0d0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000d4       __imp__isprint             1002d0d4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000d8       __imp__isxdigit            1002d0d8     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000dc       __imp__tolower             1002d0dc     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000e0       __imp__isdigit             1002d0e0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000e4       __imp__strcpy              1002d0e4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000e8       __imp__strcmp              1002d0e8     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000ec       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 1002d0ec     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000f0       __imp___ftime64            1002d0f0     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000000f4       __imp___localtime64        1002d0f4     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000000f8       __imp__strftime            1002d0f8     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000000fc       __imp___mktime64           1002d0fc     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:00000100       \177api-ms-win-crt-time-l1-1-0_NULL_THUNK_DATA 1002d100     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:00000104       __imp__PR_smprintf         1002d104     libnspr21:libnspr21.dll
+ 0002:00000108       __imp__PR_strtod           1002d108     libnspr21:libnspr21.dll
+ 0002:0000010c       __imp__PR_vsmprintf        1002d10c     libnspr21:libnspr21.dll
+ 0002:00000110       __imp__PR_snprintf         1002d110     libnspr21:libnspr21.dll
+ 0002:00000114       __imp__LL_Zero             1002d114     libnspr21:libnspr21.dll
+ 0002:00000118       __imp__PR_cnvtf            1002d118     libnspr21:libnspr21.dll
+ 0002:0000011c       \177libnspr21_NULL_THUNK_DATA 1002d11c     libnspr21:libnspr21.dll
+ 0002:00000120       __imp__PL_ArenaAllocate    1002d120     libplds21:libplds21.dll
+ 0002:00000124       __imp__PL_HashTableRawLookup 1002d124     libplds21:libplds21.dll
+ 0002:00000128       __imp__PL_InitArenaPool    1002d128     libplds21:libplds21.dll
+ 0002:0000012c       __imp__PL_ArenaGrow        1002d12c     libplds21:libplds21.dll
+ 0002:00000130       __imp__PL_ArenaFinish      1002d130     libplds21:libplds21.dll
+ 0002:00000134       __imp__PL_HashTableDestroy 1002d134     libplds21:libplds21.dll
+ 0002:00000138       __imp__PL_HashTableAdd     1002d138     libplds21:libplds21.dll
+ 0002:0000013c       __imp__PL_NewHashTable     1002d13c     libplds21:libplds21.dll
+ 0002:00000140       __imp__PL_ArenaRelease     1002d140     libplds21:libplds21.dll
+ 0002:00000144       __imp__PL_FinishArenaPool  1002d144     libplds21:libplds21.dll
+ 0002:00000148       __imp__PL_HashTableEnumerateEntries 1002d148     libplds21:libplds21.dll
+ 0002:0000014c       __imp__PL_HashTableRemove  1002d14c     libplds21:libplds21.dll
+ 0002:00000150       __imp__PL_CompareValues    1002d150     libplds21:libplds21.dll
+ 0002:00000154       __imp__PL_FreeArenaPool    1002d154     libplds21:libplds21.dll
+ 0002:00000158       __imp__PL_HashTableRawRemove 1002d158     libplds21:libplds21.dll
+ 0002:0000015c       __imp__PL_HashTableRawAdd  1002d15c     libplds21:libplds21.dll
+ 0002:00000160       \177libplds21_NULL_THUNK_DATA 1002d160     libplds21:libplds21.dll
+ 0002:00000164       ___guard_check_icall_fptr  1002d164     MSVCRT:guard_support.obj
+ 0002:00000168       ___castguard_check_failure_os_handled_fptr 1002d168     MSVCRT:guard_support.obj
+ 0002:0000016c       ___xc_a                    1002d16c     MSVCRT:initializers.obj
+ 0002:00000170       ___xc_z                    1002d170     MSVCRT:initializers.obj
+ 0002:00000174       ___xi_a                    1002d174     MSVCRT:initializers.obj
+ 0002:00000178       ___xi_z                    1002d178     MSVCRT:initializers.obj
+ 0002:0000017c       ___xp_a                    1002d17c     MSVCRT:initializers.obj
+ 0002:00000180       ___xp_z                    1002d180     MSVCRT:initializers.obj
+ 0002:00000184       ___xt_a                    1002d184     MSVCRT:initializers.obj
+ 0002:00000188       ___xt_z                    1002d188     MSVCRT:initializers.obj
+ 0002:00000190       ??_C@_00CNPNBAHC@@         1002d190     jsapi.obj
+ 0002:00000194       ??_C@_01LKDEMHDF@s@        1002d194     jsapi.obj
+ 0002:00000198       ??_C@_0CE@ICONFPAE@?$CFs?5requires?5more?5than?5?$CFu?5argumen@ 1002d198     jsapi.obj
+ 0002:000001bc       ??_C@_0BM@EOLIPPGO@invalid?5format?5character?5?$CFc@ 1002d1bc     jsapi.obj
+ 0002:000001d8       ??_C@_0BA@HKPJJNII@unknown?5type?5?$CFd@ 1002d1d8     jsapi.obj
+ 0002:000001e8       ??_C@_0BC@MBIDJMAB@can?8t?5lock?5memory@ 1002d1e8     jsapi.obj
+ 0002:000001fc       ??_C@_0BE@MPKGIFKA@can?8t?5unlock?5memory@ 1002d1fc     jsapi.obj
+ 0002:00000210       ??_C@_0CK@LKCGGLIK@?$CFs?4prototype?4?$CFs?5called?5on?5incomp@ 1002d210     jsapi.obj
+ 0002:0000023c       ??_C@_0BG@KHJPMBPP@?$CFs?5has?5no?5constructor@ 1002d23c     jsapi.obj
+ 0002:00000254       ??_C@_0CB@MIKFDOOD@can?8t?5alias?5?$CFs?5to?5?$CFs?5in?5class?5?$CFs@ 1002d254     jsapi.obj
+ 0002:00000278       ??_C@_0CC@BIGNPGAJ@can?8t?5alias?5?$CFld?5to?5?$CFs?5in?5class?5?$CF@ 1002d278     jsapi.obj
+ 0002:0000029c       ??_C@_0O@BNNCBLEN@out?5of?5memory@ 1002d29c     jsapi.obj
+ 0002:000002ac       ??_C@_05HPPFDPIF@Array@    1002d2ac     jsarray.obj
+ 0002:000002b4       ??_C@_04DFGCDGNN@join@     1002d2b4     jsarray.obj
+ 0002:000002bc       ??_C@_07KOIEOCCE@reverse@  1002d2bc     jsarray.obj
+ 0002:000002c4       ??_C@_04PIMMHFGE@sort@     1002d2c4     jsarray.obj
+ 0002:000002cc       ??_C@_04GHHNIPCF@push@     1002d2cc     jsarray.obj
+ 0002:000002d4       ??_C@_03NJDAHFJE@pop@      1002d2d4     jsarray.obj
+ 0002:000002d8       ??_C@_05CLOOKOFG@shift@    1002d2d8     jsarray.obj
+ 0002:000002e0       ??_C@_07MADHHINA@unshift@  1002d2e0     jsarray.obj
+ 0002:000002e8       ??_C@_06PMMGCPKI@splice@   1002d2e8     jsarray.obj
+ 0002:000002f0       ??_C@_06CMLIEHFC@concat@   1002d2f0     jsarray.obj
+ 0002:000002f8       ??_C@_05ILHMOJGN@slice@    1002d2f8     jsarray.obj
+ 0002:00000300       ??_C@_0CG@NNOLCIHG@invalid?5Array?4prototype?4sort?5arg@ 1002d300     jsarray.obj
+ 0002:00000328       __real@bff0000000000000    1002d328     jsarray.obj
+ 0002:00000330       __xmm@41f00000000000000000000000000000 1002d330     jsarray.obj
+ 0002:00000340       ??_C@_09MLGAJAED@undefined@ 1002d340     jsatom.obj
+ 0002:0000034c       ??_C@_06IEOJBDIK@object@   1002d34c     jsatom.obj
+ 0002:00000354       ??_C@_08HFFPPCHF@function@ 1002d354     jsatom.obj
+ 0002:00000360       ??_C@_06ICGJLFIM@string@   1002d360     jsatom.obj
+ 0002:00000368       ??_C@_06EBGNBFIA@number@   1002d368     jsatom.obj
+ 0002:00000370       ??_C@_07GOBOHMJA@boolean@  1002d370     jsatom.obj
+ 0002:00000378       ??_C@_0CG@HJKPAHEA@internal?5error?3?5no?5index?5for?5ato@ 1002d378     jsatom.obj
+ 0002:000003a0       ??_C@_0BC@EDIEHHFE@too?5many?5literals@ 1002d3a0     jsatom.obj
+ 0002:000003b4       ??_C@_07JHGIBOMG@Boolean@  1002d3b4     jsbool.obj
+ 0002:000003bc       ??_C@_0N@OLOKNEJG@?$CInew?5?$CFs?$CI?$CFs?$CJ?$CJ@ 1002d3bc     jsbool.obj
+ 0002:000003d0       __real@0000000000000000    1002d3d0     jsbool.obj
+ 0002:000003d8       ??_C@_05IANLDAEP@stack@    1002d3d8     jscntxt.obj
+ 0002:000003e0       ??_C@_04NDFOBODE@code@     1002d3e0     jscntxt.obj
+ 0002:000003e8       ??_C@_04FGEHGIFJ@temp@     1002d3e8     jscntxt.obj
+ 0002:000003f0       ??_C@_0BC@DMLNOBIB@?$CFs?5is?5not?5defined@ 1002d3f0     jscntxt.obj
+ 0002:00000404       ??_C@_03KOEHGMDN@Sun@      1002d404     jsdate.obj
+ 0002:00000408       ??_C@_03PDAGKDH@Mon@       1002d408     jsdate.obj
+ 0002:0000040c       ??_C@_03NAGEINEP@Tue@      1002d40c     jsdate.obj
+ 0002:00000410       ??_C@_03MHOMLAJA@Wed@      1002d410     jsdate.obj
+ 0002:00000414       ??_C@_03IOFIKPDN@Thu@      1002d414     jsdate.obj
+ 0002:00000418       ??_C@_03IDIOELNC@Fri@      1002d418     jsdate.obj
+ 0002:0000041c       ??_C@_03FEFJNEK@Sat@       1002d41c     jsdate.obj
+ 0002:00000420       ??_C@_03JIHJHPIE@Jan@      1002d420     jsdate.obj
+ 0002:00000424       ??_C@_03HJBDCHOM@Feb@      1002d424     jsdate.obj
+ 0002:00000428       ??_C@_03ODNJBKGA@Mar@      1002d428     jsdate.obj
+ 0002:0000042c       ??_C@_03LEOLGMJP@Apr@      1002d42c     jsdate.obj
+ 0002:00000430       ??_C@_03CNMDKL@May@        1002d430     jsdate.obj
+ 0002:00000434       ??_C@_03IDFGHECI@Jun@      1002d434     jsdate.obj
+ 0002:00000438       ??_C@_03LBGABGKK@Jul@      1002d438     jsdate.obj
+ 0002:0000043c       ??_C@_03IFJFEIGA@Aug@      1002d43c     jsdate.obj
+ 0002:00000440       ??_C@_03GGCAPAJC@Sep@      1002d440     jsdate.obj
+ 0002:00000444       ??_C@_03BMAOKBAD@Oct@      1002d444     jsdate.obj
+ 0002:00000448       ??_C@_03JPJOFNIA@Nov@      1002d448     jsdate.obj
+ 0002:0000044c       ??_C@_03MKABNOCG@Dec@      1002d44c     jsdate.obj
+ 0002:00000450       ??_C@_03JCIJEFNJ@UTC@      1002d450     jsdate.obj
+ 0002:00000454       ??_C@_05GOEGCMJM@parse@    1002d454     jsdate.obj
+ 0002:0000045c       ??_C@_07NKPGLDLC@getTime@  1002d45c     jsdate.obj
+ 0002:00000464       ??_C@_0BC@PLMPJGII@getTimezoneOffset@ 1002d464     jsdate.obj
+ 0002:00000478       ??_C@_07GECJLFEJ@getYear@  1002d478     jsdate.obj
+ 0002:00000480       ??_C@_0M@BBDOLPKO@getFullYear@ 1002d480     jsdate.obj
+ 0002:0000048c       ??_C@_0P@INONGCIP@getUTCFullYear@ 1002d48c     jsdate.obj
+ 0002:0000049c       ??_C@_08CMFJAFOG@getMonth@ 1002d49c     jsdate.obj
+ 0002:000004a8       ??_C@_0M@BHAKGNFD@getUTCMonth@ 1002d4a8     jsdate.obj
+ 0002:000004b4       ??_C@_07GMFFJECA@getDate@  1002d4b4     jsdate.obj
+ 0002:000004bc       ??_C@_0L@FBBNOJAA@getUTCDate@ 1002d4bc     jsdate.obj
+ 0002:000004c8       ??_C@_06NLHHCGMO@getDay@   1002d4c8     jsdate.obj
+ 0002:000004d0       ??_C@_09ELJPNBKL@getUTCDay@ 1002d4d0     jsdate.obj
+ 0002:000004dc       ??_C@_08FGDHPDOD@getHours@ 1002d4dc     jsdate.obj
+ 0002:000004e8       ??_C@_0M@GNGEJLFG@getUTCHours@ 1002d4e8     jsdate.obj
+ 0002:000004f4       ??_C@_0L@HGDPFLOP@getMinutes@ 1002d4f4     jsdate.obj
+ 0002:00000500       ??_C@_0O@KMOENDCL@getUTCMinutes@ 1002d500     jsdate.obj
+ 0002:00000510       ??_C@_0L@HAAGFDLD@getSeconds@ 1002d510     jsdate.obj
+ 0002:0000051c       ??_C@_0O@KKNNNLHH@getUTCSeconds@ 1002d51c     jsdate.obj
+ 0002:0000052c       ??_C@_0BA@IFGPNHHM@getMilliseconds@ 1002d52c     jsdate.obj
+ 0002:0000053c       ??_C@_0BD@ELBMPAPH@getUTCMilliseconds@ 1002d53c     jsdate.obj
+ 0002:00000550       ??_C@_07CCAHIMGD@setTime@  1002d550     jsdate.obj
+ 0002:00000558       ??_C@_07JMNIIKJI@setYear@  1002d558     jsdate.obj
+ 0002:00000560       ??_C@_0M@BOCAGJCN@setFullYear@ 1002d560     jsdate.obj
+ 0002:0000056c       ??_C@_0P@EDPDJIKD@setUTCFullYear@ 1002d56c     jsdate.obj
+ 0002:0000057c       ??_C@_08NNHFBGJL@setMonth@ 1002d57c     jsdate.obj
+ 0002:00000588       ??_C@_0M@BIBELLNA@setUTCMonth@ 1002d588     jsdate.obj
+ 0002:00000594       ??_C@_07JEKEKLPB@setDate@  1002d594     jsdate.obj
+ 0002:0000059c       ??_C@_0L@EPDCFOEJ@setUTCDate@ 1002d59c     jsdate.obj
+ 0002:000005a8       ??_C@_08KHBLOAJO@setHours@ 1002d5a8     jsdate.obj
+ 0002:000005b4       ??_C@_0M@GCHKENNF@setUTCHours@ 1002d5b4     jsdate.obj
+ 0002:000005c0       ??_C@_0L@GIBAOMKG@setMinutes@ 1002d5c0     jsdate.obj
+ 0002:000005cc       ??_C@_0O@NDPKGAFM@setUTCMinutes@ 1002d5cc     jsdate.obj
+ 0002:000005dc       ??_C@_0L@GOCJOEPK@setSeconds@ 1002d5dc     jsdate.obj
+ 0002:000005e8       ??_C@_0O@NFMDGIAA@setUTCSeconds@ 1002d5e8     jsdate.obj
+ 0002:000005f8       ??_C@_0BA@LHHJKFGF@setMilliseconds@ 1002d5f8     jsdate.obj
+ 0002:00000608       ??_C@_0BD@LBDGMGBP@setUTCMilliseconds@ 1002d608     jsdate.obj
+ 0002:0000061c       ??_C@_0M@MNNKEIMB@toGMTString@ 1002d61c     jsdate.obj
+ 0002:00000628       ??_C@_0M@JIJMNFAM@toUTCString@ 1002d628     jsdate.obj
+ 0002:00000634       ??_C@_0P@PJLMEMKI@toLocaleString@ 1002d634     jsdate.obj
+ 0002:00000644       ??_C@_04FMEGDJGD@Date@     1002d644     jsdate.obj
+ 0002:0000064c       ??_C@_02JJPIJCBA@am@       1002d64c     jsdate.obj
+ 0002:00000650       ??_C@_02IEBMFLFH@pm@       1002d650     jsdate.obj
+ 0002:00000654       ??_C@_06FEPOHKPL@monday@   1002d654     jsdate.obj
+ 0002:0000065c       ??_C@_07OJHAEHHK@tuesday@  1002d65c     jsdate.obj
+ 0002:00000664       ??_C@_09HENLFDHA@wednesday@ 1002d664     jsdate.obj
+ 0002:00000670       ??_C@_08PCNDAICD@thursday@ 1002d670     jsdate.obj
+ 0002:0000067c       ??_C@_06FLJBODFE@friday@   1002d67c     jsdate.obj
+ 0002:00000684       ??_C@_08POPGMHN@saturday@  1002d684     jsdate.obj
+ 0002:00000690       ??_C@_06MBFCLMJF@sunday@   1002d690     jsdate.obj
+ 0002:00000698       ??_C@_07NPOJDEMG@january@  1002d698     jsdate.obj
+ 0002:000006a0       ??_C@_08OPGHMNPO@february@ 1002d6a0     jsdate.obj
+ 0002:000006ac       ??_C@_05HIIGOAOE@march@    1002d6ac     jsdate.obj
+ 0002:000006b4       ??_C@_05DLDPNOHP@april@    1002d6b4     jsdate.obj
+ 0002:000006bc       ??_C@_03KABPGMJF@may@      1002d6bc     jsdate.obj
+ 0002:000006c0       ??_C@_04OMHNEOGI@june@     1002d6c0     jsdate.obj
+ 0002:000006c8       ??_C@_04JIOMHFL@july@      1002d6c8     jsdate.obj
+ 0002:000006d0       ??_C@_06HOKKGKKK@august@   1002d6d0     jsdate.obj
+ 0002:000006d8       ??_C@_09FICJAIHD@september@ 1002d6d8     jsdate.obj
+ 0002:000006e4       ??_C@_07GAKDEGIF@october@  1002d6e4     jsdate.obj
+ 0002:000006ec       ??_C@_08PAIFOGED@november@ 1002d6ec     jsdate.obj
+ 0002:000006f8       ??_C@_08MBINMDHM@december@ 1002d6f8     jsdate.obj
+ 0002:00000704       ??_C@_03HDBGALNI@gmt@      1002d704     jsdate.obj
+ 0002:00000708       ??_C@_02BJNHDAKE@ut@       1002d708     jsdate.obj
+ 0002:0000070c       ??_C@_03JPHCIIKF@utc@      1002d70c     jsdate.obj
+ 0002:00000710       ??_C@_03MPKHENCJ@est@      1002d710     jsdate.obj
+ 0002:00000714       ??_C@_03NGMOPINM@edt@      1002d714     jsdate.obj
+ 0002:00000718       ??_C@_03OKMMBCPF@cst@      1002d718     jsdate.obj
+ 0002:0000071c       ??_C@_03PDKFKHAA@cdt@      1002d71c     jsdate.obj
+ 0002:00000720       ??_C@_03KBDGFMG@mst@       1002d720     jsdate.obj
+ 0002:00000724       ??_C@_03BDHKNADD@mdt@      1002d724     jsdate.obj
+ 0002:00000728       ??_C@_03KIGAOKIE@pst@      1002d728     jsdate.obj
+ 0002:0000072c       ??_C@_03LBAJFPHB@pdt@      1002d72c     jsdate.obj
+ 0002:00000730       ??_C@_0CE@JCLKCMGF@?$CFs?0?5?$CF?42d?5?$CFs?5?$CF?44d?5?$CF?42d?3?$CF?42d?3?$CF?42d?5@ 1002d730     jsdate.obj
+ 0002:00000754       ??_C@_05KKELMPHI@?$CI?$CFZ?$CJ?5@ 1002d754     jsdate.obj
+ 0002:0000075c       ??_C@_0CK@OOHLOPLB@?$CFs?5?$CFs?5?$CF?42d?5?$CF?42d?3?$CF?42d?3?$CF?42d?5GMT?$CF?$CL?4@ 1002d75c     jsdate.obj
+ 0002:00000788       ??_C@_03DNIMLPDC@?$CF?$CDc@ 1002d788     jsdate.obj
+ 0002:00000790       __real@3fd0000000000000    1002d790     jsdate.obj
+ 0002:00000798       __real@3ff0000000000000    1002d798     jsdate.obj
+ 0002:000007a0       __real@4028000000000000    1002d7a0     jsdate.obj
+ 0002:000007a8       __real@4038000000000000    1002d7a8     jsdate.obj
+ 0002:000007b0       __real@404e000000000000    1002d7b0     jsdate.obj
+ 0002:000007b8       __real@4058c00000000000    1002d7b8     jsdate.obj
+ 0002:000007c0       __real@4059000000000000    1002d7c0     jsdate.obj
+ 0002:000007c8       __real@4076d00000000000    1002d7c8     jsdate.obj
+ 0002:000007d0       __real@4076e00000000000    1002d7d0     jsdate.obj
+ 0002:000007d8       __real@4079000000000000    1002d7d8     jsdate.obj
+ 0002:000007e0       __real@4099040000000000    1002d7e0     jsdate.obj
+ 0002:000007e8       __real@409db00000000000    1002d7e8     jsdate.obj
+ 0002:000007f0       __real@409db40000000000    1002d7f0     jsdate.obj
+ 0002:000007f8       __real@409ec40000000000    1002d7f8     jsdate.obj
+ 0002:00000800       __real@409ec80000000000    1002d800     jsdate.obj
+ 0002:00000808       __real@433eb208c2dc0000    1002d808     jsdate.obj
+ 0002:00000810       __xmm@7fffffffffffffff7fffffffffffffff 1002d810     jsdate.obj
+ 0002:00000820       __xmm@80000000000000008000000000000000 1002d820     jsdate.obj
+ 0002:00000830       ??_C@_0O@FABGEHDG@trap?9?$DOclosure@ 1002d830     jsdbgapi.obj
+ 0002:00000840       ??_C@_0CL@LMANGIPD@can?8t?5watch?5non?9native?5objects?5o@ 1002d840     jsdbgapi.obj
+ 0002:0000086c       ??_C@_0M@DADGEFBD@wp?9?$DOclosure@ 1002d86c     jsdbgapi.obj
+ 0002:00000878       ??_C@_05PIBOEKAB@block@    1002d878     jsemit.obj
+ 0002:00000880       ??_C@_0BA@CLGHHANK@label?5statement@ 1002d880     jsemit.obj
+ 0002:00000890       ??_C@_0N@LADAKHFH@if?5statement@ 1002d890     jsemit.obj
+ 0002:000008a0       ??_C@_0P@EGMABFFC@else?5statement@ 1002d8a0     jsemit.obj
+ 0002:000008b0       ??_C@_0BB@HHPLBFBJ@switch?5statement@ 1002d8b0     jsemit.obj
+ 0002:000008c4       ??_C@_0P@MNFLFCFH@with?5statement@ 1002d8c4     jsemit.obj
+ 0002:000008d4       ??_C@_0O@LAHOMPLI@try?5statement@ 1002d8d4     jsemit.obj
+ 0002:000008e4       ??_C@_0M@KKGAMANM@catch?5block@ 1002d8e4     jsemit.obj
+ 0002:000008f0       ??_C@_0BC@EDGLDCD@finally?5statement@ 1002d8f0     jsemit.obj
+ 0002:00000904       ??_C@_07OHBNDPBP@do?5loop@ 1002d904     jsemit.obj
+ 0002:0000090c       ??_C@_08BACMONKO@for?5loop@ 1002d90c     jsemit.obj
+ 0002:00000918       ??_C@_0M@GPCPILLN@for?1in?5loop@ 1002d918     jsemit.obj
+ 0002:00000924       ??_C@_0L@HLMECBGK@while?5loop@ 1002d924     jsemit.obj
+ 0002:00000930       ??_C@_04MLLLIHIP@null@     1002d930     jsemit.obj
+ 0002:00000938       ??_C@_02HEBPBKGD@if@       1002d938     jsemit.obj
+ 0002:0000093c       ??_C@_07GIDCANFM@if?9else@ 1002d93c     jsemit.obj
+ 0002:00000944       ??_C@_05OODBEKIG@while@    1002d944     jsemit.obj
+ 0002:0000094c       ??_C@_03JOHEBPFF@for@      1002d94c     jsemit.obj
+ 0002:00000950       ??_C@_08DLICDMBN@continue@ 1002d950     jsemit.obj
+ 0002:0000095c       ??_C@_03MEPDGFMA@var@      1002d95c     jsemit.obj
+ 0002:00000960       ??_C@_05COJKOOHP@comma@    1002d960     jsemit.obj
+ 0002:00000968       ??_C@_08BOBFKCGH@assignop@ 1002d968     jsemit.obj
+ 0002:00000974       ??_C@_04MHNCKKKD@cond@     1002d974     jsemit.obj
+ 0002:0000097c       ??_C@_05JFBJCKJF@paren@    1002d97c     jsemit.obj
+ 0002:00000984       ??_C@_06JIKFICKK@hidden@   1002d984     jsemit.obj
+ 0002:0000098c       ??_C@_06COMOHAPO@pcbase@   1002d98c     jsemit.obj
+ 0002:00000994       ??_C@_05IDCCNNGI@label@    1002d994     jsemit.obj
+ 0002:0000099c       ??_C@_0L@EBLEGDMN@labelbrace@ 1002d99c     jsemit.obj
+ 0002:000009a8       ??_C@_08KCDFJCMG@endbrace@ 1002d9a8     jsemit.obj
+ 0002:000009b4       ??_C@_0M@OFLJPBEE@break2label@ 1002d9b4     jsemit.obj
+ 0002:000009c0       ??_C@_0L@DDPKBDME@cont2label@ 1002d9c0     jsemit.obj
+ 0002:000009cc       ??_C@_06DOPOGBGP@switch@   1002d9cc     jsemit.obj
+ 0002:000009d4       ??_C@_07BHJKLACP@funcdef@  1002d9d4     jsemit.obj
+ 0002:000009dc       ??_C@_03JDGOGJKJ@try@      1002d9dc     jsemit.obj
+ 0002:000009e0       ??_C@_05GHOHNOEI@catch@    1002d9e0     jsemit.obj
+ 0002:000009e8       ??_C@_07NADKJHCJ@newline@  1002d9e8     jsemit.obj
+ 0002:000009f0       ??_C@_07LBBAMBHN@setline@  1002d9f0     jsemit.obj
+ 0002:000009f8       ??_C@_06CBENNJGN@xdelta@   1002d9f8     jsemit.obj
+ 0002:00000a00       ??_C@_05MHOFLBOO@stdin@    1002da00     jsemit.obj
+ 0002:00000a08       ??_C@_0DG@GKPGDCCB@internal?5error?5compiling?5?$CFs?3?5sta@ 1002da08     jsemit.obj
+ 0002:00000a40       ??_C@_06OLONEIEH@script@   1002da40     jsemit.obj
+ 0002:00000a48       ??_C@_0N@HONMMGNI@?$CFs?5too?5large@ 1002da48     jsemit.obj
+ 0002:00000a58       ??_C@_0CF@LMIPFCPA@?$CFs?0?5line?5?$CFu?3?5invalid?5case?5expres@ 1002da58     jsemit.obj
+ 0002:00000a80       ??_C@_09LOINMIFK@Arguments@ 1002da80     jsfun.obj
+ 0002:00000a8c       ??_C@_0L@HKEHJJNK@__callee__@ 1002da8c     jsfun.obj
+ 0002:00000a98       ??_C@_0L@LHIJPGPM@__caller__@ 1002da98     jsfun.obj
+ 0002:00000aa4       ??_C@_08DGBMPEPK@__call__@ 1002daa4     jsfun.obj
+ 0002:00000ab0       ??_C@_04CNJBKMPC@Call@     1002dab0     jsfun.obj
+ 0002:00000ab8       ??_C@_07CFBHJHOL@Closure@  1002dab8     jsfun.obj
+ 0002:00000ac0       ??_C@_09PBGKHKFB@__arity__@ 1002dac0     jsfun.obj
+ 0002:00000acc       ??_C@_0L@HDAGNPPE@__length__@ 1002dacc     jsfun.obj
+ 0002:00000ad8       ??_C@_08BHKDPDAA@__name__@ 1002dad8     jsfun.obj
+ 0002:00000ae4       ??_C@_08PHKOHANG@Function@ 1002dae4     jsfun.obj
+ 0002:00000af0       ??_C@_05KAEIDCAL@apply@    1002daf0     jsfun.obj
+ 0002:00000af8       ??_C@_04OMFAIDPG@call@     1002daf8     jsfun.obj
+ 0002:00000b00       ??_C@_0BA@LLCAAJIL@?$CFs?5is?5read?9only@ 1002db00     jsfun.obj
+ 0002:00000b10       ??_C@_0BJ@HHPAAPBO@missing?5formal?5parameter@ 1002db10     jsfun.obj
+ 0002:00000b2c       ??_C@_0M@HCIFEBGA@constructor@ 1002db2c     jsfun.obj
+ 0002:00000b38       ??_C@_0P@JHGNIGAP@?$CFs?5is?5not?5a?5?$CFs@ 1002db38     jsfun.obj
+ 0002:00000b48       ??_C@_08KDBHCMJF@gc?9arena@ 1002db48     jsgc.obj
+ 0002:00000b54       ??_C@_08JJIFOJMF@gc?9flags@ 1002db54     jsgc.obj
+ 0002:00000b60       ??_C@_0BB@JMNALDGO@PropertyIterator@ 1002db60     jsinterp.obj
+ 0002:00000b74       ??_C@_0BF@NJNFIMPM@stack?5overflow?5in?5?$CFs@ 1002db74     jsinterp.obj
+ 0002:00000b8c       ??_C@_0BD@PFPHPKOK@?$CFs?5is?5not?5exported@ 1002db8c     jsinterp.obj
+ 0002:00000ba0       ??_C@_0BD@MOIFKNFO@too?5much?5recursion@ 1002dba0     jsinterp.obj
+ 0002:00000bb4       ??_C@_0CB@EPMDDFBK@invalid?5new?5expression?5result?5?$CFs@ 1002dbb4     jsinterp.obj
+ 0002:00000bd8       ??_C@_0CH@OFMCMOBL@invalid?5sharp?5variable?5definitio@ 1002dbd8     jsinterp.obj
+ 0002:00000c00       ??_C@_0CA@ECBBOGMM@invalid?5sharp?5variable?5use?5?$CD?$CFu?$CD@ 1002dc00     jsinterp.obj
+ 0002:00000c20       ??_C@_0CF@EGLCEHGA@unimplemented?5JavaScript?5bytecod@ 1002dc20     jsinterp.obj
+ 0002:00000c48       ??_C@_01DDCIFGEA@E@        1002dc48     jsmath.obj
+ 0002:00000c4c       ??_C@_05EACGLBOJ@LOG2E@    1002dc4c     jsmath.obj
+ 0002:00000c54       ??_C@_06BEBHMCHI@LOG10E@   1002dc54     jsmath.obj
+ 0002:00000c5c       ??_C@_03JIANDDNN@LN2@      1002dc5c     jsmath.obj
+ 0002:00000c60       ??_C@_04CFPKCLPA@LN10@     1002dc60     jsmath.obj
+ 0002:00000c68       ??_C@_02ENLJPMBB@PI@       1002dc68     jsmath.obj
+ 0002:00000c6c       ??_C@_05CGJFNHEK@SQRT2@    1002dc6c     jsmath.obj
+ 0002:00000c74       ??_C@_07IKAEFEHP@SQRT1_2@  1002dc74     jsmath.obj
+ 0002:00000c7c       ??_C@_04OEPICFFP@Math@     1002dc7c     jsmath.obj
+ 0002:00000c84       ??_C@_03BCGAIFPO@abs@      1002dc84     jsmath.obj
+ 0002:00000c88       ??_C@_04PDIFKINK@acos@     1002dc88     jsmath.obj
+ 0002:00000c90       ??_C@_04FIHNOPOL@asin@     1002dc90     jsmath.obj
+ 0002:00000c98       ??_C@_04MLLJIGOK@atan@     1002dc98     jsmath.obj
+ 0002:00000ca0       ??_C@_05KNGEOGJB@atan2@    1002dca0     jsmath.obj
+ 0002:00000ca8       ??_C@_04GFPJNGEK@ceil@     1002dca8     jsmath.obj
+ 0002:00000cb0       ??_C@_03LALBNOCG@cos@      1002dcb0     jsmath.obj
+ 0002:00000cb4       ??_C@_03KHJOGHMM@exp@      1002dcb4     jsmath.obj
+ 0002:00000cb8       ??_C@_05PBJFFIGL@floor@    1002dcb8     jsmath.obj
+ 0002:00000cc0       ??_C@_03MGHMBJCF@log@      1002dcc0     jsmath.obj
+ 0002:00000cc4       ??_C@_03LJAEFNNE@max@      1002dcc4     jsmath.obj
+ 0002:00000cc8       ??_C@_03KLIPLJLL@min@      1002dcc8     jsmath.obj
+ 0002:00000ccc       ??_C@_03JGHBODFD@pow@      1002dccc     jsmath.obj
+ 0002:00000cd0       ??_C@_06NLFCANPD@random@   1002dcd0     jsmath.obj
+ 0002:00000cd8       ??_C@_05MIMAKCN@round@     1002dcd8     jsmath.obj
+ 0002:00000ce0       ??_C@_03BLEJJJBH@sin@      1002dce0     jsmath.obj
+ 0002:00000ce4       ??_C@_04EIAKFFMI@sqrt@     1002dce4     jsmath.obj
+ 0002:00000cec       ??_C@_03IIINPABG@tan@      1002dcec     jsmath.obj
+ 0002:00000cf0       __real@3fe0000000000000    1002dcf0     jsmath.obj
+ 0002:00000cf8       __real@4350000000000000    1002dcf8     jsmath.obj
+ 0002:00000d00       ??_C@_05IDJAHGED@isNaN@    1002dd00     jsnum.obj
+ 0002:00000d08       ??_C@_08OIJHHKMH@isFinite@ 1002dd08     jsnum.obj
+ 0002:00000d14       ??_C@_0L@JFLLOEEB@parseFloat@ 1002dd14     jsnum.obj
+ 0002:00000d20       ??_C@_08LNIBIDJO@parseInt@ 1002dd20     jsnum.obj
+ 0002:00000d2c       ??_C@_06IONACMBM@Number@   1002dd2c     jsnum.obj
+ 0002:00000d34       ??_C@_03ICJPMMHB@NaN@      1002dd34     jsnum.obj
+ 0002:00000d38       ??_C@_0BC@LCFGPNKE@POSITIVE_INFINITY@ 1002dd38     jsnum.obj
+ 0002:00000d4c       ??_C@_0BC@EKGLNCPC@NEGATIVE_INFINITY@ 1002dd4c     jsnum.obj
+ 0002:00000d60       ??_C@_09GEHJFHHN@MAX_VALUE@ 1002dd60     jsnum.obj
+ 0002:00000d6c       ??_C@_09GFHFMNMJ@MIN_VALUE@ 1002dd6c     jsnum.obj
+ 0002:00000d78       ??_C@_08HHNACPPD@?$CInew?5?$CFs?$CI@ 1002dd78     jsnum.obj
+ 0002:00000d84       ??_C@_02HDGEMEGJ@?$CJ?$CJ@ 1002dd84     jsnum.obj
+ 0002:00000d88       ??_C@_0BB@KEOACGFJ@illegal?5radix?5?$CFd@ 1002dd88     jsnum.obj
+ 0002:00000d9c       ??_C@_08KEBCLIFP@Infinity@ 1002dd9c     jsnum.obj
+ 0002:00000da8       ??_C@_03JALODAI@?$CFld@    1002dda8     jsnum.obj
+ 0002:00000dac       ??_C@_0BP@IAGFOABM@can?8t?5convert?5?$CFs?5to?5an?5integer@ 1002ddac     jsnum.obj
+ 0002:00000dd0       __real@4024000000000000    1002ddd0     jsnum.obj
+ 0002:00000dd8       __real@40f0000000000000    1002ddd8     jsnum.obj
+ 0002:00000de0       __real@41e0000000000000    1002dde0     jsnum.obj
+ 0002:00000de8       __real@41f0000000000000    1002dde8     jsnum.obj
+ 0002:00000df0       __real@c1e0000000200000    1002ddf0     jsnum.obj
+ 0002:00000df8       ??_C@_05PPKAJOMF@watch@    1002ddf8     jsobj.obj
+ 0002:00000e00       ??_C@_07BEHJEIED@unwatch@  1002de00     jsobj.obj
+ 0002:00000e08       ??_C@_04LBMICJD@With@      1002de08     jsobj.obj
+ 0002:00000e10       ??_C@_0BA@EDOLIJPL@cyclic?5?$CFs?5value@ 1002de10     jsobj.obj
+ 0002:00000e20       ??_C@_05OKJDGFHB@?$CD?$CFu?$CFc@ 1002de20     jsobj.obj
+ 0002:00000e28       ??_C@_02KEGNLNML@?0?5@     1002de28     jsobj.obj
+ 0002:00000e2c       ??_C@_08OLEBLDOD@?$FLobject?5@ 1002de2c     jsobj.obj
+ 0002:00000e38       ??_C@_0BA@PMKIGECI@?$CFs?5is?5permanent@ 1002de38     jsobj.obj
+ 0002:00000e48       ??_C@_0M@KLNJEIHD@?$FLobject?5?$CFs?$FN@ 1002de48     jsobj.obj
+ 0002:00000e54       ??_C@_0P@NMBCPGGE@primitive?5type@ 1002de54     jsobj.obj
+ 0002:00000e64       ??_C@_0BH@OKJOHFJC@can?8t?5convert?5?$CFs?5to?5?$CFs@ 1002de64     jsobj.obj
+ 0002:00000e7c       ??_C@_0BF@FCLLPPHC@?$CFs?5has?5no?5properties@ 1002de7c     jsobj.obj
+ 0002:00000e94       ??_C@_0BI@MOLHJOOO@can?8t?5find?5class?5id?5?$CFld@ 1002de94     jsobj.obj
+ 0002:00000eac       ??_C@_0BD@BFJNBLCB@can?8t?5XDR?5class?5?$CFs@ 1002deac     jsobj.obj
+ 0002:00000ec0       ??_C@_02ECNGHCIF@?$CL?$CL@ 1002dec0     jsopcode.obj
+ 0002:00000ec4       ??_C@_02BAABKJLB@?9?9@     1002dec4     jsopcode.obj
+ 0002:00000ec8       ??_C@_03GJPGFFDI@nop@      1002dec8     jsopcode.obj
+ 0002:00000ecc       ??_C@_04IONOLJFI@popv@     1002decc     jsopcode.obj
+ 0002:00000ed4       ??_C@_09PLGEPHBM@enterwith@ 1002ded4     jsopcode.obj
+ 0002:00000ee0       ??_C@_09PJJKMJDE@leavewith@ 1002dee0     jsopcode.obj
+ 0002:00000eec       ??_C@_06LNOFJDNM@return@   1002deec     jsopcode.obj
+ 0002:00000ef4       ??_C@_04MABHPDAO@goto@     1002def4     jsopcode.obj
+ 0002:00000efc       ??_C@_04MLIKPEHN@ifeq@     1002defc     jsopcode.obj
+ 0002:00000f04       ??_C@_04OJHBMMMJ@ifne@     1002df04     jsopcode.obj
+ 0002:00000f0c       ??_C@_07EKFAIHLH@forname@  1002df0c     jsopcode.obj
+ 0002:00000f14       ??_C@_07ODBNGEFP@forprop@  1002df14     jsopcode.obj
+ 0002:00000f1c       ??_C@_07JCALFML@forelem@   1002df1c     jsopcode.obj
+ 0002:00000f24       ??_C@_03BHPKJDPK@dup@      1002df24     jsopcode.obj
+ 0002:00000f28       ??_C@_04LAAPLFOA@dup2@     1002df28     jsopcode.obj
+ 0002:00000f30       ??_C@_07MCCAEKL@setname@   1002df30     jsopcode.obj
+ 0002:00000f38       ??_C@_05CFPMEFJD@bitor@    1002df38     jsopcode.obj
+ 0002:00000f40       ??_C@_01DNKMNLPK@?$HM@     1002df40     jsopcode.obj
+ 0002:00000f44       ??_C@_06KNBKHKMK@bitxor@   1002df44     jsopcode.obj
+ 0002:00000f4c       ??_C@_01JKBOJNNK@?$FO@     1002df4c     jsopcode.obj
+ 0002:00000f50       ??_C@_06JNFBLNDP@bitand@   1002df50     jsopcode.obj
+ 0002:00000f58       ??_C@_01HNPIGOCE@?$CG@     1002df58     jsopcode.obj
+ 0002:00000f5c       ??_C@_02HIIGGHJB@eq@       1002df5c     jsopcode.obj
+ 0002:00000f60       ??_C@_02EGOFBIJA@?$DN?$DN@ 1002df60     jsopcode.obj
+ 0002:00000f64       ??_C@_02FKHNFPCF@ne@       1002df64     jsopcode.obj
+ 0002:00000f68       ??_C@_02FDNJECIE@?$CB?$DN@ 1002df68     jsopcode.obj
+ 0002:00000f6c       ??_C@_02KCAKIFL@lt@        1002df6c     jsopcode.obj
+ 0002:00000f70       ??_C@_01MNNFJEPP@?$DM@     1002df70     jsopcode.obj
+ 0002:00000f74       ??_C@_02FJPJILEL@le@       1002df74     jsopcode.obj
+ 0002:00000f78       ??_C@_02EHCHHCKH@?$DM?$DN@ 1002df78     jsopcode.obj
+ 0002:00000f7c       ??_C@_02GHFEHLK@gt@        1002df7c     jsopcode.obj
+ 0002:00000f80       ??_C@_01PPODPGHN@?$DO@     1002df80     jsopcode.obj
+ 0002:00000f84       ??_C@_02FFKMGEKK@ge@       1002df84     jsopcode.obj
+ 0002:00000f88       ??_C@_02EEKDKGMJ@?$DO?$DN@ 1002df88     jsopcode.obj
+ 0002:00000f8c       ??_C@_03FENIFPPO@lsh@      1002df8c     jsopcode.obj
+ 0002:00000f90       ??_C@_02FODMEDOG@?$DM?$DM@ 1002df90     jsopcode.obj
+ 0002:00000f94       ??_C@_03OEBOHPFC@rsh@      1002df94     jsopcode.obj
+ 0002:00000f98       ??_C@_02GPIOPFAK@?$DO?$DO@ 1002df98     jsopcode.obj
+ 0002:00000f9c       ??_C@_04DCEKDIOM@ursh@     1002df9c     jsopcode.obj
+ 0002:00000fa4       ??_C@_03KBHPHMJG@?$DO?$DO?$DO@ 1002dfa4     jsopcode.obj
+ 0002:00000fa8       ??_C@_03BDGOHNNK@add@      1002dfa8     jsopcode.obj
+ 0002:00000fac       ??_C@_01MIFGBAGJ@?$CL@     1002dfac     jsopcode.obj
+ 0002:00000fb0       ??_C@_03KCMAIMAP@sub@      1002dfb0     jsopcode.obj
+ 0002:00000fb4       ??_C@_01JOAMLHOP@?9@       1002dfb4     jsopcode.obj
+ 0002:00000fb8       ??_C@_03IMIFIBCN@mul@      1002dfb8     jsopcode.obj
+ 0002:00000fbc       ??_C@_01NBENCBCI@?$CK@     1002dfbc     jsopcode.obj
+ 0002:00000fc0       ??_C@_03FEJMGOGI@div@      1002dfc0     jsopcode.obj
+ 0002:00000fc4       ??_C@_01KMDKNFGN@?1@       1002dfc4     jsopcode.obj
+ 0002:00000fc8       ??_C@_03FFONCNID@mod@      1002dfc8     jsopcode.obj
+ 0002:00000fcc       ??_C@_01FGNFDNOH@?$CF@     1002dfcc     jsopcode.obj
+ 0002:00000fd0       ??_C@_03NJKJADM@not@       1002dfd0     jsopcode.obj
+ 0002:00000fd4       ??_C@_01DCLJPIOD@?$CB@     1002dfd4     jsopcode.obj
+ 0002:00000fd8       ??_C@_06IODCNFAP@bitnot@   1002dfd8     jsopcode.obj
+ 0002:00000fe0       ??_C@_01PJKLJHI@?$HO@      1002dfe0     jsopcode.obj
+ 0002:00000fe4       ??_C@_03GBOCFEHI@neg@      1002dfe4     jsopcode.obj
+ 0002:00000fe8       ??_C@_07JFNJLMGP@delname@  1002dfe8     jsopcode.obj
+ 0002:00000ff0       ??_C@_07DMJEFPIH@delprop@  1002dff0     jsopcode.obj
+ 0002:00000ff8       ??_C@_07NGKJIOBD@delelem@  1002dff8     jsopcode.obj
+ 0002:00001000       ??_C@_07PNINEPJB@incname@  1002e000     jsopcode.obj
+ 0002:00001008       ??_C@_07FEMAKMHJ@incprop@  1002e008     jsopcode.obj
+ 0002:00001010       ??_C@_07LOPNHNON@incelem@  1002e010     jsopcode.obj
+ 0002:00001018       ??_C@_07GEIPAOLK@decname@  1002e018     jsopcode.obj
+ 0002:00001020       ??_C@_07MNMCONFC@decprop@  1002e020     jsopcode.obj
+ 0002:00001028       ??_C@_07CHPPDMMG@decelem@  1002e028     jsopcode.obj
+ 0002:00001030       ??_C@_07NNHCFHDA@nameinc@  1002e030     jsopcode.obj
+ 0002:00001038       ??_C@_07HLNELID@propinc@   1002e038     jsopcode.obj
+ 0002:00001040       ??_C@_07DNOMODAK@eleminc@  1002e040     jsopcode.obj
+ 0002:00001048       ??_C@_07CDENGAAM@namedec@  1002e048     jsopcode.obj
+ 0002:00001050       ??_C@_07PJICHMLP@propdec@  1002e050     jsopcode.obj
+ 0002:00001058       ??_C@_07MDNDNEDG@elemdec@  1002e058     jsopcode.obj
+ 0002:00001060       ??_C@_07FNJONIJC@getprop@  1002e060     jsopcode.obj
+ 0002:00001068       ??_C@_07KFGPOHED@setprop@  1002e068     jsopcode.obj
+ 0002:00001070       ??_C@_07LHKDAJAG@getelem@  1002e070     jsopcode.obj
+ 0002:00001078       ??_C@_07EPFCDGNH@setelem@  1002e078     jsopcode.obj
+ 0002:00001080       ??_C@_07BLCNHGFP@pushobj@  1002e080     jsopcode.obj
+ 0002:00001088       ??_C@_04MEMAJGDJ@name@     1002e088     jsopcode.obj
+ 0002:00001090       ??_C@_04DDFHDMOL@zero@     1002e090     jsopcode.obj
+ 0002:00001098       ??_C@_01GBGANLPD@0@        1002e098     jsopcode.obj
+ 0002:0000109c       ??_C@_03OHDNLOHO@one@      1002e09c     jsopcode.obj
+ 0002:000010a0       ??_C@_01HIHLOKLC@1@        1002e0a0     jsopcode.obj
+ 0002:000010a4       ??_C@_02FODMLBIE@or@       1002e0a4     jsopcode.obj
+ 0002:000010a8       ??_C@_03BOPJPIAM@and@      1002e0a8     jsopcode.obj
+ 0002:000010ac       ??_C@_0M@JJBPIDCP@tableswitch@ 1002e0ac     jsopcode.obj
+ 0002:000010b8       ??_C@_0N@JOCGOCDM@lookupswitch@ 1002e0b8     jsopcode.obj
+ 0002:000010c8       ??_C@_07NMGBPFLN@closure@  1002e0c8     jsopcode.obj
+ 0002:000010d0       ??_C@_09PAMJPIKA@exportall@ 1002e0d0     jsopcode.obj
+ 0002:000010dc       ??_C@_0L@LPFENAMJ@exportname@ 1002e0dc     jsopcode.obj
+ 0002:000010e8       ??_C@_09MKCBPBA@importall@ 1002e0e8     jsopcode.obj
+ 0002:000010f4       ??_C@_0L@NNIEOLEK@importprop@ 1002e0f4     jsopcode.obj
+ 0002:00001100       ??_C@_0L@DHLJDKNO@importelem@ 1002e100     jsopcode.obj
+ 0002:0000110c       ??_C@_03PCBNCGFH@pos@      1002e10c     jsopcode.obj
+ 0002:00001110       ??_C@_04JCJDPOBL@trap@     1002e110     jsopcode.obj
+ 0002:00001118       ??_C@_06IGLKFLDE@getarg@   1002e118     jsopcode.obj
+ 0002:00001120       ??_C@_06BFCLODOJ@setarg@   1002e120     jsopcode.obj
+ 0002:00001128       ??_C@_06GCKBMPCP@getvar@   1002e128     jsopcode.obj
+ 0002:00001130       ??_C@_06PBDAHHPC@setvar@   1002e130     jsopcode.obj
+ 0002:00001138       ??_C@_06JNNCGBKK@uint16@   1002e138     jsopcode.obj
+ 0002:00001140       ??_C@_07NDJLBFHF@newinit@  1002e140     jsopcode.obj
+ 0002:00001148       ??_C@_07JLECNOM@endinit@   1002e148     jsopcode.obj
+ 0002:00001150       ??_C@_08PGJKFFPF@initprop@ 1002e150     jsopcode.obj
+ 0002:0000115c       ??_C@_08BMKHIEGB@initelem@ 1002e15c     jsopcode.obj
+ 0002:00001168       ??_C@_08LHDAPKLE@defsharp@ 1002e168     jsopcode.obj
+ 0002:00001174       ??_C@_08IHLHIOLH@usesharp@ 1002e174     jsopcode.obj
+ 0002:00001180       ??_C@_06GOICJLDI@incarg@   1002e180     jsopcode.obj
+ 0002:00001188       ??_C@_06IKJJAPCD@incvar@   1002e188     jsopcode.obj
+ 0002:00001190       ??_C@_06GFJCAKDL@decarg@   1002e190     jsopcode.obj
+ 0002:00001198       ??_C@_06IBIJJOCA@decvar@   1002e198     jsopcode.obj
+ 0002:000011a0       ??_C@_06GIBNAGIA@arginc@   1002e1a0     jsopcode.obj
+ 0002:000011a8       ??_C@_06OHCGMMAH@varinc@   1002e1a8     jsopcode.obj
+ 0002:000011b0       ??_C@_06JGCCDBLM@argdec@   1002e1b0     jsopcode.obj
+ 0002:000011b8       ??_C@_06BJBJPLDL@vardec@   1002e1b8     jsopcode.obj
+ 0002:000011c0       ??_C@_08FLAIPIJE@toobject@ 1002e1c0     jsopcode.obj
+ 0002:000011cc       ??_C@_08LIDPCCNJ@forname2@ 1002e1cc     jsopcode.obj
+ 0002:000011d8       ??_C@_08BGEHAFHA@forprop2@ 1002e1d8     jsopcode.obj
+ 0002:000011e4       ??_C@_08OBMPGPPM@forelem2@ 1002e1e4     jsopcode.obj
+ 0002:000011f0       ??_C@_04BKMLDDFJ@pop2@     1002e1f0     jsopcode.obj
+ 0002:000011f8       ??_C@_08BBDGBNMM@bindname@ 1002e1f8     jsopcode.obj
+ 0002:00001204       ??_C@_08KMHIAMBF@setname2@ 1002e204     jsopcode.obj
+ 0002:00001210       ??_C@_05JFAPCGDM@throw@    1002e210     jsopcode.obj
+ 0002:00001218       ??_C@_02HAOIJKIC@?$CFc@    1002e218     jsopcode.obj
+ 0002:0000121c       ??_C@_03CPDGCMJG@?2?$CFc@  1002e21c     jsopcode.obj
+ 0002:00001220       ??_C@_06HFADPNPF@?2u?$CF04X@ 1002e220     jsopcode.obj
+ 0002:00001228       ??_C@_06MNBAJCJJ@?2x?$CF02X@ 1002e228     jsopcode.obj
+ 0002:00001230       ??_C@_03HIJPJGOM@?$CF?$CKs@ 1002e230     jsopcode.obj
+ 0002:00001234       ??_C@_04ENHBHKMJ@?$CI?$CFs?$CJ@ 1002e234     jsopcode.obj
+ 0002:0000123c       ??_C@_0BA@IFGJNCMA@?7switch?5?$CI?$CFs?$CJ?5?$HL?6@ 1002e23c     jsopcode.obj
+ 0002:0000124c       ??_C@_0L@CKOLEHCD@?7default?3?6@ 1002e24c     jsopcode.obj
+ 0002:00001258       ??_C@_0L@MBLIINMP@?7case?5?$CFs?3?6@ 1002e258     jsopcode.obj
+ 0002:00001264       ??_C@_03FHFHMOA@?7?$HN?6@  1002e264     jsopcode.obj
+ 0002:00001268       ??_C@_08EPEHIMMI@?$CFs?5?$CFs?5?$CFs@ 1002e268     jsopcode.obj
+ 0002:00001274       ??_C@_04HDOCAJNK@?$CFs?$CFs@ 1002e274     jsopcode.obj
+ 0002:0000127c       ??_C@_06HNHFAIIH@?7do?5?$HL?6@ 1002e27c     jsopcode.obj
+ 0002:00001284       ??_C@_09LGNBDALG@?7for?5?$CI?$CFs?$DL@ 1002e284     jsopcode.obj
+ 0002:00001290       ??_C@_03EEBNCBOD@?5?$CFs@  1002e290     jsopcode.obj
+ 0002:00001294       ??_C@_01ICJEACDI@?$DL@     1002e294     jsopcode.obj
+ 0002:00001298       ??_C@_04PHHFIFJC@?$CJ?5?$HL?6@ 1002e298     jsopcode.obj
+ 0002:000012a0       ??_C@_05MKIKCIFO@?7?$CFs?3?6@ 1002e2a0     jsopcode.obj
+ 0002:000012a8       ??_C@_07HMEJDCML@?7?$CFs?3?5?$HL?6@ 1002e2a8     jsopcode.obj
+ 0002:000012b0       ??_C@_07CNOECBPE@?7try?5?$HL?6@ 1002e2b0     jsopcode.obj
+ 0002:000012b8       ??_C@_0L@MIHFGJPI@?7?$HN?5catch?5?$CI@ 1002e2b8     jsopcode.obj
+ 0002:000012c4       ??_C@_04OCEBFHH@var?5@     1002e2c4     jsopcode.obj
+ 0002:000012cc       ??_C@_03OFAPEBGM@?$CFs?6@  1002e2cc     jsopcode.obj
+ 0002:000012d0       ??_C@_06OMDHIKNA@?$CFs?0?5?$CFs@ 1002e2d0     jsopcode.obj
+ 0002:000012d8       ??_C@_05MLEIECGJ@?7?$CFs?$DL?6@ 1002e2d8     jsopcode.obj
+ 0002:000012e0       ??_C@_0O@IFMCPKM@?7with?5?$CI?$CFs?$CJ?5?$HL?6@ 1002e2e0     jsopcode.obj
+ 0002:000012f0       ??_C@_08HMJFLDEF@?7?$CFs?5?$CFs?$DL?6@ 1002e2f0     jsopcode.obj
+ 0002:000012fc       ??_C@_0P@CJECBBHI@?7continue?5?$CFs?$DL?6@ 1002e2fc     jsopcode.obj
+ 0002:0000130c       ??_C@_0M@IPCJIEPA@?7continue?$DL?6@ 1002e30c     jsopcode.obj
+ 0002:00001318       ??_C@_0M@MFFFENEH@?7break?5?$CFs?$DL?6@ 1002e318     jsopcode.obj
+ 0002:00001324       ??_C@_08JOPBGJCD@?7break?$DL?6@ 1002e324     jsopcode.obj
+ 0002:00001330       ??_C@_0M@JIBKMAOP@?7if?5?$CI?$CFs?$CJ?5?$HL?6@ 1002e330     jsopcode.obj
+ 0002:0000133c       ??_C@_0L@GEHDDDAE@?7?$HN?5else?5?$HL?6@ 1002e33c     jsopcode.obj
+ 0002:00001348       ??_C@_0P@CLAOHJPH@?7while?5?$CI?$CFs?$CJ?5?$HL?6@ 1002e348     jsopcode.obj
+ 0002:00001358       ??_C@_0N@IKBGMEML@?$CFs?5?$DP?5?$CFs?5?3?5?$CFs@ 1002e358     jsopcode.obj
+ 0002:00001368       ??_C@_0BA@FLKJLPG@?7?$HN?5while?5?$CI?$CFs?$CJ?$DL?6@ 1002e368     jsopcode.obj
+ 0002:00001378       ??_C@_08OGJGECCG@?$CFs?5?$HM?$HM?5?$CFs@ 1002e378     jsopcode.obj
+ 0002:00001384       ??_C@_08DJCALONN@?$CFs?5?$CG?$CG?5?$CFs@ 1002e384     jsopcode.obj
+ 0002:00001390       ??_C@_0L@DABOGDMG@?7for?5?$CI?$CFs?$CFs@ 1002e390     jsopcode.obj
+ 0002:0000139c       ??_C@_03KEMCFGNA@?4?$CFs@  1002e39c     jsopcode.obj
+ 0002:000013a0       ??_C@_04LIFAFMCE@?$FL?$CFs?$FN@ 1002e3a0     jsopcode.obj
+ 0002:000013a8       ??_C@_0L@IMFKDCDK@?5in?5?$CFs?$CJ?5?$HL?6@ 1002e3a8     jsopcode.obj
+ 0002:000013b4       ??_C@_09FGHNNGDI@?$CFs?5?$CFs?$DN?5?$CFs@ 1002e3b4     jsopcode.obj
+ 0002:000013c0       ??_C@_09NEICHOII@?$CFs?$CFs?5?$DN?5?$CFs@ 1002e3c0     jsopcode.obj
+ 0002:000013cc       ??_C@_01ODHLEDKK@?$CI@     1002e3cc     jsopcode.obj
+ 0002:000013d0       ??_C@_01PKGAHCOL@?$CJ@     1002e3d0     jsopcode.obj
+ 0002:000013d4       ??_C@_07LLFIICBM@?$CFs?5?$CFs?$CFs@ 1002e3d4     jsopcode.obj
+ 0002:000013dc       ??_C@_05DNIIFBMG@?$CFs?5?$CFs@ 1002e3dc     jsopcode.obj
+ 0002:000013e4       ??_C@_08KPJIPLPL@?$CFs?5?$CFs?4?$CFs@ 1002e3e4     jsopcode.obj
+ 0002:000013f0       ??_C@_09BEOHPPMJ@?$CFs?5?$CFs?$FL?$CFs?$FN@ 1002e3f0     jsopcode.obj
+ 0002:000013fc       ??_C@_07GFKBPOLL@?$CFs?$CFs?4?$CFs@ 1002e3fc     jsopcode.obj
+ 0002:00001404       ??_C@_08GCPBIHFM@?$CFs?$CFs?$FL?$CFs?$FN@ 1002e404     jsopcode.obj
+ 0002:00001410       ??_C@_07IBFCODGM@?$CFs?4?$CFs?$CFs@ 1002e410     jsopcode.obj
+ 0002:00001418       ??_C@_08DIHNHAFI@?$CFs?$FL?$CFs?$FN?$CFs@ 1002e418     jsopcode.obj
+ 0002:00001424       ??_C@_05NNFHCGPF@?$CFs?4?$CFs@ 1002e424     jsopcode.obj
+ 0002:0000142c       ??_C@_0N@JDOMPHPP@?$CFs?4?$CFs?5?$CFs?$DN?5?$CFs@ 1002e42c     jsopcode.obj
+ 0002:0000143c       ??_C@_0L@JMFDNEKJ@?$CFs?4?$CFs?5?$DN?5?$CFs@ 1002e43c     jsopcode.obj
+ 0002:00001448       ??_C@_06PDCNBNBD@?$CFs?$FL?$CFs?$FN@ 1002e448     jsopcode.obj
+ 0002:00001450       ??_C@_0O@GOKOLDNP@?$CFs?$FL?$CFs?$FN?5?$CFs?$DN?5?$CFs@ 1002e450     jsopcode.obj
+ 0002:00001460       ??_C@_0M@EOIMHNNM@?$CFs?$FL?$CFs?$FN?5?$DN?5?$CFs@ 1002e460     jsopcode.obj
+ 0002:0000146c       ??_C@_06DHDHKLMA@var?5?$CFs@ 1002e46c     jsopcode.obj
+ 0002:00001474       ??_C@_02DKCKIIND@?$CFs@    1002e474     jsopcode.obj
+ 0002:00001478       ??_C@_02GMHACPFF@?$CFu@    1002e478     jsopcode.obj
+ 0002:0000147c       ??_C@_01NEMOKFLO@?$DN@     1002e47c     jsopcode.obj
+ 0002:00001480       ??_C@_0L@IEEBOEGO@?$CFs?5?$CFc?$CFs?5?$CFs@ 1002e480     jsopcode.obj
+ 0002:0000148c       ??_C@_0L@GHJBBNLE@?7export?5?$CK?6@ 1002e48c     jsopcode.obj
+ 0002:00001498       ??_C@_0M@DFMHENIL@?7export?5?$CFs?6@ 1002e498     jsopcode.obj
+ 0002:000014a4       ??_C@_0O@DOHOHJKI@?7import?5?$CFs?4?$CK?6@ 1002e4a4     jsopcode.obj
+ 0002:000014b4       ??_C@_0P@CBJPPOKA@?7import?5?$CFs?4?$CFs?6@ 1002e4b4     jsopcode.obj
+ 0002:000014c4       ??_C@_0BA@BOAEHANL@?7import?5?$CFs?$FL?$CFs?$FN?6@ 1002e4c4     jsopcode.obj
+ 0002:000014d4       ??_C@_06IIICGEKJ@?$CD?$CFu?$DN?$CFc@ 1002e4d4     jsopcode.obj
+ 0002:000014dc       ??_C@_01HCONENDN@?$HL@     1002e4dc     jsopcode.obj
+ 0002:000014e0       ??_C@_01OHGJGJJP@?$FL@     1002e4e0     jsopcode.obj
+ 0002:000014e4       ??_C@_06HCFNFKLM@?$CFs?$CFs?$CFc@ 1002e4e4     jsopcode.obj
+ 0002:000014ec       ??_C@_09FMCILOOI@?$CFs?$CFs?$CFs?3?$CFs@ 1002e4ec     jsopcode.obj
+ 0002:000014f8       ??_C@_06DIJPEION@?$CFs?$CFs?$CFs@ 1002e4f8     jsopcode.obj
+ 0002:00001500       ??_C@_06MCEAHGPI@?$CD?$CFu?$DN?$CFs@ 1002e500     jsopcode.obj
+ 0002:00001508       ??_C@_04MEMDNPOA@?$CD?$CFu?$CD@ 1002e508     jsopcode.obj
+ 0002:00001510       ??_C@_01EEMJAFIK@?6@       1002e510     jsopcode.obj
+ 0002:00001514       ??_C@_01GPOEFGEJ@?7@       1002e514     jsopcode.obj
+ 0002:00001518       ??_C@_0N@KKCKDLJD@function?5?$CFs?$CI@ 1002e518     jsopcode.obj
+ 0002:00001528       ??_C@_04KHEKMLOH@?0?5?$CFs@ 1002e528     jsopcode.obj
+ 0002:00001530       ??_C@_0BA@KPEMAILM@?7?$FLnative?5code?$FN?6@ 1002e530     jsopcode.obj
+ 0002:00001540       ??_C@_02JFPOBKNJ@?7?$HN@   1002e540     jsopcode.obj
+ 0002:00001544       ??_C@_0BL@LAEPIBBK@js_DecompileValueGenerator@ 1002e544     jsopcode.obj
+ 0002:00001560       ??_C@_09LMMMPEKD@increment@ 1002e560     jsparse.obj
+ 0002:0000156c       ??_C@_09MLGHOBMO@decrement@ 1002e56c     jsparse.obj
+ 0002:00001578       ??_C@_0BL@KLFJHFJF@missing?5?$DL?5before?5statement@ 1002e578     jsparse.obj
+ 0002:00001594       ??_C@_0CD@PPKHJKHD@missing?5?$CI?5before?5formal?5paramete@ 1002e594     jsparse.obj
+ 0002:000015b8       ??_C@_0CC@KGHGABGB@missing?5?$CJ?5after?5formal?5parameter@ 1002e5b8     jsparse.obj
+ 0002:000015dc       ??_C@_0BP@JPAGHEBF@missing?5?$HL?5before?5function?5body@ 1002e5dc     jsparse.obj
+ 0002:000015fc       ??_C@_0BO@OGBPLBDO@missing?5?$HN?5after?5function?5body@ 1002e5fc     jsparse.obj
+ 0002:0000161c       ??_C@_0BL@ENIDABMM@missing?5?$CI?5before?5condition@ 1002e61c     jsparse.obj
+ 0002:00001638       ??_C@_0BK@DGHJAJCE@missing?5?$CJ?5after?5condition@ 1002e638     jsparse.obj
+ 0002:00001654       ??_C@_0CB@MKCKGGAE@missing?5name?5in?5import?5statement@ 1002e654     jsparse.obj
+ 0002:00001678       ??_C@_0BO@HIAMACDD@missing?5name?5after?5?4?5operator@ 1002e678     jsparse.obj
+ 0002:00001698       ??_C@_0BO@PPINPHMB@missing?5?$FN?5in?5index?5expression@ 1002e698     jsparse.obj
+ 0002:000016b8       ??_C@_0BK@EHMAJPGO@invalid?5import?5expression@ 1002e6b8     jsparse.obj
+ 0002:000016d4       ??_C@_0CB@MDEMONNN@missing?5name?5in?5export?5statement@ 1002e6d4     jsparse.obj
+ 0002:000016f8       ??_C@_0CD@EGFIAOME@missing?5?$CI?5before?5switch?5expressi@ 1002e6f8     jsparse.obj
+ 0002:0000171c       ??_C@_0CC@BPIJJFNG@missing?5?$CJ?5after?5switch?5expressio@ 1002e71c     jsparse.obj
+ 0002:00001740       ??_C@_0BN@GKIEBKJC@missing?5?$HL?5before?5switch?5body@ 1002e740     jsparse.obj
+ 0002:00001760       ??_C@_0BG@MNOEKHKM@too?5many?5switch?5cases@ 1002e760     jsparse.obj
+ 0002:00001778       ??_C@_0BN@FJMFEAFF@more?5than?5one?5switch?5default@ 1002e778     jsparse.obj
+ 0002:00001798       ??_C@_0BJ@INDEDFCP@invalid?5switch?5statement@ 1002e798     jsparse.obj
+ 0002:000017b4       ??_C@_0BL@DKNMFNHK@missing?5?3?5after?5case?5label@ 1002e7b4     jsparse.obj
+ 0002:000017d0       ??_C@_0CB@NNFFCIFJ@missing?5while?5after?5do?9loop?5body@ 1002e7d0     jsparse.obj
+ 0002:000017f4       ??_C@_0BE@GGOEAMMM@missing?5?$CI?5after?5for@ 1002e7f4     jsparse.obj
+ 0002:00001808       ??_C@_0BJ@PKGAPNP@invalid?5for?1in?5variables@ 1002e808     jsparse.obj
+ 0002:00001824       ??_C@_0BO@LIOLBBMB@invalid?5for?1in?5left?9hand?5side@ 1002e824     jsparse.obj
+ 0002:00001844       ??_C@_0CF@NNPEBJOA@missing?5?$DL?5after?5for?9loop?5initial@ 1002e844     jsparse.obj
+ 0002:0000186c       ??_C@_0CD@DJJBMHED@missing?5?$DL?5after?5for?9loop?5conditi@ 1002e86c     jsparse.obj
+ 0002:00001890       ??_C@_0CB@DJIPPKJA@missing?5?$CJ?5after?5for?9loop?5control@ 1002e890     jsparse.obj
+ 0002:000018b4       ??_C@_0BA@NCOMDAMF@label?5not?5found@ 1002e8b4     jsparse.obj
+ 0002:000018c4       ??_C@_0O@HDKAADL@invalid?5break@ 1002e8c4     jsparse.obj
+ 0002:000018d4       ??_C@_0BB@KEGCMCKG@invalid?5continue@ 1002e8d4     jsparse.obj
+ 0002:000018e8       ??_C@_0CH@DMFNELAG@missing?5?$CI?5before?5with?9statement?5@ 1002e8e8     jsparse.obj
+ 0002:00001910       ??_C@_0CG@LNJPJOAN@missing?5?$CJ?5after?5with?9statement?5o@ 1002e910     jsparse.obj
+ 0002:00001938       ??_C@_0P@KCHDNNOF@invalid?5return@ 1002e938     jsparse.obj
+ 0002:00001948       ??_C@_0CA@PGJGMGMO@missing?5?$HN?5in?5compound?5statement@ 1002e948     jsparse.obj
+ 0002:00001968       ??_C@_0O@MPOPIKLL@invalid?5label@ 1002e968     jsparse.obj
+ 0002:00001978       ??_C@_0BA@MAMHIOCN@duplicate?5label@ 1002e978     jsparse.obj
+ 0002:00001988       ??_C@_0BG@COKAAOPH@missing?5variable?5name@ 1002e988     jsparse.obj
+ 0002:000019a0       ??_C@_0CA@HPIDICEC@invalid?5variable?5initialization@ 1002e9a0     jsparse.obj
+ 0002:000019c0       ??_C@_0CC@CGEIPGIJ@invalid?5assignment?5left?9hand?5sid@ 1002e9c0     jsparse.obj
+ 0002:000019e4       ??_C@_0CE@OIBFIALM@missing?5?3?5in?5conditional?5express@ 1002e9e4     jsparse.obj
+ 0002:00001a08       ??_C@_0BD@FPMCHBKD@invalid?5?$CFs?5operand@ 1002ea08     jsparse.obj
+ 0002:00001a1c       ??_C@_0BO@BOEEGDBE@missing?5?$CJ?5after?5argument?5list@ 1002ea1c     jsparse.obj
+ 0002:00001a3c       ??_C@_0BP@HEDPMHFP@too?5many?5constructor?5arguments@ 1002ea3c     jsparse.obj
+ 0002:00001a5c       ??_C@_0BM@OKOLOEIA@too?5many?5function?5arguments@ 1002ea5c     jsparse.obj
+ 0002:00001a78       ??_C@_0BN@CHGGFJFE@missing?5?$FN?5after?5element?5list@ 1002ea78     jsparse.obj
+ 0002:00001a98       ??_C@_0BE@FEHHKDNN@invalid?5property?5id@ 1002ea98     jsparse.obj
+ 0002:00001aac       ??_C@_0BM@JOJKGFAH@missing?5?3?5after?5property?5id@ 1002eaac     jsparse.obj
+ 0002:00001ac8       ??_C@_0BO@PKGALNFL@missing?5?$HN?5after?5property?5list@ 1002eac8     jsparse.obj
+ 0002:00001ae8       ??_C@_0BL@LABLFKFJ@missing?5?$CJ?5in?5parenthetical@ 1002eae8     jsparse.obj
+ 0002:00001b04       ??_C@_0BM@MNFKDDOL@?$CFs?5is?5a?5reserved?5identifier@ 1002eb04     jsparse.obj
+ 0002:00001b20       ??_C@_0N@MNJHOOI@syntax?5error@ 1002eb20     jsparse.obj
+ 0002:00001b30       ??_C@_0CC@EIMLBHMK@invalid?5sharp?5variable?5definitio@ 1002eb30     jsparse.obj
+ 0002:00001b54       ??_C@_06OEKOLKIL@source@   1002eb54     jsregexp.obj
+ 0002:00001b5c       ??_C@_06FJKEMHGD@global@   1002eb5c     jsregexp.obj
+ 0002:00001b64       ??_C@_0L@OAIKLFHJ@ignoreCase@ 1002eb64     jsregexp.obj
+ 0002:00001b70       ??_C@_09LFKFIMDC@lastIndex@ 1002eb70     jsregexp.obj
+ 0002:00001b7c       ??_C@_05DFJCHPDH@input@    1002eb7c     jsregexp.obj
+ 0002:00001b84       ??_C@_09HCOPNKIA@multiline@ 1002eb84     jsregexp.obj
+ 0002:00001b90       ??_C@_09LCDCGAIJ@lastMatch@ 1002eb90     jsregexp.obj
+ 0002:00001b9c       ??_C@_09HKMGPFCE@lastParen@ 1002eb9c     jsregexp.obj
+ 0002:00001ba8       ??_C@_0M@EOJHIB@leftContext@ 1002eba8     jsregexp.obj
+ 0002:00001bb4       ??_C@_0N@HAEBCAMB@rightContext@ 1002ebb4     jsregexp.obj
+ 0002:00001bc4       ??_C@_02PJKHMPGD@$1@       1002ebc4     jsregexp.obj
+ 0002:00001bc8       ??_C@_02NCIKJMKA@$2@       1002ebc8     jsregexp.obj
+ 0002:00001bcc       ??_C@_02MLJBKNOB@$3@       1002ebcc     jsregexp.obj
+ 0002:00001bd0       ??_C@_02IENADLCG@$4@       1002ebd0     jsregexp.obj
+ 0002:00001bd4       ??_C@_02JNMLAKGH@$5@       1002ebd4     jsregexp.obj
+ 0002:00001bd8       ??_C@_02LGOGFJKE@$6@       1002ebd8     jsregexp.obj
+ 0002:00001bdc       ??_C@_02KPPNGIOF@$7@       1002ebdc     jsregexp.obj
+ 0002:00001be0       ??_C@_02CIGFHECK@$8@       1002ebe0     jsregexp.obj
+ 0002:00001be4       ??_C@_02DBHOEFGL@$9@       1002ebe4     jsregexp.obj
+ 0002:00001be8       ??_C@_06HMOFAFLK@RegExp@   1002ebe8     jsregexp.obj
+ 0002:00001bf0       ??_C@_07OLJGFCKG@compile@  1002ebf0     jsregexp.obj
+ 0002:00001bf8       ??_C@_04MGEIEJAD@exec@     1002ebf8     jsregexp.obj
+ 0002:00001c00       ??_C@_04CEJDCDCH@test@     1002ec00     jsregexp.obj
+ 0002:00001c08       ??_C@_0BG@FHHKAGHA@invalid?5quantifier?5?$CFs@ 1002ec08     jsregexp.obj
+ 0002:00001c20       ??_C@_0BF@NJFCDKHD@overlarge?5minimum?5?$CFs@ 1002ec20     jsregexp.obj
+ 0002:00001c38       ??_C@_0BF@BFFPEBHM@overlarge?5maximum?5?$CFs@ 1002ec38     jsregexp.obj
+ 0002:00001c50       ??_C@_0BN@PBNOJDEN@maximum?5?$CFs?5less?5than?5minimum@ 1002ec50     jsregexp.obj
+ 0002:00001c70       ??_C@_0BD@ILFADBFO@zero?5quantifier?5?$CFs@ 1002ec70     jsregexp.obj
+ 0002:00001c84       ??_C@_0BL@BMNIBBNC@unterminated?5quantifier?5?$CFs@ 1002ec84     jsregexp.obj
+ 0002:00001ca0       ??_C@_0CL@POAMENII@regular?5expression?5before?5?$CK?5coul@ 1002eca0     jsregexp.obj
+ 0002:00001ccc       ??_C@_0CL@HJKKIGML@regular?5expression?5before?5?$CL?5coul@ 1002eccc     jsregexp.obj
+ 0002:00001cf8       ??_C@_0BO@KNLIFFNB@unterminated?5parenthetical?5?$CFs@ 1002ecf8     jsregexp.obj
+ 0002:00001d18       ??_C@_0CA@EDMHMLKJ@unterminated?5character?5class?5?$CFs@ 1002ed18     jsregexp.obj
+ 0002:00001d38       ??_C@_0CB@KHPGLFOM@trailing?5?2?5in?5regular?5expression@ 1002ed38     jsregexp.obj
+ 0002:00001d5c       ??_C@_0CB@FJOGDKEF@invalid?5range?5in?5character?5class@ 1002ed5c     jsregexp.obj
+ 0002:00001d80       ??_C@_0CD@HKOGKLGM@invalid?5regular?5expression?5flag?5@ 1002ed80     jsregexp.obj
+ 0002:00001da4       ??_C@_0L@CNFGBNOG@res?9?$DOinput@ 1002eda4     jsregexp.obj
+ 0002:00001db0       ??_C@_01KBJDNOO@i@         1002edb0     jsregexp.obj
+ 0002:00001db4       ??_C@_01JEJKBAGA@g@        1002edb4     jsregexp.obj
+ 0002:00001db8       ??_C@_0BG@LAMLMNPB@no?5input?5for?5?1?$CFs?1?$CFs?$CFs@ 1002edb8     jsregexp.obj
+ 0002:00001dd0       ??_C@_02CNJIJEK@$_@        1002edd0     jsregexp.obj
+ 0002:00001dd4       ??_C@_02FAJBAEPJ@$?$CK@    1002edd4     jsregexp.obj
+ 0002:00001dd8       ??_C@_02PMCEELPF@$?$CG@    1002edd8     jsregexp.obj
+ 0002:00001ddc       ??_C@_02EJIKDFLI@$?$CL@    1002eddc     jsregexp.obj
+ 0002:00001de0       ??_C@_02FKAHKDHG@$?$GA@    1002ede0     jsregexp.obj
+ 0002:00001de4       ??_C@_02OFDPHKLE@$?8@      1002ede4     jsregexp.obj
+ 0002:00001de8       ??_C@_05ELPHFHOI@break@    1002ede8     jsscan.obj
+ 0002:00001df0       ??_C@_04CKOINMPC@case@     1002edf0     jsscan.obj
+ 0002:00001df8       ??_C@_07DLHCIBDH@default@  1002edf8     jsscan.obj
+ 0002:00001e00       ??_C@_02KNAFDCHJ@do@       1002ee00     jsscan.obj
+ 0002:00001e04       ??_C@_04FHMCPBIP@else@     1002ee04     jsscan.obj
+ 0002:00001e0c       ??_C@_06NKNNMLDJ@export@   1002ee0c     jsscan.obj
+ 0002:00001e14       ??_C@_04MKNNKNJH@with@     1002ee14     jsscan.obj
+ 0002:00001e1c       ??_C@_07MKBLAIAL@finally@  1002ee1c     jsscan.obj
+ 0002:00001e24       ??_C@_08IMFJLGFD@abstract@ 1002ee24     jsscan.obj
+ 0002:00001e30       ??_C@_04IHGKJMLH@byte@     1002ee30     jsscan.obj
+ 0002:00001e38       ??_C@_04ENMBGAPA@char@     1002ee38     jsscan.obj
+ 0002:00001e40       ??_C@_05ENKANFLO@class@    1002ee40     jsscan.obj
+ 0002:00001e48       ??_C@_05BNCCCJPP@const@    1002ee48     jsscan.obj
+ 0002:00001e50       ??_C@_06BNJCAIGJ@double@   1002ee50     jsscan.obj
+ 0002:00001e58       ??_C@_07IMAFGOBG@extends@  1002ee58     jsscan.obj
+ 0002:00001e60       ??_C@_05FPBGKCKL@final@    1002ee60     jsscan.obj
+ 0002:00001e68       ??_C@_05KNFBNCOH@float@    1002ee68     jsscan.obj
+ 0002:00001e70       ??_C@_0L@FMDKPCDN@implements@ 1002ee70     jsscan.obj
+ 0002:00001e7c       ??_C@_06EOGGDCGF@import@   1002ee7c     jsscan.obj
+ 0002:00001e84       ??_C@_03JBIPMCLC@int@      1002ee84     jsscan.obj
+ 0002:00001e88       ??_C@_09NFKLEKPH@interface@ 1002ee88     jsscan.obj
+ 0002:00001e94       ??_C@_04GOKPGOLB@long@     1002ee94     jsscan.obj
+ 0002:00001e9c       ??_C@_06HIDILOEA@native@   1002ee9c     jsscan.obj
+ 0002:00001ea4       ??_C@_07KNEGBPNO@package@  1002eea4     jsscan.obj
+ 0002:00001eac       ??_C@_07NMPLPEPB@private@  1002eeac     jsscan.obj
+ 0002:00001eb4       ??_C@_09IPOLMLK@protected@ 1002eeb4     jsscan.obj
+ 0002:00001ec0       ??_C@_06EOMAMIIF@public@   1002eec0     jsscan.obj
+ 0002:00001ec8       ??_C@_05BFKKPKCG@short@    1002eec8     jsscan.obj
+ 0002:00001ed0       ??_C@_06GGHJAEBN@static@   1002eed0     jsscan.obj
+ 0002:00001ed8       ??_C@_05MKJDPMKP@super@    1002eed8     jsscan.obj
+ 0002:00001ee0       ??_C@_0N@OPMHAFME@synchronized@ 1002eee0     jsscan.obj
+ 0002:00001ef0       ??_C@_06CLOIFJJE@throws@   1002eef0     jsscan.obj
+ 0002:00001ef8       ??_C@_09OGDMPJBP@transient@ 1002eef8     jsscan.obj
+ 0002:00001f04       ??_C@_08PABEKFH@volatile@  1002ef04     jsscan.obj
+ 0002:00001f10       ??_C@_08BJECCCMA@debugger@ 1002ef10     jsscan.obj
+ 0002:00001f1c       ??_C@_04DBJPMPLO@enum@     1002ef1c     jsscan.obj
+ 0002:00001f24       ??_C@_0BD@JJKJLDF@JavaScript?5error?3?5@ 1002ef24     jsscan.obj
+ 0002:00001f38       ??_C@_04ONKFDMMC@?$CFs?0?5@ 1002ef38     jsscan.obj
+ 0002:00001f40       ??_C@_09NFJFCEEL@line?5?$CFu?3?5@ 1002ef40     jsscan.obj
+ 0002:00001f4c       ??_C@_07CCCONLPH@?$CFs?3?6?$CFs?6@ 1002ef4c     jsscan.obj
+ 0002:00001f54       ??_C@_0BB@BDICAHCI@missing?5exponent@ 1002ef54     jsscan.obj
+ 0002:00001f68       ??_C@_0CE@NMDPBFF@floating?5point?5literal?5out?5of?5ra@ 1002ef68     jsscan.obj
+ 0002:00001f8c       ??_C@_0BK@EIHHFAGI@integer?5literal?5too?5large@ 1002ef8c     jsscan.obj
+ 0002:00001fa8       ??_C@_0BM@JGDPPKHO@unterminated?5string?5literal@ 1002efa8     jsscan.obj
+ 0002:00001fc4       ??_C@_0P@CHKDJPBN@nested?5comment@ 1002efc4     jsscan.obj
+ 0002:00001fd4       ??_C@_0BF@DABAKMIE@unterminated?5comment@ 1002efd4     jsscan.obj
+ 0002:00001fec       ??_C@_0CI@MFEJIGLF@unterminated?5regular?5expression?5@ 1002efec     jsscan.obj
+ 0002:00002014       ??_C@_0CG@LJCEHGAB@invalid?5flag?5after?5regular?5expre@ 1002f014     jsscan.obj
+ 0002:0000203c       ??_C@_0CA@LJGJKIKB@overlarge?5sharp?5variable?5number@ 1002f03c     jsscan.obj
+ 0002:0000205c       ??_C@_0BC@PBFPLOF@illegal?5character@ 1002f05c     jsscan.obj
+ 0002:00002070       ??_C@_06NANJHIPM@freeze@   1002f070     jsscript.obj
+ 0002:00002078       ??_C@_06CEFAHBNL@Script@   1002f078     jsscript.obj
+ 0002:00002080       ??_C@_0BK@KJIEGEKJ@Script?4prototype?4toSource@ 1002f080     jsscript.obj
+ 0002:0000209c       ??_C@_0BK@MPEDGLKO@Script?4prototype?4toString@ 1002f09c     jsscript.obj
+ 0002:000020b8       _js_X                      1002f0b8     jsstr.obj
+ 0002:000024b8       _js_Y                      1002f4b8     jsstr.obj
+ 0002:00004338       _js_A                      10031338     jsstr.obj
+ 0002:00004628       ??_C@_06CHNIFGOF@escape@   10031628     jsstr.obj
+ 0002:00004630       ??_C@_08CDOIKJCG@unescape@ 10031630     jsstr.obj
+ 0002:0000463c       ??_C@_06ENNEIMBA@String@   1003163c     jsstr.obj
+ 0002:00004644       ??_C@_05JHEGFHLM@quote@    10031644     jsstr.obj
+ 0002:0000464c       ??_C@_09MJALBNED@substring@ 1003164c     jsstr.obj
+ 0002:00004658       ??_C@_0M@IMBDOEKL@toLowerCase@ 10031658     jsstr.obj
+ 0002:00004664       ??_C@_0M@COBEMKDA@toUpperCase@ 10031664     jsstr.obj
+ 0002:00004670       ??_C@_06GDAFJGCB@charAt@   10031670     jsstr.obj
+ 0002:00004678       ??_C@_0L@OMBDKGHG@charCodeAt@ 10031678     jsstr.obj
+ 0002:00004684       ??_C@_07KKKNJHGA@indexOf@  10031684     jsstr.obj
+ 0002:0000468c       ??_C@_0M@EBBPCIAD@lastIndexOf@ 1003168c     jsstr.obj
+ 0002:00004698       ??_C@_05FNONLPDI@match@    10031698     jsstr.obj
+ 0002:000046a0       ??_C@_06GFPLNGOC@search@   100316a0     jsstr.obj
+ 0002:000046a8       ??_C@_07CLEHDIEJ@replace@  100316a8     jsstr.obj
+ 0002:000046b0       ??_C@_05EHPMMFBK@split@    100316b0     jsstr.obj
+ 0002:000046b8       ??_C@_06DAHFIGOC@substr@   100316b8     jsstr.obj
+ 0002:000046c0       ??_C@_04PJDGFHHN@bold@     100316c0     jsstr.obj
+ 0002:000046c8       ??_C@_07NKJJMOEI@italics@  100316c8     jsstr.obj
+ 0002:000046d0       ??_C@_05OFLEIIDM@fixed@    100316d0     jsstr.obj
+ 0002:000046d8       ??_C@_08MNMOIJPF@fontsize@ 100316d8     jsstr.obj
+ 0002:000046e4       ??_C@_09CEGAKJMA@fontcolor@ 100316e4     jsstr.obj
+ 0002:000046f0       ??_C@_04OHHBHOGB@link@     100316f0     jsstr.obj
+ 0002:000046f8       ??_C@_06DCOEMOC@anchor@    100316f8     jsstr.obj
+ 0002:00004700       ??_C@_06LGJEBFOF@strike@   10031700     jsstr.obj
+ 0002:00004708       ??_C@_05KJDGBEEG@small@    10031708     jsstr.obj
+ 0002:00004710       ??_C@_03CCCOBCKE@big@      10031710     jsstr.obj
+ 0002:00004714       ??_C@_05NFKNIGIO@blink@    10031714     jsstr.obj
+ 0002:0000471c       ??_C@_03NKDEPMNM@sup@      1003171c     jsstr.obj
+ 0002:00004720       ??_C@_0N@NFKBBICO@fromCharCode@ 10031720     jsstr.obj
+ 0002:00004730       ??_C@_0BO@JPGPALCE@invalid?5string?5escape?5mask?5?$CFx@ 10031730     jsstr.obj
+ 0002:00004750       ??_C@_0P@GJHOOPHB@mdata?4arrayobj@ 10031750     jsstr.obj
+ 0002:00004760       ??_C@_01HMGJMAIH@B@        10031760     jsstr.obj
+ 0002:00004764       ??_C@_01JPJNBJEM@I@        10031764     jsstr.obj
+ 0002:00004768       ??_C@_02LFNMDINB@TT@       10031768     jsstr.obj
+ 0002:0000476c       ??_C@_04IJMKNFPK@FONT@     1003176c     jsstr.obj
+ 0002:00004774       ??_C@_09BHFBIGHP@FONT?5SIZE@ 10031774     jsstr.obj
+ 0002:00004780       ??_C@_0L@LMFDHIFD@FONT?5COLOR@ 10031780     jsstr.obj
+ 0002:0000478c       ??_C@_01FHEEJDEE@A@        1003178c     jsstr.obj
+ 0002:00004790       ??_C@_06FOLGCIHD@A?5HREF@  10031790     jsstr.obj
+ 0002:00004798       ??_C@_06LGGECHNJ@A?5NAME@  10031798     jsstr.obj
+ 0002:000047a0       ??_C@_06LCLPMLDH@STRIKE@   100317a0     jsstr.obj
+ 0002:000047a8       ??_C@_05GCKAPDAI@SMALL@    100317a8     jsstr.obj
+ 0002:000047b0       ??_C@_03CPNFNPNI@BIG@      100317b0     jsstr.obj
+ 0002:000047b4       ??_C@_05BODLGBMA@BLINK@    100317b4     jsstr.obj
+ 0002:000047bc       ??_C@_03NHMPDBKA@SUP@      100317bc     jsstr.obj
+ 0002:000047c0       ??_C@_03KPDLEBHD@SUB@      100317c0     jsstr.obj
+ 0002:000047d0       __xmm@46454443424139383736353433323130 100317d0     jsstr.obj
+ 0002:000047e0       ??_C@_0BK@FHPKCMJG@illegal?5seek?5beyond?5start@ 100317e0     jsxdrapi.obj
+ 0002:000047fc       ??_C@_0BI@OMICCFAI@illegal?5seek?5beyond?5end@ 100317fc     jsxdrapi.obj
+ 0002:00004814       ??_C@_0BH@CFJFBMMJ@illegal?5end?9based?5seek@ 10031814     jsxdrapi.obj
+ 0002:0000482c       ??_C@_0BI@BEAPLGGK@unknown?5seek?5whence?3?5?$CFd@ 1003182c     jsxdrapi.obj
+ 0002:00004844       ??_C@_0CA@HPGPKGNO@unknown?5jsval?5type?5?$CF?$CDlx?5for?5XDR@ 10031844     jsxdrapi.obj
+ 0002:000048ac       __pDefaultRawDllMain       100318ac     MSVCRT:dll_dllmain.obj
+ 0002:000048ac       __pRawDllMain              100318ac     MSVCRT:dll_dllmain.obj
+ 0002:000048b0       __load_config_used         100318b0     MSVCRT:loadcfg.obj
+ 0002:000049c0       ___safe_se_handler_table   100319c0     <linker-defined>
+ 0002:000049c4       ___volatile_metadata       100319c4     <linker-defined>
+ 0002:00004c68       ___rtc_iaa                 10031c68     MSVCRT:initsect.obj
+ 0002:00004c6c       ___rtc_izz                 10031c6c     MSVCRT:initsect.obj
+ 0002:00004c70       ___rtc_taa                 10031c70     MSVCRT:initsect.obj
+ 0002:00004c74       ___rtc_tzz                 10031c74     MSVCRT:initsect.obj
+ 0002:00006960       __IMPORT_DESCRIPTOR_libnspr21 10033960     libnspr21:libnspr21.dll
+ 0002:00006974       __IMPORT_DESCRIPTOR_libplds21 10033974     libplds21:libplds21.dll
+ 0002:00006988       __IMPORT_DESCRIPTOR_VCRUNTIME140 10033988     vcruntime:VCRUNTIME140.dll
+ 0002:0000699c       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 1003399c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000069b0       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 100339b0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000069c4       __IMPORT_DESCRIPTOR_api-ms-win-crt-time-l1-1-0 100339c4     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000069d8       __IMPORT_DESCRIPTOR_api-ms-win-crt-math-l1-1-0 100339d8     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:000069ec       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 100339ec     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00006a00       __IMPORT_DESCRIPTOR_api-ms-win-crt-convert-l1-1-0 10033a00     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:00006a14       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 10033a14     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00006a28       __IMPORT_DESCRIPTOR_KERNEL32 10033a28     kernel32:KERNEL32.dll
+ 0002:00006a3c       __NULL_IMPORT_DESCRIPTOR   10033a3c     libnspr21:libnspr21.dll
+ 0003:00000030       _js_ArrayClass             10035030     jsarray.obj
+ 0003:00000134       _js_type_str               10035134     jsatom.obj
+ 0003:0000014c       _js_boolean_str            1003514c     jsatom.obj
+ 0003:00000154       _js_Array_str              10035154     jsatom.obj
+ 0003:0000015c       _js_Math_str               1003515c     jsatom.obj
+ 0003:00000164       _js_Object_str             10035164     jsatom.obj
+ 0003:0000016c       _js_anonymous_str          1003516c     jsatom.obj
+ 0003:00000178       _js_arguments_str          10035178     jsatom.obj
+ 0003:00000184       _js_arity_str              10035184     jsatom.obj
+ 0003:0000018c       _js_assign_str             1003518c     jsatom.obj
+ 0003:00000194       _js_callee_str             10035194     jsatom.obj
+ 0003:0000019c       _js_caller_str             1003519c     jsatom.obj
+ 0003:000001a4       _js_class_prototype_str    100351a4     jsatom.obj
+ 0003:000001b0       _js_constructor_str        100351b0     jsatom.obj
+ 0003:000001bc       _js_count_str              100351bc     jsatom.obj
+ 0003:000001c8       _js_eval_str               100351c8     jsatom.obj
+ 0003:000001d0       _js_index_str              100351d0     jsatom.obj
+ 0003:000001d8       _js_input_str              100351d8     jsatom.obj
+ 0003:000001e0       _js_length_str             100351e0     jsatom.obj
+ 0003:000001e8       _js_name_str               100351e8     jsatom.obj
+ 0003:000001f0       _js_parent_str             100351f0     jsatom.obj
+ 0003:000001fc       _js_proto_str              100351fc     jsatom.obj
+ 0003:00000208       _js_toSource_str           10035208     jsatom.obj
+ 0003:00000214       _js_toString_str           10035214     jsatom.obj
+ 0003:00000220       _js_valueOf_str            10035220     jsatom.obj
+ 0003:00000750       _js_SrcNoteName            10035750     jsemit.obj
+ 0003:000007b4       _js_SrcNoteArity           100357b4     jsemit.obj
+ 0003:00000808       _js_ArgumentsClass         10035808     jsfun.obj
+ 0003:00000850       _js_CallClass              10035850     jsfun.obj
+ 0003:00000898       _js_ClosureClass           10035898     jsfun.obj
+ 0003:000008e0       _js_FunctionClass          100358e0     jsfun.obj
+ 0003:00000da0       _js_ObjectOps              10035da0     jsobj.obj
+ 0003:00000df0       _js_ObjectClass            10035df0     jsobj.obj
+ 0003:00000e38       _js_WithClass              10035e38     jsobj.obj
+ 0003:00000f68       _js_in_str                 10035f68     jsopcode.obj
+ 0003:00000f6c       _js_instanceof_str         10035f6c     jsopcode.obj
+ 0003:00000f78       _js_new_str                10035f78     jsopcode.obj
+ 0003:00000f7c       _js_delete_str             10035f7c     jsopcode.obj
+ 0003:00000f84       _js_typeof_str             10035f84     jsopcode.obj
+ 0003:00000f8c       _js_void_str               10035f8c     jsopcode.obj
+ 0003:00000f94       _js_null_str               10035f94     jsopcode.obj
+ 0003:00000f9c       _js_this_str               10035f9c     jsopcode.obj
+ 0003:00000fa4       _js_false_str              10035fa4     jsopcode.obj
+ 0003:00000fac       _js_true_str               10035fac     jsopcode.obj
+ 0003:00000fb8       _js_CodeSpec               10035fb8     jsopcode.obj
+ 0003:000016c8       _js_NumCodeSpecs           100366c8     jsopcode.obj
+ 0003:000016cc       _js_EscapeMap              100366cc     jsopcode.obj
+ 0003:000016ec       _js_incop_str              100366ec     jsopcode.obj
+ 0003:00001728       _js_RegExpClass            10036728     jsregexp.obj
+ 0003:00001770       _reopsize                  10036770     jsregexp.obj
+ 0003:00001b38       _js_list_scope_ops         10036b38     jsscope.obj
+ 0003:00001b48       _js_hash_scope_ops         10036b48     jsscope.obj
+ 0003:00001b68       _js_ScriptClass            10036b68     jsscript.obj
+ 0003:00001c28       _js_EmptySubString         10036c28     jsstr.obj
+ 0003:00001e90       __fltused                  10036e90     MSVCRT:fltused.obj
+ 0003:00001ec0       ___security_cookie         10036ec0     MSVCRT:gs_cookie.obj
+ 0003:00001f00       ___security_cookie_complement 10036f00     MSVCRT:gs_cookie.obj
+ 0003:00001f10       ___isa_enabled             10036f10     MSVCRT:cpu_disp.obj
+ 0003:00001f18       ___isa_inverted            10036f18     MSVCRT:cpu_disp.obj
+ 0003:00001f20       ___scrt_native_dllmain_reason 10036f20     MSVCRT:utility.obj
+ 0003:00001f24       ___scrt_ucrt_dll_is_in_use 10036f24     MSVCRT:ucrt_stubs.obj
+ 0003:00001f28       _js_InterpreterHooks       10036f28     jscntxt.obj
+ 0003:00001f50       _js_empty_ucstr            10036f50     jsstr.obj
+ 0003:00001f60       ___isa_available           10036f60     MSVCRT:cpu_disp.obj
+ 0003:00001f64       ___favor                   10036f64     MSVCRT:cpu_disp.obj
+ 0003:00001f68       ___avx10_version           10036f68     MSVCRT:cpu_disp.obj
+ 0003:00001f70       ?__type_info_root_node@@3U__type_info_node@@A 10036f70     MSVCRT:tncleanup.obj
+ 0003:00001f78       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 10036f78     MSVCRT:default_local_stdio_options.obj
+ 0003:00001f80       ___scrt_current_native_startup_state 10036f80     MSVCRT:utility.obj
+ 0003:00001f84       ___scrt_native_startup_lock 10036f84     MSVCRT:utility.obj
+ 0003:00001fa4       ___scrt_debugger_hook_flag 10036fa4     MSVCRT:utility_desktop.obj
+ 0003:00001fa8       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 10036fa8     <common>
+ 0003:00001fb0       ___dyn_tls_init_callback   10036fb0     <common>
+
+ entry point at        0001:0002a970
+
+ Static symbols
+
+ 0001:00000000       _CompileTokenStream        10001000 f   jsapi.obj
+ 0001:00000084       _DefineProperty            10001084 f   jsapi.obj
+ 0001:000000d9       _DefineUCProperty          100010d9 f   jsapi.obj
+ 0001:0000117a       _js_compare_stub           1000217a f   jsatom.obj
+ 0001:00002220       _LookupProperty            10003220 f   jsapi.obj
+ 0001:0000225e       _LookupResult              1000325e f   jsapi.obj
+ 0001:000024b0       _PRMJ_basetime             100034b0 f   prmjtime.obj
+ 0001:000026f8       _array_addProperty         100036f8 f   jsarray.obj
+ 0001:00002749       _array_convert             10003749 f   jsarray.obj
+ 0001:000027b2       _array_toSource            100037b2 f   jsarray.obj
+ 0001:000027ce       _array_toString            100037ce f   jsarray.obj
+ 0001:000027fc       _array_join                100037fc f   jsarray.obj
+ 0001:00002851       _array_reverse             10003851 f   jsarray.obj
+ 0001:0000293c       _array_sort                1000393c f   jsarray.obj
+ 0001:00002a74       _array_push                10003a74 f   jsarray.obj
+ 0001:00002b36       _array_pop                 10003b36 f   jsarray.obj
+ 0001:00002bb8       _array_shift               10003bb8 f   jsarray.obj
+ 0001:00002cb5       _array_unshift             10003cb5 f   jsarray.obj
+ 0001:00002dc1       _array_splice              10003dc1 f   jsarray.obj
+ 0001:0000320c       _array_concat              1000420c f   jsarray.obj
+ 0001:00003400       _array_slice               10004400 f   jsarray.obj
+ 0001:0000362c       _Array                     1000462c f   jsarray.obj
+ 0001:000036ac       _IdIsIndex                 100046ac f   jsarray.obj
+ 0001:00003738       _IndexToId                 10004738 f   jsarray.obj
+ 0001:00003795       _IndexToValue              10004795 f   jsarray.obj
+ 0001:000037db       _InitArrayObject           100047db f   jsarray.obj
+ 0001:0000388a       _ValueIsLength             1000488a f   jsarray.obj
+ 0001:000038cc       _array_join_sub            100048cc f   jsarray.obj
+ 0001:00003bae       _array_length_getter       10004bae f   jsarray.obj
+ 0001:00003bcf       _array_length_setter       10004bcf f   jsarray.obj
+ 0001:00003e3b       _js_qsort_r                10004e3b f   jsarray.obj
+ 0001:00003f9e       _sort_compare              10004f9e f   jsarray.obj
+ 0001:000040cc       _js_alloc_atom_space       100050cc f   jsatom.obj
+ 0001:000040d8       _js_free_atom_space        100050d8 f   jsatom.obj
+ 0001:000040e4       _js_alloc_atom             100050e4 f   jsatom.obj
+ 0001:00004118       _js_free_atom              10005118 f   jsatom.obj
+ 0001:000042bb       _js_AtomizeHashedKey       100052bb f   jsatom.obj
+ 0001:00004a32       _js_atom_marker            10005a32 f   jsatom.obj
+ 0001:00004a65       _js_atom_sweeper           10005a65 f   jsatom.obj
+ 0001:00004a84       _js_atom_unpinner          10005a84 f   jsatom.obj
+ 0001:00004a8f       _js_compare_atom_keys      10005a8f f   jsatom.obj
+ 0001:00004af0       _js_hash_atom_key          10005af0 f   jsatom.obj
+ 0001:00004b3f       _bool_toSource             10005b3f f   jsbool.obj
+ 0001:00004bef       _bool_toString             10005bef f   jsbool.obj
+ 0001:00004c62       _bool_valueOf              10005c62 f   jsbool.obj
+ 0001:00004c94       _Boolean                   10005c94 f   jsbool.obj
+ 0001:0000513f       _date_setYear              1000613f f   jsdate.obj
+ 0001:0000535d       _date_toGMTString          1000635d f   jsdate.obj
+ 0001:000054a1       _date_toLocaleString       100064a1 f   jsdate.obj
+ 0001:00005596       _date_toSource             10006596 f   jsdate.obj
+ 0001:00005639       _date_toString             10006639 f   jsdate.obj
+ 0001:0000566e       _date_valueOf              1000666e f   jsdate.obj
+ 0001:000056ee       _date_UTC                  100066ee f   jsdate.obj
+ 0001:0000586b       _date_parse                1000686b f   jsdate.obj
+ 0001:00005922       _date_getTime              10006922 f   jsdate.obj
+ 0001:00005957       _date_getYear              10006957 f   jsdate.obj
+ 0001:000059e7       _date_getFullYear          100069e7 f   jsdate.obj
+ 0001:00005a6f       _date_getUTCFullYear       10006a6f f   jsdate.obj
+ 0001:00005acf       _date_getMonth             10006acf f   jsdate.obj
+ 0001:00005b57       _date_getUTCMonth          10006b57 f   jsdate.obj
+ 0001:00005bb7       _date_getDate              10006bb7 f   jsdate.obj
+ 0001:00005c49       _date_getUTCDate           10006c49 f   jsdate.obj
+ 0001:00005ca9       _date_getDay               10006ca9 f   jsdate.obj
+ 0001:00005d3b       _date_getUTCDay            10006d3b f   jsdate.obj
+ 0001:00005d9b       _date_getHours             10006d9b f   jsdate.obj
+ 0001:00005e23       _date_getUTCHours          10006e23 f   jsdate.obj
+ 0001:00005e83       _date_getMinutes           10006e83 f   jsdate.obj
+ 0001:00005f0b       _date_getUTCMinutes        10006f0b f   jsdate.obj
+ 0001:00005f6b       _date_getUTCSeconds        10006f6b f   jsdate.obj
+ 0001:00005fcb       _date_getUTCMilliseconds   10006fcb f   jsdate.obj
+ 0001:0000602b       _date_getTimezoneOffset    1000702b f   jsdate.obj
+ 0001:000060a5       _date_setTime              100070a5 f   jsdate.obj
+ 0001:0000616e       _date_setMilliseconds      1000716e f   jsdate.obj
+ 0001:0000618e       _date_setUTCMilliseconds   1000718e f   jsdate.obj
+ 0001:000061ae       _date_setSeconds           100071ae f   jsdate.obj
+ 0001:000061ce       _date_setUTCSeconds        100071ce f   jsdate.obj
+ 0001:000061ee       _date_setMinutes           100071ee f   jsdate.obj
+ 0001:0000620e       _date_setUTCMinutes        1000720e f   jsdate.obj
+ 0001:0000622e       _date_setHours             1000722e f   jsdate.obj
+ 0001:0000624e       _date_setUTCHours          1000724e f   jsdate.obj
+ 0001:0000626e       _date_setDate              1000726e f   jsdate.obj
+ 0001:0000628e       _date_setUTCDate           1000728e f   jsdate.obj
+ 0001:000062ae       _date_setMonth             100072ae f   jsdate.obj
+ 0001:000062ce       _date_setUTCMonth          100072ce f   jsdate.obj
+ 0001:000062ee       _date_setFullYear          100072ee f   jsdate.obj
+ 0001:0000630e       _date_setUTCFullYear       1000730e f   jsdate.obj
+ 0001:0000632e       _Date                      1000732e f   jsdate.obj
+ 0001:000066e8       _DateFromTime              100076e8 f   jsdate.obj
+ 0001:000068be       _DaylightSavingTA          100078be f   jsdate.obj
+ 0001:00006924       _HourFromTime              10007924 f   jsdate.obj
+ 0001:0000696d       _MakeDay                   1000796d f   jsdate.obj
+ 0001:00006b02       _MinFromTime               10007b02 f   jsdate.obj
+ 0001:00006b4b       _MonthFromTime             10007b4b f   jsdate.obj
+ 0001:00006d15       _SecFromTime               10007d15 f   jsdate.obj
+ 0001:00006d5e       _TimeWithinDay             10007d5e f   jsdate.obj
+ 0001:00006dac       _UTC                       10007dac f   jsdate.obj
+ 0001:00006dd4       _WeekDay                   10007dd4 f   jsdate.obj
+ 0001:00006e0e       _YearFromTime              10007e0e f   jsdate.obj
+ 0001:00007092       _date_constructor          10008092 f   jsdate.obj
+ 0001:000070c1       _date_format               100080c1 f   jsdate.obj
+ 0001:000072e1       _date_getProlog            100082e1 f   jsdate.obj
+ 0001:0000730d       _date_makeDate             1000830d f   jsdate.obj
+ 0001:00007627       _date_makeTime             10008627 f   jsdate.obj
+ 0001:00007989       _date_msecFromDate         10008989 f   jsdate.obj
+ 0001:00007a03       _date_parseString          10008a03 f   jsdate.obj
+ 0001:00007eb9       _date_regionMatches        10008eb9 f   jsdate.obj
+ 0001:00008af5       _msFromTime                10009af5 f   jsdate.obj
+ 0001:00008b35       _new_explode               10009b35 f   jsdate.obj
+ 0001:00008d21       _DestroyTrap               10009d21 f   jsdbgapi.obj
+ 0001:00008d59       _DropWatchPoint            10009d59 f   jsdbgapi.obj
+ 0001:00008da9       _FindTrap                  10009da9 f   jsdbgapi.obj
+ 0001:00008dd6       _FindWatchPoint            10009dd6 f   jsdbgapi.obj
+ 0001:0000981b       _AllocSrcNote              1000a81b f   jsemit.obj
+ 0001:000098cb       _EmitAtomOp                1000a8cb f   jsemit.obj
+ 0001:00009919       _EmitCheck                 1000a919 f   jsemit.obj
+ 0001:000099cd       _EmitElemOp                1000a9cd f   jsemit.obj
+ 0001:00009a3d       _EmitGoto                  1000aa3d f   jsemit.obj
+ 0001:00009af7       _EmitNumberOp              1000aaf7 f   jsemit.obj
+ 0001:00009c1c       _EmitPropOp                1000ac1c f   jsemit.obj
+ 0001:00009caf       _GrowSrcNotes              1000acaf f   jsemit.obj
+ 0001:00009d18       _PatchGotos                1000ad18 f   jsemit.obj
+ 0001:00009d70       _ReportStatementTooLarge   1000ad70 f   jsemit.obj
+ 0001:00009d9e       _UpdateDepth               1000ad9e f   jsemit.obj
+ 0001:0000b94f       $LN1030                    1000c94f     jsemit.obj
+ 0001:0000bef5       _args_enumerate            1000cef5 f   jsfun.obj
+ 0001:0000bf63       _args_getProperty          1000cf63 f   jsfun.obj
+ 0001:0000c027       _args_setProperty          1000d027 f   jsfun.obj
+ 0001:0000c10f       _call_enumerate            1000d10f f   jsfun.obj
+ 0001:0000c1a0       _call_getProperty          1000d1a0 f   jsfun.obj
+ 0001:0000c281       _call_setProperty          1000d281 f   jsfun.obj
+ 0001:0000c2e8       _call_resolve              1000d2e8 f   jsfun.obj
+ 0001:0000c448       _call_convert              1000d448 f   jsfun.obj
+ 0001:0000c472       _closure_convert           1000d472 f   jsfun.obj
+ 0001:0000c491       _closure_call              1000d491 f   jsfun.obj
+ 0001:0000c501       _fun_delProperty           1000d501 f   jsfun.obj
+ 0001:0000c553       _fun_getProperty           1000d553 f   jsfun.obj
+ 0001:0000c6e6       _fun_setProperty           1000d6e6 f   jsfun.obj
+ 0001:0000c7c6       _fun_resolve               1000d7c6 f   jsfun.obj
+ 0001:0000c8bb       _fun_convert               1000d8bb f   jsfun.obj
+ 0001:0000c8d0       _fun_finalize              1000d8d0 f   jsfun.obj
+ 0001:0000c91d       _fun_xdrObject             1000d91d f   jsfun.obj
+ 0001:0000cc31       _fun_toString              1000dc31 f   jsfun.obj
+ 0001:0000cced       _fun_call                  1000dced f   jsfun.obj
+ 0001:0000cdbf       _fun_apply                 1000ddbf f   jsfun.obj
+ 0001:0000cef9       _Arguments                 1000def9 f   jsfun.obj
+ 0001:0000cf29       _Call                      1000df29 f   jsfun.obj
+ 0001:0000cf59       _Closure                   1000df59 f   jsfun.obj
+ 0001:0000d037       _Function                  1000e037 f   jsfun.obj
+ 0001:0000d40b       _call_getVariable          1000e40b f   jsfun.obj
+ 0001:0000d439       _call_setVariable          1000e439 f   jsfun.obj
+ 0001:0000da0b       _gc_find_flags             1000ea0b f   jsgc.obj
+ 0001:0000da5c       _gc_hash_root              1000ea5c f   jsgc.obj
+ 0001:0000da64       _gc_mark                   1000ea64 f   jsgc.obj
+ 0001:0000dbb8       _gc_mark_atom              1000ebb8 f   jsgc.obj
+ 0001:0000dbed       _gc_mark_script            1000ebed f   jsgc.obj
+ 0001:0000dc17       _gc_root_marker            1000ec17 f   jsgc.obj
+ 0001:0000e34c       _prop_iterator_finalize    1000f34c f   jsinterp.obj
+ 0001:0000e378       _ImportProperty            1000f378 f   jsinterp.obj
+ 0001:0000e640       _PopInt                    1000f640 f   jsinterp.obj
+ 0001:0000e67d       _PopUint                   1000f67d f   jsinterp.obj
+ 0001:00014cbc       $LN1541                    10015cbc     jsinterp.obj
+ 0001:000153f0       _math_abs                  100163f0 f   jsmath.obj
+ 0001:00015433       _math_acos                 10016433 f   jsmath.obj
+ 0001:00015485       _math_asin                 10016485 f   jsmath.obj
+ 0001:000154d7       _math_atan                 100164d7 f   jsmath.obj
+ 0001:00015529       _math_atan2                10016529 f   jsmath.obj
+ 0001:000155a2       _math_ceil                 100165a2 f   jsmath.obj
+ 0001:000155f5       _math_cos                  100165f5 f   jsmath.obj
+ 0001:00015647       _math_exp                  10016647 f   jsmath.obj
+ 0001:00015699       _math_floor                10016699 f   jsmath.obj
+ 0001:000156ec       _math_log                  100166ec f   jsmath.obj
+ 0001:0001573e       _math_max                  1001673e f   jsmath.obj
+ 0001:00015799       _math_min                  10016799 f   jsmath.obj
+ 0001:000157f4       _math_pow                  100167f4 f   jsmath.obj
+ 0001:0001586d       _math_random               1001686d f   jsmath.obj
+ 0001:000158ca       _math_round                100168ca f   jsmath.obj
+ 0001:00015925       _math_sin                  10016925 f   jsmath.obj
+ 0001:00015977       _math_sqrt                 10016977 f   jsmath.obj
+ 0001:000159c9       _math_tan                  100169c9 f   jsmath.obj
+ 0001:00015a1b       _math_toSource             10016a1b f   jsmath.obj
+ 0001:00015a80       _random_init               10016a80 f   jsmath.obj
+ 0001:00015b23       _random_next               10016b23 f   jsmath.obj
+ 0001:00015b76       _num_isNaN                 10016b76 f   jsnum.obj
+ 0001:00015bc3       _num_isFinite              10016bc3 f   jsnum.obj
+ 0001:00015c03       _num_parseFloat            10016c03 f   jsnum.obj
+ 0001:00015c76       _num_parseInt              10016c76 f   jsnum.obj
+ 0001:00015f07       _num_toSource              10016f07 f   jsnum.obj
+ 0001:00016024       _num_toString              10017024 f   jsnum.obj
+ 0001:000161b4       _num_valueOf               100171b4 f   jsnum.obj
+ 0001:000161e6       _Number                    100171e6 f   jsnum.obj
+ 0001:000182fa       _obj_getSlot               100192fa f   jsobj.obj
+ 0001:00018350       _obj_setSlot               10019350 f   jsobj.obj
+ 0001:000183a9       _obj_getCount              100193a9 f   jsobj.obj
+ 0001:00018412       _obj_valueOf               10019412 f   jsobj.obj
+ 0001:00018420       _obj_eval                  10019420 f   jsobj.obj
+ 0001:0001856a       _obj_watch                 1001956a f   jsobj.obj
+ 0001:00018604       _obj_unwatch               10019604 f   jsobj.obj
+ 0001:00018622       _with_LookupProperty       10019622 f   jsobj.obj
+ 0001:00018657       _with_GetProperty          10019657 f   jsobj.obj
+ 0001:00018689       _with_SetProperty          10019689 f   jsobj.obj
+ 0001:000186bb       _with_GetAttributes        100196bb f   jsobj.obj
+ 0001:000186f0       _with_SetAttributes        100196f0 f   jsobj.obj
+ 0001:00018725       _with_DeleteProperty       10019725 f   jsobj.obj
+ 0001:00018757       _with_DefaultValue         10019757 f   jsobj.obj
+ 0001:00018789       _with_Enumerate            10019789 f   jsobj.obj
+ 0001:000187be       _with_CheckAccess          100197be f   jsobj.obj
+ 0001:000187f6       _with_ThisObject           100197f6 f   jsobj.obj
+ 0001:0001881e       _with_getObjectOps         1001981e f   jsobj.obj
+ 0001:00018824       _FindConstructor           10019824 f   jsobj.obj
+ 0001:000188cc       _MarkSharpObjects          100198cc f   jsobj.obj
+ 0001:000189ea       _Object                    100199ea f   jsobj.obj
+ 0001:00018a44       _With                      10019a44 f   jsobj.obj
+ 0001:00019772       _js_hash_object            1001a772 f   jsobj.obj
+ 0001:00019772       _js_hash_string_pointer    1001a772 f   jsstr.obj
+ 0001:0001977a       _obj_watch_handler         1001a77a f   jsobj.obj
+ 0001:000197c9       _CompareOffsets            1001a7c9 f   jsopcode.obj
+ 0001:000197da       _Decompile                 1001a7da f   jsopcode.obj
+ 0001:0001b862       $LN403                     1001c862     jsopcode.obj
+ 0001:0001b966       $LN402                     1001c966     jsopcode.obj
+ 0001:0001b9d5       _DecompileSwitch           1001c9d5 f   jsopcode.obj
+ 0001:0001bb7b       _GetSlotAtom               1001cb7b f   jsopcode.obj
+ 0001:0001bbaf       _PopOff                    1001cbaf f   jsopcode.obj
+ 0001:0001bc12       _PushOff                   1001cc12 f   jsopcode.obj
+ 0001:0001bc62       _QuoteString               1001cc62 f   jsopcode.obj
+ 0001:0001bdb9       _Sprint                    1001cdb9 f   jsopcode.obj
+ 0001:0001be04       _SprintAlloc               1001ce04 f   jsopcode.obj
+ 0001:0001be98       _SprintPut                 1001ce98 f   jsopcode.obj
+ 0001:0001c63a       _AddExpr                   1001d63a f   jsparse.obj
+ 0001:0001c6ac       _AndExpr                   1001d6ac f   jsparse.obj
+ 0001:0001c72c       _ArgumentList              1001d72c f   jsparse.obj
+ 0001:0001c7ac       _AssignExpr                1001d7ac f   jsparse.obj
+ 0001:0001c860       _BitAndExpr                1001d860 f   jsparse.obj
+ 0001:0001c8b5       _BitXorExpr                1001d8b5 f   jsparse.obj
+ 0001:0001c90a       _CondExpr                  1001d90a f   jsparse.obj
+ 0001:0001c9bd       _Condition                 1001d9bd f   jsparse.obj
+ 0001:0001ca8b       _EqExpr                    1001da8b f   jsparse.obj
+ 0001:0001cae7       _Expr                      1001dae7 f   jsparse.obj
+ 0001:0001cb85       _FunctionBody              1001db85 f   jsparse.obj
+ 0001:0001cbf1       _FunctionDef               1001dbf1 f   jsparse.obj
+ 0001:0001cf51       _ImportExpr                1001df51 f   jsparse.obj
+ 0001:0001d12c       _InWithStatement           1001e12c f   jsparse.obj
+ 0001:0001d146       _LookupArgOrVar            1001e146 f   jsparse.obj
+ 0001:0001d1e9       _MatchLabel                1001e1e9 f   jsparse.obj
+ 0001:0001d240       _MemberExpr                1001e240 f   jsparse.obj
+ 0001:0001d4aa       _MulExpr                   1001e4aa f   jsparse.obj
+ 0001:0001d521       _NewBinary                 1001e521 f   jsparse.obj
+ 0001:0001d5a0       _NewParseNode              1001e5a0 f   jsparse.obj
+ 0001:0001d5ff       _OrExpr                    1001e5ff f   jsparse.obj
+ 0001:0001d654       _PrimaryExpr               1001e654 f   jsparse.obj
+ 0001:0001dac1       _RelExpr                   1001eac1 f   jsparse.obj
+ 0001:0001db24       _SetIncOpKid               1001eb24 f   jsparse.obj
+ 0001:0001dc3d       _SetLvalKid                1001ec3d f   jsparse.obj
+ 0001:0001dc82       _ShiftExpr                 1001ec82 f   jsparse.obj
+ 0001:0001dcde       _Statement                 1001ecde f   jsparse.obj
+ 0001:0001e94b       _Statements                1001f94b f   jsparse.obj
+ 0001:0001e9e7       _UnaryExpr                 1001f9e7 f   jsparse.obj
+ 0001:0001ebb2       _Variables                 1001fbb2 f   jsparse.obj
+ 0001:0001eecb       _WellTerminated            1001fecb f   jsparse.obj
+ 0001:0001f48f       $LN108                     1002048f     jsparse.obj
+ 0001:0001f673       _regexp_getProperty        10020673 f   jsregexp.obj
+ 0001:0001f6ec       _regexp_setProperty        100206ec f   jsregexp.obj
+ 0001:0001f751       _regexp_static_getProperty 10020751 f   jsregexp.obj
+ 0001:0001f82e       _regexp_static_setProperty 1002082e f   jsregexp.obj
+ 0001:0001f8ae       _regexp_finalize           100208ae f   jsregexp.obj
+ 0001:0001f8ce       _regexp_exec               100208ce f   jsregexp.obj
+ 0001:0001f8ec       _regexp_call               100208ec f   jsregexp.obj
+ 0001:0001f90d       _regexp_xdrObject          1002090d f   jsregexp.obj
+ 0001:0001f9b9       _regexp_toString           100209b9 f   jsregexp.obj
+ 0001:0001fac9       _regexp_compile            10020ac9 f   jsregexp.obj
+ 0001:0001fb9f       _regexp_test               10020b9f f   jsregexp.obj
+ 0001:0001fbd2       _AnchorRegExp              10020bd2 f   jsregexp.obj
+ 0001:0001fdc8       _CloseTail                 10020dc8 f   jsregexp.obj
+ 0001:0001fe20       _CountFirstChars           10020e20 f   jsregexp.obj
+ 0001:0001fedc       _EmitRegExp                10020edc f   jsregexp.obj
+ 0001:00020ba0       _FixNext                   10021ba0 f   jsregexp.obj
+ 0001:00020c9c       _MatchRegExp               10021c9c f   jsregexp.obj
+ 0001:00022510       $LN507                     10023510     jsregexp.obj
+ 0001:000225a8       _NewRENode                 100235a8 f   jsregexp.obj
+ 0001:00022609       _OptimizeRegExp            10023609 f   jsregexp.obj
+ 0001:00022d5d       _ParseAltern               10023d5d f   jsregexp.obj
+ 0001:00022dd0       _ParseAtom                 10023dd0 f   jsregexp.obj
+ 0001:00023470       _ParseItem                 10024470 f   jsregexp.obj
+ 0001:0002351e       _ParseQuantAtom            1002451e f   jsregexp.obj
+ 0001:0002377a       _ParseRegExp               1002477a f   jsregexp.obj
+ 0001:00023835       _RegExp                    10024835 f   jsregexp.obj
+ 0001:00023876       _SetNext                   10024876 f   jsregexp.obj
+ 0001:0002388d       _StoreChar                 1002488d f   jsregexp.obj
+ 0001:000238ef       _StoreFirstChars           100248ef f   jsregexp.obj
+ 0001:0002413c       _regexp_exec_sub           1002513c f   jsregexp.obj
+ 0001:00024225       _AddToTokenBuf             10025225 f   jsscan.obj
+ 0001:00024258       _GetChar                   10025258 f   jsscan.obj
+ 0001:000243a9       _GrowTokenBuf              100253a9 f   jsscan.obj
+ 0001:00024485       _MatchChar                 10025485 f   jsscan.obj
+ 0001:000244a8       _PeekChar                  100254a8 f   jsscan.obj
+ 0001:000244c5       _PeekChars                 100254c5 f   jsscan.obj
+ 0001:00024519       _UngetChar                 10025519 f   jsscan.obj
+ 0001:000258d4       _js_alloc_scope_space      100268d4 f   jsscope.obj
+ 0001:000258e6       _js_free_scope_space       100268e6 f   jsscope.obj
+ 0001:000258f8       _js_alloc_symbol           100268f8 f   jsscope.obj
+ 0001:00025914       _js_free_symbol            10026914 f   jsscope.obj
+ 0001:00025970       _js_hash_scope_lookup      10026970 f   jsscope.obj
+ 0001:0002598a       _js_hash_scope_add         1002698a f   jsscope.obj
+ 0001:00025a2d       _js_hash_scope_remove      10026a2d f   jsscope.obj
+ 0001:00025a4a       _js_hash_scope_clear       10026a4a f   jsscope.obj
+ 0001:00025a7f       _js_list_scope_lookup      10026a7f f   jsscope.obj
+ 0001:00025ab2       _js_list_scope_add         10026ab2 f   jsscope.obj
+ 0001:00025c0b       _js_list_scope_remove      10026c0b f   jsscope.obj
+ 0001:00025c55       _js_list_scope_clear       10026c55 f   jsscope.obj
+ 0001:00025e96       _js_hash_id                10026e96 f   jsscope.obj
+ 0001:00025eac       _script_toSource           10026eac f   jsscript.obj
+ 0001:0002601f       _script_toString           1002701f f   jsscript.obj
+ 0001:000260ae       _script_compile            100270ae f   jsscript.obj
+ 0001:000261a7       _script_exec               100271a7 f   jsscript.obj
+ 0001:0002623a       _script_freeze             1002723a f   jsscript.obj
+ 0001:000262fe       _script_thaw               100272fe f   jsscript.obj
+ 0001:0002641b       _script_finalize           1002741b f   jsscript.obj
+ 0001:0002643b       _script_call               1002743b f   jsscript.obj
+ 0001:0002645c       _script_static_thaw        1002745c f   jsscript.obj
+ 0001:000264a2       _Script                    100274a2 f   jsscript.obj
+ 0001:000264e3       _XDRAtom1                  100274e3 f   jsscript.obj
+ 0001:00026544       _XDRAtomMap                10027544 f   jsscript.obj
+ 0001:00026c58       _str_escape                10027c58 f   jsstr.obj
+ 0001:00026e9a       _str_unescape              10027e9a f   jsstr.obj
+ 0001:00027168       _str_delProperty           10028168 f   jsstr.obj
+ 0001:0002718c       _str_getProperty           1002818c f   jsstr.obj
+ 0001:000271cc       _str_enumerate             100281cc f   jsstr.obj
+ 0001:0002722a       _str_resolve               1002822a f   jsstr.obj
+ 0001:0002726d       _str_quote                 1002826d f   jsstr.obj
+ 0001:000272a3       _str_toSource              100282a3 f   jsstr.obj
+ 0001:000273e8       _str_toString              100283e8 f   jsstr.obj
+ 0001:00027437       _str_valueOf               10028437 f   jsstr.obj
+ 0001:00027469       _str_substring             10028469 f   jsstr.obj
+ 0001:000275bb       _str_toLowerCase           100285bb f   jsstr.obj
+ 0001:00027648       _str_toUpperCase           10028648 f   jsstr.obj
+ 0001:000276d5       _str_charAt                100286d5 f   jsstr.obj
+ 0001:000277a8       _str_charCodeAt            100287a8 f   jsstr.obj
+ 0001:00027858       _str_indexOf               10028858 f   jsstr.obj
+ 0001:000279a3       _str_lastIndexOf           100289a3 f   jsstr.obj
+ 0001:00027ad4       _str_match                 10028ad4 f   jsstr.obj
+ 0001:00027b4f       _str_search                10028b4f f   jsstr.obj
+ 0001:00027b85       _str_replace               10028b85 f   jsstr.obj
+ 0001:00027d4b       _str_split                 10028d4b f   jsstr.obj
+ 0001:0002804e       _str_substr                1002904e f   jsstr.obj
+ 0001:0002817d       _str_concat                1002917d f   jsstr.obj
+ 0001:00028286       _str_slice                 10029286 f   jsstr.obj
+ 0001:000283d1       _str_bold                  100293d1 f   jsstr.obj
+ 0001:000283f3       _str_italics               100293f3 f   jsstr.obj
+ 0001:00028415       _str_fixed                 10029415 f   jsstr.obj
+ 0001:00028437       _str_fontsize              10029437 f   jsstr.obj
+ 0001:0002845a       _str_fontcolor             1002945a f   jsstr.obj
+ 0001:0002847d       _str_link                  1002947d f   jsstr.obj
+ 0001:000284a0       _str_anchor                100294a0 f   jsstr.obj
+ 0001:000284c3       _str_strike                100294c3 f   jsstr.obj
+ 0001:000284e5       _str_small                 100294e5 f   jsstr.obj
+ 0001:00028507       _str_big                   10029507 f   jsstr.obj
+ 0001:00028529       _str_blink                 10029529 f   jsstr.obj
+ 0001:0002854b       _str_sup                   1002954b f   jsstr.obj
+ 0001:0002856d       _str_sub                   1002956d f   jsstr.obj
+ 0001:0002858f       _str_fromCharCode          1002958f f   jsstr.obj
+ 0001:0002861a       _GetDeflatedStringCache    1002961a f   jsstr.obj
+ 0001:00028641       _String                    10029641 f   jsstr.obj
+ 0001:0002868e       _do_replace                1002968e f   jsstr.obj
+ 0001:00028727       _find_replen               10029727 f   jsstr.obj
+ 0001:00028906       _find_split                10029906 f   jsstr.obj
+ 0001:00028b0b       _interpret_dollar          10029b0b f   jsstr.obj
+ 0001:00029357       _match_glob                1002a357 f   jsstr.obj
+ 0001:000293c6       _match_or_replace          1002a3c6 f   jsstr.obj
+ 0001:0002959d       _replace_glob              1002a59d f   jsstr.obj
+ 0001:0002967c       _str_resolve1              1002a67c f   jsstr.obj
+ 0001:000296cc       _tagify                    1002a6cc f   jsstr.obj
+ 0001:00029856       _tagify_value              1002a856 f   jsstr.obj
+ 0001:00029892       _mem_get32                 1002a892 f   jsxdrapi.obj
+ 0001:000298d2       _mem_set32                 1002a8d2 f   jsxdrapi.obj
+ 0001:00029947       _mem_getbytes              1002a947 f   jsxdrapi.obj
+ 0001:00029992       _mem_setbytes              1002a992 f   jsxdrapi.obj
+ 0001:00029a11       _mem_raw                   1002aa11 f   jsxdrapi.obj
+ 0001:00029a88       _mem_seek                  1002aa88 f   jsxdrapi.obj
+ 0001:00029bc0       _mem_tell                  1002abc0 f   jsxdrapi.obj
+ 0001:00029bc8       _mem_finalize              1002abc8 f   jsxdrapi.obj
+ 0001:0002a2a0       $$000000                   1002b2a0     MSVCRT:lldiv.obj
+ 0001:0002a2c1       L1                         1002b2c1     MSVCRT:lldiv.obj
+ 0001:0002a2dd       L2                         1002b2dd     MSVCRT:lldiv.obj
+ 0001:0002a2f9       L3                         1002b2f9     MSVCRT:lldiv.obj
+ 0001:0002a307       L5                         1002b307     MSVCRT:lldiv.obj
+ 0001:0002a335       L6                         1002b335     MSVCRT:lldiv.obj
+ 0001:0002a336       L7                         1002b336     MSVCRT:lldiv.obj
+ 0001:0002a33a       L4                         1002b33a     MSVCRT:lldiv.obj
+ 0001:0002a344       L8                         1002b344     MSVCRT:lldiv.obj
+ 0001:0002a350       $$000000                   1002b350     MSVCRT:llmul.obj
+ 0001:0002a369       hard                       1002b369     MSVCRT:llmul.obj
+ 0001:0002a390       $$000000                   1002b390     MSVCRT:ftol3.obj
+ 0001:0002a3ae       _dtol3_default             1002b3ae     MSVCRT:ftol3.obj
+ 0001:0002a3d8       _dtol3_getbits             1002b3d8     MSVCRT:ftol3.obj
+ 0001:0002a401       _dtol3_trunc               1002b401     MSVCRT:ftol3.obj
+ 0001:0002a408       _dtol3_lshift              1002b408     MSVCRT:ftol3.obj
+ 0001:0002a40e       _dtol3_notsafe             1002b40e     MSVCRT:ftol3.obj
+ 0001:0002a427       _dtol3_large               1002b427     MSVCRT:ftol3.obj
+ 0001:0002a42f       _dtol3_NaN                 1002b42f     MSVCRT:ftol3.obj
+ 0001:0002a437       _dtol3_retmin              1002b437     MSVCRT:ftol3.obj
+ 0001:0002a440       $$000000                   1002b440     MSVCRT:ftol3.obj
+ 0001:0002a45a       _ltod3_default             1002b45a     MSVCRT:ftol3.obj
+ 0001:0002a481       _ltod3_lt33                1002b481     MSVCRT:ftol3.obj
+ 0001:0002a490       $$000000                   1002b490     MSVCRT:ullshr.obj
+ 0001:0002a4a0       MORE32                     1002b4a0     MSVCRT:ullshr.obj
+ 0001:0002a4aa       RETZERO                    1002b4aa     MSVCRT:ullshr.obj
+ 0001:0002a4b0       $$000000                   1002b4b0     MSVCRT:ftol2.obj
+ 0001:0002a4c0       $$000000                   1002b4c0     MSVCRT:ftol2.obj
+ 0001:0002a4d1       L3B                        1002b4d1     MSVCRT:ftol2.obj
+ 0001:0002a514       L3F                        1002b514     MSVCRT:ftol2.obj
+ 0001:0002a51c       L40                        1002b51c     MSVCRT:ftol2.obj
+ 0001:0002a52f       L41                        1002b52f     MSVCRT:ftol2.obj
+ 0001:0002a540       ?dllmain_crt_dispatch@@YGHQAUHINSTANCE__@@KQAX@Z 1002b540 f   MSVCRT:dll_dllmain.obj
+ 0001:0002a59c       $LN9                       1002b59c     MSVCRT:dll_dllmain.obj
+ 0001:0002a5b0       ?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 1002b5b0 f   MSVCRT:dll_dllmain.obj
+ 0001:0002a700       ?dllmain_crt_process_detach@@YAH_N@Z 1002b700 f   MSVCRT:dll_dllmain.obj
+ 0001:0002a800       ?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 1002b800 f   MSVCRT:dll_dllmain.obj
+ 0001:0002a940       ?dllmain_raw@@YGHQAUHINSTANCE__@@KQAX@Z 1002b940 f   MSVCRT:dll_dllmain.obj
+ 0001:0002ade0       ?find_pe_section@@YAPAU_IMAGE_SECTION_HEADER@@QAEI@Z 1002bde0 f   MSVCRT:utility.obj
+ 0002:00004528       _netCharType               10031528     jsstr.obj
+ 0002:00004870       _bias_low                  10031870     MSVCRT:ftol3.obj
+ 0002:00004880       _bias_high                 10031880     MSVCRT:ftol3.obj
+ 0002:00004890       _DP2to32                   10031890     MSVCRT:ftol3.obj
+ 0002:00004898       _NaN                       10031898     MSVCRT:ftol3.obj
+ 0002:0000489c       _onept5                    1003189c     MSVCRT:ftol3.obj
+ 0002:000048a0       two32                      100318a0     MSVCRT:ftol2.obj
+ 0002:000048a4       two63                      100318a4     MSVCRT:ftol2.obj
+ 0002:000048a8       _NaN                       100318a8     MSVCRT:ftol2.obj
+ 0002:00004c78       __sehtable$?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 10031c78     MSVCRT:dll_dllmain.obj
+ 0002:00004c98       __sehtable$?dllmain_crt_process_detach@@YAH_N@Z 10031c98     MSVCRT:dll_dllmain.obj
+ 0002:00004cc0       __sehtable$?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 10031cc0     MSVCRT:dll_dllmain.obj
+ 0002:00004ce0       __sehtable$___scrt_is_nonwritable_in_current_image 10031ce0     MSVCRT:utility.obj
+ 0002:00004d00       .edata                     10031d00     js3240.exp
+ 0002:00004d28       rgpv                       10031d28     js3240.exp
+ 0002:00005134       rgszName                   10032134     js3240.exp
+ 0002:00005540       rgwOrd                     10032540     js3240.exp
+ 0002:00005746       szName                     10032746     js3240.exp
+ 0002:00005751       $N00001                    10032751     js3240.exp
+ 0002:00005761       $N00002                    10032761     js3240.exp
+ 0002:0000576c       $N00003                    1003276c     js3240.exp
+ 0002:0000577c       $N00004                    1003277c     js3240.exp
+ 0002:0000578d       $N00005                    1003278d     js3240.exp
+ 0002:0000579d       $N00006                    1003279d     js3240.exp
+ 0002:000057b1       $N00007                    100327b1     js3240.exp
+ 0002:000057c6       $N00008                    100327c6     js3240.exp
+ 0002:000057d5       $N00009                    100327d5     js3240.exp
+ 0002:000057e6       $N00010                    100327e6     js3240.exp
+ 0002:000057fd       $N00011                    100327fd     js3240.exp
+ 0002:0000580f       $N00012                    1003280f     js3240.exp
+ 0002:00005828       $N00013                    10032828     js3240.exp
+ 0002:0000583c       $N00014                    1003283c     js3240.exp
+ 0002:00005852       $N00015                    10032852     js3240.exp
+ 0002:00005860       $N00016                    10032860     js3240.exp
+ 0002:00005874       $N00017                    10032874     js3240.exp
+ 0002:00005881       $N00018                    10032881     js3240.exp
+ 0002:00005894       $N00019                    10032894     js3240.exp
+ 0002:000058b1       $N00020                    100328b1     js3240.exp
+ 0002:000058c8       $N00021                    100328c8     js3240.exp
+ 0002:000058da       $N00022                    100328da     js3240.exp
+ 0002:000058ed       $N00023                    100328ed     js3240.exp
+ 0002:0000590d       $N00024                    1003290d     js3240.exp
+ 0002:0000591e       $N00025                    1003291e     js3240.exp
+ 0002:0000593c       $N00026                    1003293c     js3240.exp
+ 0002:00005951       $N00027                    10032951     js3240.exp
+ 0002:00005973       $N00028                    10032973     js3240.exp
+ 0002:00005986       $N00029                    10032986     js3240.exp
+ 0002:000059a6       $N00030                    100329a6     js3240.exp
+ 0002:000059b9       $N00031                    100329b9     js3240.exp
+ 0002:000059cc       $N00032                    100329cc     js3240.exp
+ 0002:000059e0       $N00033                    100329e0     js3240.exp
+ 0002:000059ef       $N00034                    100329ef     js3240.exp
+ 0002:000059ff       $N00035                    100329ff     js3240.exp
+ 0002:00005a14       $N00036                    10032a14     js3240.exp
+ 0002:00005a2d       $N00037                    10032a2d     js3240.exp
+ 0002:00005a40       $N00038                    10032a40     js3240.exp
+ 0002:00005a56       $N00039                    10032a56     js3240.exp
+ 0002:00005a67       $N00040                    10032a67     js3240.exp
+ 0002:00005a79       $N00041                    10032a79     js3240.exp
+ 0002:00005a8c       $N00042                    10032a8c     js3240.exp
+ 0002:00005a9c       $N00043                    10032a9c     js3240.exp
+ 0002:00005ab0       $N00044                    10032ab0     js3240.exp
+ 0002:00005ac2       $N00045                    10032ac2     js3240.exp
+ 0002:00005ade       $N00046                    10032ade     js3240.exp
+ 0002:00005af2       $N00047                    10032af2     js3240.exp
+ 0002:00005b10       $N00048                    10032b10     js3240.exp
+ 0002:00005b21       $N00049                    10032b21     js3240.exp
+ 0002:00005b33       $N00050                    10032b33     js3240.exp
+ 0002:00005b45       $N00051                    10032b45     js3240.exp
+ 0002:00005b58       $N00052                    10032b58     js3240.exp
+ 0002:00005b6d       $N00053                    10032b6d     js3240.exp
+ 0002:00005b7f       $N00054                    10032b7f     js3240.exp
+ 0002:00005b91       $N00055                    10032b91     js3240.exp
+ 0002:00005ba2       $N00056                    10032ba2     js3240.exp
+ 0002:00005baf       $N00057                    10032baf     js3240.exp
+ 0002:00005bc0       $N00058                    10032bc0     js3240.exp
+ 0002:00005bd8       $N00059                    10032bd8     js3240.exp
+ 0002:00005bea       $N00060                    10032bea     js3240.exp
+ 0002:00005c09       $N00061                    10032c09     js3240.exp
+ 0002:00005c1d       $N00062                    10032c1d     js3240.exp
+ 0002:00005c3e       $N00063                    10032c3e     js3240.exp
+ 0002:00005c4f       $N00064                    10032c4f     js3240.exp
+ 0002:00005c5f       $N00065                    10032c5f     js3240.exp
+ 0002:00005c70       $N00066                    10032c70     js3240.exp
+ 0002:00005c85       $N00067                    10032c85     js3240.exp
+ 0002:00005c8f       $N00068                    10032c8f     js3240.exp
+ 0002:00005ca0       $N00069                    10032ca0     js3240.exp
+ 0002:00005ca6       $N00070                    10032ca6     js3240.exp
+ 0002:00005cb8       $N00071                    10032cb8     js3240.exp
+ 0002:00005cc4       $N00072                    10032cc4     js3240.exp
+ 0002:00005cd6       $N00073                    10032cd6     js3240.exp
+ 0002:00005ceb       $N00074                    10032ceb     js3240.exp
+ 0002:00005cf9       $N00075                    10032cf9     js3240.exp
+ 0002:00005d10       $N00076                    10032d10     js3240.exp
+ 0002:00005d26       $N00077                    10032d26     js3240.exp
+ 0002:00005d3a       $N00078                    10032d3a     js3240.exp
+ 0002:00005d4c       $N00079                    10032d4c     js3240.exp
+ 0002:00005d5a       $N00080                    10032d5a     js3240.exp
+ 0002:00005d74       $N00081                    10032d74     js3240.exp
+ 0002:00005d86       $N00082                    10032d86     js3240.exp
+ 0002:00005d96       $N00083                    10032d96     js3240.exp
+ 0002:00005da9       $N00084                    10032da9     js3240.exp
+ 0002:00005dbe       $N00085                    10032dbe     js3240.exp
+ 0002:00005dd3       $N00086                    10032dd3     js3240.exp
+ 0002:00005de6       $N00087                    10032de6     js3240.exp
+ 0002:00005dfc       $N00088                    10032dfc     js3240.exp
+ 0002:00005e0b       $N00089                    10032e0b     js3240.exp
+ 0002:00005e27       $N00090                    10032e27     js3240.exp
+ 0002:00005e34       $N00091                    10032e34     js3240.exp
+ 0002:00005e4b       $N00092                    10032e4b     js3240.exp
+ 0002:00005e67       $N00093                    10032e67     js3240.exp
+ 0002:00005e75       $N00094                    10032e75     js3240.exp
+ 0002:00005e84       $N00095                    10032e84     js3240.exp
+ 0002:00005e9d       $N00096                    10032e9d     js3240.exp
+ 0002:00005eb0       $N00097                    10032eb0     js3240.exp
+ 0002:00005ec8       $N00098                    10032ec8     js3240.exp
+ 0002:00005ed8       $N00099                    10032ed8     js3240.exp
+ 0002:00005ee6       $N00100                    10032ee6     js3240.exp
+ 0002:00005ef7       $N00101                    10032ef7     js3240.exp
+ 0002:00005f12       $N00102                    10032f12     js3240.exp
+ 0002:00005f27       $N00103                    10032f27     js3240.exp
+ 0002:00005f3e       $N00104                    10032f3e     js3240.exp
+ 0002:00005f55       $N00105                    10032f55     js3240.exp
+ 0002:00005f67       $N00106                    10032f67     js3240.exp
+ 0002:00005f79       $N00107                    10032f79     js3240.exp
+ 0002:00005f8c       $N00108                    10032f8c     js3240.exp
+ 0002:00005f9d       $N00109                    10032f9d     js3240.exp
+ 0002:00005fac       $N00110                    10032fac     js3240.exp
+ 0002:00005fbd       $N00111                    10032fbd     js3240.exp
+ 0002:00005fcb       $N00112                    10032fcb     js3240.exp
+ 0002:00005fd9       $N00113                    10032fd9     js3240.exp
+ 0002:00005feb       $N00114                    10032feb     js3240.exp
+ 0002:00005ff8       $N00115                    10032ff8     js3240.exp
+ 0002:00006000       $N00116                    10033000     js3240.exp
+ 0002:0000600d       $N00117                    1003300d     js3240.exp
+ 0002:00006024       $N00118                    10033024     js3240.exp
+ 0002:00006032       $N00119                    10033032     js3240.exp
+ 0002:00006042       $N00120                    10033042     js3240.exp
+ 0002:00006054       $N00121                    10033054     js3240.exp
+ 0002:00006067       $N00122                    10033067     js3240.exp
+ 0002:00006078       $N00123                    10033078     js3240.exp
+ 0002:00006087       $N00124                    10033087     js3240.exp
+ 0002:00006099       $N00125                    10033099     js3240.exp
+ 0002:000060af       $N00126                    100330af     js3240.exp
+ 0002:000060c0       $N00127                    100330c0     js3240.exp
+ 0002:000060cd       $N00128                    100330cd     js3240.exp
+ 0002:000060df       $N00129                    100330df     js3240.exp
+ 0002:000060e7       $N00130                    100330e7     js3240.exp
+ 0002:000060f6       $N00131                    100330f6     js3240.exp
+ 0002:00006107       $N00132                    10033107     js3240.exp
+ 0002:00006119       $N00133                    10033119     js3240.exp
+ 0002:0000612d       $N00134                    1003312d     js3240.exp
+ 0002:00006138       $N00135                    10033138     js3240.exp
+ 0002:0000614a       $N00136                    1003314a     js3240.exp
+ 0002:00006158       $N00137                    10033158     js3240.exp
+ 0002:00006165       $N00138                    10033165     js3240.exp
+ 0002:00006177       $N00139                    10033177     js3240.exp
+ 0002:00006186       $N00140                    10033186     js3240.exp
+ 0002:00006198       $N00141                    10033198     js3240.exp
+ 0002:000061a5       $N00142                    100331a5     js3240.exp
+ 0002:000061b8       $N00143                    100331b8     js3240.exp
+ 0002:000061cb       $N00144                    100331cb     js3240.exp
+ 0002:000061d8       $N00145                    100331d8     js3240.exp
+ 0002:000061ea       $N00146                    100331ea     js3240.exp
+ 0002:000061fc       $N00147                    100331fc     js3240.exp
+ 0002:00006211       $N00148                    10033211     js3240.exp
+ 0002:00006220       $N00149                    10033220     js3240.exp
+ 0002:00006234       $N00150                    10033234     js3240.exp
+ 0002:00006248       $N00151                    10033248     js3240.exp
+ 0002:0000625a       $N00152                    1003325a     js3240.exp
+ 0002:0000626e       $N00153                    1003326e     js3240.exp
+ 0002:0000627e       $N00154                    1003327e     js3240.exp
+ 0002:00006296       $N00155                    10033296     js3240.exp
+ 0002:000062a7       $N00156                    100332a7     js3240.exp
+ 0002:000062b5       $N00157                    100332b5     js3240.exp
+ 0002:000062c4       $N00158                    100332c4     js3240.exp
+ 0002:000062d9       $N00159                    100332d9     js3240.exp
+ 0002:000062e8       $N00160                    100332e8     js3240.exp
+ 0002:000062fa       $N00161                    100332fa     js3240.exp
+ 0002:0000630f       $N00162                    1003330f     js3240.exp
+ 0002:00006324       $N00163                    10033324     js3240.exp
+ 0002:00006340       $N00164                    10033340     js3240.exp
+ 0002:0000634e       $N00165                    1003334e     js3240.exp
+ 0002:00006362       $N00166                    10033362     js3240.exp
+ 0002:00006378       $N00167                    10033378     js3240.exp
+ 0002:00006389       $N00168                    10033389     js3240.exp
+ 0002:0000639c       $N00169                    1003339c     js3240.exp
+ 0002:000063ac       $N00170                    100333ac     js3240.exp
+ 0002:000063c4       $N00171                    100333c4     js3240.exp
+ 0002:000063d1       $N00172                    100333d1     js3240.exp
+ 0002:000063e8       $N00173                    100333e8     js3240.exp
+ 0002:000063f6       $N00174                    100333f6     js3240.exp
+ 0002:00006405       $N00175                    10033405     js3240.exp
+ 0002:0000641e       $N00176                    1003341e     js3240.exp
+ 0002:0000642e       $N00177                    1003342e     js3240.exp
+ 0002:00006440       $N00178                    10033440     js3240.exp
+ 0002:0000644b       $N00179                    1003344b     js3240.exp
+ 0002:0000645c       $N00180                    1003345c     js3240.exp
+ 0002:0000646a       $N00181                    1003346a     js3240.exp
+ 0002:0000647b       $N00182                    1003347b     js3240.exp
+ 0002:00006487       $N00183                    10033487     js3240.exp
+ 0002:00006496       $N00184                    10033496     js3240.exp
+ 0002:000064a0       $N00185                    100334a0     js3240.exp
+ 0002:000064b1       $N00186                    100334b1     js3240.exp
+ 0002:000064c3       $N00187                    100334c3     js3240.exp
+ 0002:000064d9       $N00188                    100334d9     js3240.exp
+ 0002:000064ed       $N00189                    100334ed     js3240.exp
+ 0002:00006502       $N00190                    10033502     js3240.exp
+ 0002:00006515       $N00191                    10033515     js3240.exp
+ 0002:00006522       $N00192                    10033522     js3240.exp
+ 0002:00006532       $N00193                    10033532     js3240.exp
+ 0002:00006543       $N00194                    10033543     js3240.exp
+ 0002:00006554       $N00195                    10033554     js3240.exp
+ 0002:00006565       $N00196                    10033565     js3240.exp
+ 0002:00006576       $N00197                    10033576     js3240.exp
+ 0002:00006582       $N00198                    10033582     js3240.exp
+ 0002:00006590       $N00199                    10033590     js3240.exp
+ 0002:000065a4       $N00200                    100335a4     js3240.exp
+ 0002:000065b2       $N00201                    100335b2     js3240.exp
+ 0002:000065bf       $N00202                    100335bf     js3240.exp
+ 0002:000065d0       $N00203                    100335d0     js3240.exp
+ 0002:000065e1       $N00204                    100335e1     js3240.exp
+ 0002:000065ef       $N00205                    100335ef     js3240.exp
+ 0002:000065fc       $N00206                    100335fc     js3240.exp
+ 0002:00006609       $N00207                    10033609     js3240.exp
+ 0002:0000661c       $N00208                    1003361c     js3240.exp
+ 0002:00006629       $N00209                    10033629     js3240.exp
+ 0002:00006636       $N00210                    10033636     js3240.exp
+ 0002:00006642       $N00211                    10033642     js3240.exp
+ 0002:0000664e       $N00212                    1003364e     js3240.exp
+ 0002:00006656       $N00213                    10033656     js3240.exp
+ 0002:00006660       $N00214                    10033660     js3240.exp
+ 0002:0000666b       $N00215                    1003366b     js3240.exp
+ 0002:00006675       $N00216                    10033675     js3240.exp
+ 0002:00006684       $N00217                    10033684     js3240.exp
+ 0002:00006694       $N00218                    10033694     js3240.exp
+ 0002:000066ac       $N00219                    100336ac     js3240.exp
+ 0002:000066b5       $N00220                    100336b5     js3240.exp
+ 0002:000066c9       $N00221                    100336c9     js3240.exp
+ 0002:000066d4       $N00222                    100336d4     js3240.exp
+ 0002:000066e4       $N00223                    100336e4     js3240.exp
+ 0002:000066f8       $N00224                    100336f8     js3240.exp
+ 0002:00006707       $N00225                    10033707     js3240.exp
+ 0002:00006717       $N00226                    10033717     js3240.exp
+ 0002:00006729       $N00227                    10033729     js3240.exp
+ 0002:00006739       $N00228                    10033739     js3240.exp
+ 0002:0000674b       $N00229                    1003374b     js3240.exp
+ 0002:0000675a       $N00230                    1003375a     js3240.exp
+ 0002:00006769       $N00231                    10033769     js3240.exp
+ 0002:00006779       $N00232                    10033779     js3240.exp
+ 0002:0000678b       $N00233                    1003378b     js3240.exp
+ 0002:0000679b       $N00234                    1003379b     js3240.exp
+ 0002:000067ad       $N00235                    100337ad     js3240.exp
+ 0002:000067bc       $N00236                    100337bc     js3240.exp
+ 0002:000067cc       $N00237                    100337cc     js3240.exp
+ 0002:000067e4       $N00238                    100337e4     js3240.exp
+ 0002:000067fc       $N00239                    100337fc     js3240.exp
+ 0002:00006807       $N00240                    10033807     js3240.exp
+ 0002:00006816       $N00241                    10033816     js3240.exp
+ 0002:00006821       $N00242                    10033821     js3240.exp
+ 0002:00006835       $N00243                    10033835     js3240.exp
+ 0002:00006844       $N00244                    10033844     js3240.exp
+ 0002:00006859       $N00245                    10033859     js3240.exp
+ 0002:0000686b       $N00246                    1003386b     js3240.exp
+ 0002:0000687a       $N00247                    1003387a     js3240.exp
+ 0002:00006892       $N00248                    10033892     js3240.exp
+ 0002:000068a3       $N00249                    100338a3     js3240.exp
+ 0002:000068b6       $N00250                    100338b6     js3240.exp
+ 0002:000068c4       $N00251                    100338c4     js3240.exp
+ 0002:000068d1       $N00252                    100338d1     js3240.exp
+ 0002:000068da       $N00253                    100338da     js3240.exp
+ 0002:000068ee       $N00254                    100338ee     js3240.exp
+ 0002:00006904       $N00255                    10033904     js3240.exp
+ 0002:0000691b       $N00256                    1003391b     js3240.exp
+ 0002:0000692b       $N00257                    1003392b     js3240.exp
+ 0002:0000693c       $N00258                    1003393c     js3240.exp
+ 0002:0000694b       $N00259                    1003394b     js3240.exp
+ 0002:00006c02       .idata$6                   10033c02     libnspr21:libnspr21.dll
+ 0002:00006d60       .idata$6                   10033d60     libplds21:libplds21.dll
+ 0002:00006dd0       .idata$6                   10033dd0     vcruntime:VCRUNTIME140.dll
+ 0002:00006ff0       .idata$6                   10033ff0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00007012       .idata$6                   10034012     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00007032       .idata$6                   10034032     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:00007052       .idata$6                   10034052     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0002:00007072       .idata$6                   10034072     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00007094       .idata$6                   10034094     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:000070b6       .idata$6                   100340b6     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00007168       .idata$6                   10034168     kernel32:KERNEL32.dll
+ 0003:00000000       _mtab                      10035000     prmjtime.obj
+ 0003:00000078       _comma_space_ucstr         10035078     jsarray.obj
+ 0003:00000080       _comma_ucstr               10035080     jsarray.obj
+ 0003:00000084       _comma_space               10035084     jsarray.obj
+ 0003:0000008c       _comma                     1003508c     jsarray.obj
+ 0003:00000098       _array_methods             10035098     jsarray.obj
+ 0003:00000228       _atom_alloc_ops            10035228     jsatom.obj
+ 0003:00000238       _boolean_class             10035238     jsbool.obj
+ 0003:00000280       _boolean_methods           10035280     jsbool.obj
+ 0003:000002b0       _msPerSecond               100352b0     jsdate.obj
+ 0003:000002b8       _msPerDay                  100352b8     jsdate.obj
+ 0003:000002c0       _msPerHour                 100352c0     jsdate.obj
+ 0003:000002c8       _msPerMinute               100352c8     jsdate.obj
+ 0003:000002d0       _firstDayOfMonth           100352d0     jsdate.obj
+ 0003:00000390       _date_class                10035390     jsdate.obj
+ 0003:000003d8       _wtb                       100353d8     jsdate.obj
+ 0003:00000458       _ttb                       10035458     jsdate.obj
+ 0003:000004d8       _js_NaN_date_str           100354d8     jsdate.obj
+ 0003:000004e8       _days                      100354e8     jsdate.obj
+ 0003:00000504       _months                    10035504     jsdate.obj
+ 0003:00000534       _date_static_methods       10035534     jsdate.obj
+ 0003:00000558       _date_methods              10035558     jsdate.obj
+ 0003:000007d0       _statementName             100357d0     jsemit.obj
+ 0003:00000928       _args_props                10035928     jsfun.obj
+ 0003:00000968       _call_props                10035968     jsfun.obj
+ 0003:000009b8       _function_props            100359b8     jsfun.obj
+ 0003:00000a28       _function_methods          10035a28     jsfun.obj
+ 0003:00000a68       _prop_iterator_class       10035a68     jsinterp.obj
+ 0003:00000ab0       _math_constants            10035ab0     jsmath.obj
+ 0003:00000b40       _math_class                10035b40     jsmath.obj
+ 0003:00000b88       _math_static_methods       10035b88     jsmath.obj
+ 0003:00000c6c       _math_methods              10035c6c     jsmath.obj
+ 0003:00000c88       _number_functions          10035c88     jsnum.obj
+ 0003:00000cc8       _number_class              10035cc8     jsnum.obj
+ 0003:00000d10       _number_methods            10035d10     jsnum.obj
+ 0003:00000d40       _number_constants          10035d40     jsnum.obj
+ 0003:00000e80       _object_props              10035e80     jsobj.obj
+ 0003:00000ec0       _object_methods            10035ec0     jsobj.obj
+ 0003:00000f18       _with_object_ops           10035f18     jsobj.obj
+ 0003:000016f4       _badreturn_str             100366f4     jsparse.obj
+ 0003:0000171c       _incop_name_str            1003671c     jsparse.obj
+ 0003:00001798       _metachars                 10036798     jsregexp.obj
+ 0003:000017b4       _closurechars              100367b4     jsregexp.obj
+ 0003:000017c0       _regexp_props              100367c0     jsregexp.obj
+ 0003:00001810       _regexp_static_props       10036810     jsregexp.obj
+ 0003:00001910       _regexp_methods            10036910     jsregexp.obj
+ 0003:00001958       _keywords                  10036958     jsscan.obj
+ 0003:00001b58       _hash_scope_alloc_ops      10036b58     jsscope.obj
+ 0003:00001bb0       _js_thaw_str               10036bb0     jsscript.obj
+ 0003:00001bb8       _script_methods            10036bb8     jsscript.obj
+ 0003:00001c0c       _script_static_methods     10036c0c     jsscript.obj
+ 0003:00001c30       _string_functions          10036c30     jsstr.obj
+ 0003:00001c54       _string_props              10036c54     jsstr.obj
+ 0003:00001c78       _string_class              10036c78     jsstr.obj
+ 0003:00001cc0       _string_methods            10036cc0     jsstr.obj
+ 0003:00001e40       _string_static_methods     10036e40     jsstr.obj
+ 0003:00001e58       _unexpected_end_of_data_str 10036e58     jsxdrapi.obj
+ 0003:00001e70       _xdrmem_ops                10036e70     jsxdrapi.obj
+ 0003:00001f30       _LocalTZA                  10036f30     jsdate.obj
+ 0003:00001f38       _gc_finalizers             10036f38     jsgc.obj
+ 0003:00001f48       _NaN                       10036f48     jsnum.obj
+ 0003:00001f54       _deflated_string_cache     10036f54     jsstr.obj
+ 0003:00001f58       _deflated_string_cache_bytes 10036f58     jsstr.obj
+ 0003:00001f5c       ?__proc_attached@@3HA      10036f5c     MSVCRT:dll_dllmain.obj
+ 0003:00001f88       ?is_initialized_as_dll@@3_NA 10036f88     MSVCRT:utility.obj
+ 0003:00001f89       ?module_local_atexit_table_initialized@@3_NA 10036f89     MSVCRT:utility.obj
+ 0003:00001f8c       ?module_local_atexit_table@@3U_onexit_table_t@@A 10036f8c     MSVCRT:utility.obj
+ 0003:00001f98       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 10036f98     MSVCRT:utility.obj
+ 0004:00000060       $R000000                   10037060     js3240.res

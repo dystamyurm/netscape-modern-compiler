@@ -1,0 +1,238 @@
+ prefui32
+
+ Timestamp is 6b22cff7 (Wed Dec 16 19:52:55 2026)
+
+ Preferred load address is 10000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00001633H .text$mn                CODE
+ 0002:00000000 00000100H .idata$5                DATA
+ 0002:00000100 00000010H .00cfg                  DATA
+ 0002:00000108 00000000H .gfids$y                DATA
+ 0002:00000110 00000170H .rdata                  DATA
+ 0002:00000280 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00000280 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00000280 00000110H .rdata$r                DATA
+ 0002:00000390 00000058H .edata                  DATA
+ 0002:000003e8 00000020H .rdata$voltmd           DATA
+ 0002:00000408 0000014cH .rdata$zzzdbg           DATA
+ 0002:00000554 00000078H .idata$2                DATA
+ 0002:000005cc 00000014H .idata$3                DATA
+ 0002:000005e0 00000100H .idata$4                DATA
+ 0002:000006e0 000003daH .idata$6                DATA
+ 0003:00000000 00000044H .data                   DATA
+ 0003:00000044 00000070H .data$rs                DATA
+ 0003:000000b4 00000004H .bss                    DATA
+ 0004:00000000 00000060H .rsrc$01                DATA
+ 0004:00000060 00000140H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___AbsoluteZero            00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table  00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table_size 00000000     <absolute>
+ 0000:00000000       ___arm64x_native_entrypoint 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata_count 00000000     <absolute>
+ 0000:00000000       ___dynamic_value_reloc_table 00000000     <absolute>
+ 0000:00000000       ___enclave_config          00000000     <absolute>
+ 0000:00000000       ___guard_check_icall_a64n_fptr 00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_count     00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_table     00000000     <absolute>
+ 0000:00000000       ___guard_fids_count        00000000     <absolute>
+ 0000:00000000       ___guard_fids_table        00000000     <absolute>
+ 0000:00000000       ___guard_iat_count         00000000     <absolute>
+ 0000:00000000       ___guard_iat_table         00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_count     00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_table     00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat    00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map         00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map_count   00000000     <absolute>
+ 0000:00000000       ___hybrid_image_info_bitfield 00000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   00000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points_count 00000000     <absolute>
+ 0000:00000100       ___guard_flags             00000100     <absolute>
+ 0001:00000000       ?MakeGrayScaleRamp@@YAPAUtagBITMAPINFOHEADER@@KK@Z 10001000 f   grayramp.obj
+ 0001:0000020f       ??1CPropertyCategories@@QAE@XZ 1000120f f   prefui.obj
+ 0001:0000021e       ??1CPropertyCategory@@QAE@XZ 1000121e f   prefui.obj
+ 0001:0000023d       ??1CPropertyPage@@QAE@XZ   1000123d f   prefui.obj
+ 0001:00000271       ??2@YAPAXI@Z               10001271 f   prefui.obj
+ 0001:00000285       ??3@YAXPAX@Z               10001285 f   prefui.obj
+ 0001:00000299       ??_ECPropertyCategory@@QAEPAXI@Z 10001299 f i prefui.obj
+ 0001:000002fc       ??_ECPropertyPage@@QAEPAXI@Z 100012fc f i prefui.obj
+ 0001:000003a7       ?CreatePages@CPropertyCategory@@QAEJPAUISpecifyPropertyPageObjects@@PAUIPropertyPageSite@@@Z 100013a7 f   prefui.obj
+ 0001:0000048a       ?DllEntryPoint@@YGHPAUHINSTANCE__@@KPAX@Z 1000148a f   prefui.obj
+ 0001:000004a0       ?Initialize@CPropertyCategories@@QAEJKPAPAUISpecifyPropertyPageObjects@@PAUIPropertyPageSite@@@Z 100014a0 f   prefui.obj
+ 0001:00000510       ?Initialize@CPropertyPage@@QAEJPAUIPropertyPage@@PAUIPropertyPageSite@@@Z 10001510 f   prefui.obj
+ 0001:000005ca       _NS_CreatePropertyFrame@32 100015ca f   prefui.obj
+ 0001:00000641       ??0CPropertyFrameDialog@@QAE@PAUHWND__@@HHPBDP6GX1@Z@Z 10001641 f   framedlg.obj
+ 0001:0000067b       ??1CPropertyFrameDialog@@QAE@XZ 1000167b f   framedlg.obj
+ 0001:000006bd       ?CheckDefPushButton@CPropertyFrameDialog@@AAEXPAUHWND__@@0@Z 100016bd f   framedlg.obj
+ 0001:00000770       ?CreatePages@CPropertyFrameDialog@@QAEJKPAPAUISpecifyPropertyPageObjects@@K@Z 10001770 f   framedlg.obj
+ 0001:000007d3       ?DialogProc@@YGHPAUHWND__@@IIJ@Z 100017d3 f   framedlg.obj
+ 0001:000008a0       ?DoModal@CPropertyFrameDialog@@QAEHXZ 100018a0 f   framedlg.obj
+ 0001:00000975       ?FillTreeView@CPropertyFrameDialog@@AAEXXZ 10001975 f   framedlg.obj
+ 0001:00000a5c       ?GetMaxPageSize@CPropertyFrameDialog@@AAE?AUtagSIZE@@XZ 10001a5c f   framedlg.obj
+ 0001:00000b21       ?GetPropertyPageWindow@CPropertyFrameDialog@@AAEPAUHWND__@@XZ 10001b21 f   framedlg.obj
+ 0001:00000b4c       ?InitDialog@CPropertyFrameDialog@@QAEHPAUHWND__@@@Z 10001b4c f   framedlg.obj
+ 0001:00000dbc       ?OnCommand@CPropertyFrameDialog@@QAEHHPAUHWND__@@I@Z 10001dbc f   framedlg.obj
+ 0001:00000eaa       ?OnPaint@CPropertyFrameDialog@@QAEXPAUHDC__@@@Z 10001eaa f   framedlg.obj
+ 0001:00000fbc       ?PreTranslateMessage@CPropertyFrameDialog@@AAEHPAUtagMSG@@@Z 10001fbc f   framedlg.obj
+ 0001:00001206       ?RunModalLoop@CPropertyFrameDialog@@IAEHXZ 10002206 f   framedlg.obj
+ 0001:000012b6       ?SizeToFit@CPropertyFrameDialog@@AAEXXZ 100022b6 f   framedlg.obj
+ 0001:000013e8       ?TranslateAcceleratorA@CPropertyFrameDialog@@QAEJPAUtagMSG@@@Z 100023e8 f   framedlg.obj
+ 0001:000013fc       ?TreeViewSelChanged@CPropertyFrameDialog@@QAEXPAUtagNMTREEVIEWA@@@Z 100023fc f   framedlg.obj
+ 0001:000014bf       ??0CPropertyPageSite@@QAE@PAVCPropertyFrameDialog@@@Z 100024bf f   pagesite.obj
+ 0001:000014d1       ?AddRef@CPropertyPageSite@@UAGKXZ 100024d1 f   pagesite.obj
+ 0001:000014df       ?GetLocaleID@CPropertyPageSite@@UAGJPAK@Z 100024df f   pagesite.obj
+ 0001:000014df       ?GetPageContainer@CPropertyPageSite@@UAGJPAPAUIUnknown@@@Z 100024df f   pagesite.obj
+ 0001:000014e7       ?OnStatusChange@CPropertyPageSite@@UAGJK@Z 100024e7 f   pagesite.obj
+ 0001:000014ec       ?QueryInterface@CPropertyPageSite@@UAGJABU_GUID@@PAPAX@Z 100024ec f   pagesite.obj
+ 0001:00001545       ?Release@CPropertyPageSite@@UAGKXZ 10002545 f   pagesite.obj
+ 0001:00001563       ?TranslateAcceleratorA@CPropertyPageSite@@UAGJPAUtagMSG@@@Z 10002563 f   pagesite.obj
+ 0001:0000157f       _memcpy                    1000257f f   vcruntime:VCRUNTIME140.dll
+ 0001:00001585       _memset                    10002585 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000158b       _memcmp                    1000258b f   vcruntime:VCRUNTIME140.dll
+ 0001:000015a0       @__security_check_cookie@4 100025a0 f   MSVCRT:secchk.obj
+ 0001:000015b0       ??3@YAXPAXI@Z              100025b0 f   MSVCRT:delete_scalar_size.obj
+ 0001:000015c0       ??_U@YAPAXI@Z              100025c0 f   MSVCRT:new_array.obj
+ 0001:000015d0       ??_V@YAXPAXI@Z             100025d0 f   MSVCRT:delete_array_size.obj
+ 0001:000015e0       ??_Etype_info@@UAEPAXI@Z   100025e0 f i MSVCRT:std_type_info_static.obj
+ 0001:000015e0       ??_Gtype_info@@UAEPAXI@Z   100025e0 f i MSVCRT:std_type_info_static.obj
+ 0001:00001610       ___report_gsfailure        10002610 f   MSVCRT:gs_report.obj
+ 0001:00001620       ??_V@YAXPAX@Z              10002620 f   MSVCRT:delete_array.obj
+ 0001:00001630       @_guard_check_icall_nop@4  10002630 f i MSVCRT:guard_support.obj
+ 0002:00000000       __imp__CreateFontIndirectA@4 10003000     gdi32:GDI32.dll
+ 0002:00000004       __imp__GetObjectA@12       10003004     gdi32:GDI32.dll
+ 0002:00000008       __imp__StretchDIBits@52    10003008     gdi32:GDI32.dll
+ 0002:0000000c       __imp__SetBkMode@8         1000300c     gdi32:GDI32.dll
+ 0002:00000010       __imp__SelectObject@8      10003010     gdi32:GDI32.dll
+ 0002:00000014       __imp__GetStockObject@4    10003014     gdi32:GDI32.dll
+ 0002:00000018       __imp__GetDeviceCaps@8     10003018     gdi32:GDI32.dll
+ 0002:0000001c       __imp__DeleteObject@4      1000301c     gdi32:GDI32.dll
+ 0002:00000020       __imp__CreateSolidBrush@4  10003020     gdi32:GDI32.dll
+ 0002:00000024       \177GDI32_NULL_THUNK_DATA  10003024     gdi32:GDI32.dll
+ 0002:00000028       __imp__GetProcessHeap@0    10003028     kernel32:KERNEL32.dll
+ 0002:0000002c       __imp__HeapFree@12         1000302c     kernel32:KERNEL32.dll
+ 0002:00000030       __imp__WideCharToMultiByte@32 10003030     kernel32:KERNEL32.dll
+ 0002:00000034       __imp__lstrcmpA@8          10003034     kernel32:KERNEL32.dll
+ 0002:00000038       __imp__HeapAlloc@12        10003038     kernel32:KERNEL32.dll
+ 0002:0000003c       \177KERNEL32_NULL_THUNK_DATA 1000303c     kernel32:KERNEL32.dll
+ 0002:00000040       __imp__DispatchMessageA@4  10003040     user32:USER32.dll
+ 0002:00000044       __imp__PeekMessageA@20     10003044     user32:USER32.dll
+ 0002:00000048       __imp__TranslateMessage@4  10003048     user32:USER32.dll
+ 0002:0000004c       __imp__GetMessageA@16      1000304c     user32:USER32.dll
+ 0002:00000050       __imp__PostQuitMessage@4   10003050     user32:USER32.dll
+ 0002:00000054       __imp__IsChild@8           10003054     user32:USER32.dll
+ 0002:00000058       __imp__DestroyWindow@4     10003058     user32:USER32.dll
+ 0002:0000005c       __imp__MoveWindow@24       1000305c     user32:USER32.dll
+ 0002:00000060       __imp__SetWindowPos@28     10003060     user32:USER32.dll
+ 0002:00000064       __imp__CreateDialogParamA@20 10003064     user32:USER32.dll
+ 0002:00000068       __imp__GetDlgItem@8        10003068     user32:USER32.dll
+ 0002:0000006c       __imp__SendMessageA@16     1000306c     user32:USER32.dll
+ 0002:00000070       __imp__CallMsgFilterA@8    10003070     user32:USER32.dll
+ 0002:00000074       __imp__SetFocus@4          10003074     user32:USER32.dll
+ 0002:00000078       __imp__GetActiveWindow@0   10003078     user32:USER32.dll
+ 0002:0000007c       __imp__GetFocus@0          1000307c     user32:USER32.dll
+ 0002:00000080       __imp__GetKeyState@4       10003080     user32:USER32.dll
+ 0002:00000084       __imp__EnableWindow@8      10003084     user32:USER32.dll
+ 0002:00000088       __imp__IsWindowEnabled@4   10003088     user32:USER32.dll
+ 0002:0000008c       __imp__DrawTextA@20        1000308c     user32:USER32.dll
+ 0002:00000090       __imp__SetActiveWindow@4   10003090     user32:USER32.dll
+ 0002:00000094       __imp__GetDC@4             10003094     user32:USER32.dll
+ 0002:00000098       __imp__ReleaseDC@8         10003098     user32:USER32.dll
+ 0002:0000009c       __imp__BeginPaint@8        1000309c     user32:USER32.dll
+ 0002:000000a0       __imp__EndPaint@8          100030a0     user32:USER32.dll
+ 0002:000000a4       __imp__GetClientRect@8     100030a4     user32:USER32.dll
+ 0002:000000a8       __imp__GetWindowRect@8     100030a8     user32:USER32.dll
+ 0002:000000ac       __imp__MapWindowPoints@16  100030ac     user32:USER32.dll
+ 0002:000000b0       __imp__FillRect@12         100030b0     user32:USER32.dll
+ 0002:000000b4       __imp__OffsetRect@12       100030b4     user32:USER32.dll
+ 0002:000000b8       __imp__GetWindowLongA@8    100030b8     user32:USER32.dll
+ 0002:000000bc       __imp__SetWindowLongA@12   100030bc     user32:USER32.dll
+ 0002:000000c0       __imp__GetParent@4         100030c0     user32:USER32.dll
+ 0002:000000c4       __imp__GetClassNameA@12    100030c4     user32:USER32.dll
+ 0002:000000c8       __imp__GetTopWindow@4      100030c8     user32:USER32.dll
+ 0002:000000cc       __imp__GetWindow@8         100030cc     user32:USER32.dll
+ 0002:000000d0       __imp__IsDialogMessageA@8  100030d0     user32:USER32.dll
+ 0002:000000d4       __imp__GetNextDlgTabItem@12 100030d4     user32:USER32.dll
+ 0002:000000d8       \177USER32_NULL_THUNK_DATA 100030d8     user32:USER32.dll
+ 0002:000000dc       __imp__memcmp              100030dc     vcruntime:VCRUNTIME140.dll
+ 0002:000000e0       __imp__memset              100030e0     vcruntime:VCRUNTIME140.dll
+ 0002:000000e4       __imp__memcpy              100030e4     vcruntime:VCRUNTIME140.dll
+ 0002:000000e8       \177VCRUNTIME140_NULL_THUNK_DATA 100030e8     vcruntime:VCRUNTIME140.dll
+ 0002:000000ec       __imp__wcslen              100030ec     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000f0       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 100030f0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000f4       __imp__CoTaskMemFree@4     100030f4     ole32:ole32.dll
+ 0002:000000f8       __imp__CoTaskMemAlloc@4    100030f8     ole32:ole32.dll
+ 0002:000000fc       \177ole32_NULL_THUNK_DATA  100030fc     ole32:ole32.dll
+ 0002:00000100       ___guard_check_icall_fptr  10003100     MSVCRT:guard_support.obj
+ 0002:00000104       ___castguard_check_failure_os_handled_fptr 10003104     MSVCRT:guard_support.obj
+ 0002:00000110       __xmm@00000001000000010000000100000001 10003110     grayramp.obj
+ 0002:00000120       ??_C@_06FGFHJIJL@?$CD32770@ 10003120     framedlg.obj
+ 0002:0000012c       ??_7CPropertyPageSite@@6B@ 1000312c     pagesite.obj
+ 0002:00000148       _IID_IPropertyPageEx       10003148     prefuuid:guids.obj
+ 0002:00000158       _IID_IUnknown              10003158     uuid:unknwn_i.obj
+ 0002:00000168       _IID_IPropertyPageSite     10003168     uuid:ocidl_i.obj
+ 0002:0000017c       ??_7type_info@@6B@         1000317c     MSVCRT:std_type_info_static.obj
+ 0002:00000180       __load_config_used         10003180     MSVCRT:loadcfg.obj
+ 0002:00000280       ??_R3IUnknown@@8           10003280     pagesite.obj
+ 0002:00000290       ??_R2IUnknown@@8           10003290     pagesite.obj
+ 0002:00000298       ??_R1A@?0A@EA@IUnknown@@8  10003298     pagesite.obj
+ 0002:000002b4       ??_R3IPropertyPageSite@@8  100032b4     pagesite.obj
+ 0002:000002c4       ??_R2IPropertyPageSite@@8  100032c4     pagesite.obj
+ 0002:000002d0       ??_R1A@?0A@EA@IPropertyPageSite@@8 100032d0     pagesite.obj
+ 0002:000002ec       ??_R4CPropertyPageSite@@6B@ 100032ec     pagesite.obj
+ 0002:00000300       ??_R3CPropertyPageSite@@8  10003300     pagesite.obj
+ 0002:00000310       ??_R2CPropertyPageSite@@8  10003310     pagesite.obj
+ 0002:00000320       ??_R1A@?0A@EA@CPropertyPageSite@@8 10003320     pagesite.obj
+ 0002:0000033c       ??_R4type_info@@6B@        1000333c     MSVCRT:std_type_info_static.obj
+ 0002:00000350       ??_R3type_info@@8          10003350     MSVCRT:std_type_info_static.obj
+ 0002:00000360       ??_R2type_info@@8          10003360     MSVCRT:std_type_info_static.obj
+ 0002:00000368       ??_R1A@?0A@EA@type_info@@8 10003368     MSVCRT:std_type_info_static.obj
+ 0002:000003e8       ___volatile_metadata       100033e8     <linker-defined>
+ 0002:00000554       __IMPORT_DESCRIPTOR_ole32  10003554     ole32:ole32.dll
+ 0002:00000568       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 10003568     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:0000057c       __IMPORT_DESCRIPTOR_VCRUNTIME140 1000357c     vcruntime:VCRUNTIME140.dll
+ 0002:00000590       __IMPORT_DESCRIPTOR_KERNEL32 10003590     kernel32:KERNEL32.dll
+ 0002:000005a4       __IMPORT_DESCRIPTOR_USER32 100035a4     user32:USER32.dll
+ 0002:000005b8       __IMPORT_DESCRIPTOR_GDI32  100035b8     gdi32:GDI32.dll
+ 0002:000005cc       __NULL_IMPORT_DESCRIPTOR   100035cc     ole32:ole32.dll
+ 0003:00000000       ___security_cookie         10004000     MSVCRT:gs_cookie.obj
+ 0003:00000040       ___security_cookie_complement 10004040     MSVCRT:gs_cookie.obj
+ 0003:00000044       ??_R0?AUIUnknown@@@8       10004044     pagesite.obj
+ 0003:0000005c       ??_R0?AUIPropertyPageSite@@@8 1000405c     pagesite.obj
+ 0003:0000007c       ??_R0?AVCPropertyPageSite@@@8 1000407c     pagesite.obj
+ 0003:0000009c       ??_R0?AVtype_info@@@8      1000409c     MSVCRT:std_type_info_static.obj
+ 0003:000000b4       ?g_hInstance@@3PAUHINSTANCE__@@A 100040b4     prefui.obj
+
+ entry point at        0001:0000048a
+
+ Static symbols
+
+ 0001:00000363       ?AllocTaskAnsiString@@YAPADPA_W@Z 10001363 f   prefui.obj
+ 0001:00000af4       ?GetMessageAreaRect@@YAXPAUHWND__@@AAUtagRECT@@@Z 10001af4 f   framedlg.obj
+ 0001:00000c83       ?IsDialogWindow@@YAHPAUHWND__@@@Z 10001c83 f   framedlg.obj
+ 0001:00000cd7       ?IsHelpKey@@YAHPAUtagMSG@@@Z 10001cd7 f   framedlg.obj
+ 0001:00000d20       ?IsPushButton@@YAHPAUHWND__@@@Z 10001d20 f   framedlg.obj
+ 0001:00000d45       ?MoveChildBy@@YAXPAUHWND__@@IHH@Z 10001d45 f   framedlg.obj
+ 0001:0000113d       ?RemoveDefaultButton@@YAXPAUHWND__@@@Z 1000213d f   framedlg.obj
+ 0001:00001193       ?ResizeChildBy@@YAXPAUHWND__@@IHH@Z 10002193 f   framedlg.obj
+ 0002:00000390       .edata                     10003390     prefui32.exp
+ 0002:000003b8       rgpv                       100033b8     prefui32.exp
+ 0002:000003bc       rgszName                   100033bc     prefui32.exp
+ 0002:000003c0       rgwOrd                     100033c0     prefui32.exp
+ 0002:000003c2       szName                     100033c2     prefui32.exp
+ 0002:000003cf       $N00001                    100033cf     prefui32.exp
+ 0002:00000702       .idata$6                   10003702     ole32:ole32.dll
+ 0002:00000716       .idata$6                   10003716     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000756       .idata$6                   10003756     vcruntime:VCRUNTIME140.dll
+ 0002:000007b4       .idata$6                   100037b4     kernel32:KERNEL32.dll
+ 0002:00000a0e       .idata$6                   10003a0e     user32:USER32.dll
+ 0002:00000ab0       .idata$6                   10003ab0     gdi32:GDI32.dll
+ 0004:00000060       $R000000                   10005060     prefui.res

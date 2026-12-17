@@ -1,0 +1,795 @@
+ jpeg3240
+
+ Timestamp is 6b22bb52 (Wed Dec 16 18:24:50 2026)
+
+ Preferred load address is 10000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 0000f6c1H .text$mn                CODE
+ 0002:00000000 00000090H .idata$5                DATA
+ 0002:00000090 00000008H .00cfg                  DATA
+ 0002:00000098 00000004H .CRT$XCA                DATA
+ 0002:0000009c 00000004H .CRT$XCZ                DATA
+ 0002:000000a0 00000004H .CRT$XIA                DATA
+ 0002:000000a4 00000004H .CRT$XIZ                DATA
+ 0002:000000a8 00000004H .CRT$XPA                DATA
+ 0002:000000ac 00000004H .CRT$XPZ                DATA
+ 0002:000000b0 00000004H .CRT$XTA                DATA
+ 0002:000000b4 0000000cH .CRT$XTZ                DATA
+ 0002:000000b8 00000000H .gfids$y                DATA
+ 0002:000000c0 00001cc0H .rdata                  DATA
+ 0002:00001d80 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00001d80 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00001d80 00000004H .rdata$sxdata           DATA
+ 0002:00001d84 0000005cH .rdata$voltmd           DATA
+ 0002:00001de0 00000218H .rdata$zzzdbg           DATA
+ 0002:00001ff8 00000004H .rtc$IAA                DATA
+ 0002:00001ffc 00000004H .rtc$IZZ                DATA
+ 0002:00002000 00000004H .rtc$TAA                DATA
+ 0002:00002004 00000004H .rtc$TZZ                DATA
+ 0002:00002008 00000088H .xdata$x                DATA
+ 0002:00002090 00000b30H .edata                  DATA
+ 0002:00002bc0 00000078H .idata$2                DATA
+ 0002:00002c38 00000014H .idata$3                DATA
+ 0002:00002c4c 00000090H .idata$4                DATA
+ 0002:00002cdc 000002d2H .idata$6                DATA
+ 0003:00000000 000000e0H .data                   DATA
+ 0003:000000e0 00000060H .bss                    DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___AbsoluteZero            00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table  00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table_size 00000000     <absolute>
+ 0000:00000000       ___arm64x_native_entrypoint 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata_count 00000000     <absolute>
+ 0000:00000000       ___dynamic_value_reloc_table 00000000     <absolute>
+ 0000:00000000       ___enclave_config          00000000     <absolute>
+ 0000:00000000       ___guard_check_icall_a64n_fptr 00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_count     00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_table     00000000     <absolute>
+ 0000:00000000       ___guard_fids_count        00000000     <absolute>
+ 0000:00000000       ___guard_fids_table        00000000     <absolute>
+ 0000:00000000       ___guard_iat_count         00000000     <absolute>
+ 0000:00000000       ___guard_iat_table         00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_count     00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_table     00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat    00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map         00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map_count   00000000     <absolute>
+ 0000:00000000       ___hybrid_image_info_bitfield 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points_count 00000000     <absolute>
+ 0000:00000001       ___safe_se_handler_count   00000001     <absolute>
+ 0000:00000100       ___guard_flags             00000100     <absolute>
+ 0000:00000000       ___ImageBase               10000000     <linker-defined>
+ 0001:00000172       _jpeg_CreateDecompress     10001172 f   jdapimin.obj
+ 0001:00000292       _jpeg_abort_compress       10001292 f   jcapimin.obj
+ 0001:00000292       _jpeg_abort_decompress     10001292 f   jdapimin.obj
+ 0001:00000297       _jpeg_consume_input        10001297 f   jdapimin.obj
+ 0001:00000342       _jpeg_destroy_compress     10001342 f   jcapimin.obj
+ 0001:00000342       _jpeg_destroy_decompress   10001342 f   jdapimin.obj
+ 0001:00000347       _jpeg_finish_decompress    10001347 f   jdapimin.obj
+ 0001:000003e8       _jpeg_has_multiple_scans   100013e8 f   jdapimin.obj
+ 0001:00000421       _jpeg_input_complete       10001421 f   jdapimin.obj
+ 0001:0000045a       _jpeg_read_header          1000145a f   jdapimin.obj
+ 0001:000004c1       _jpeg_finish_output        100014c1 f   jdapistd.obj
+ 0001:00000541       _jpeg_read_raw_data        10001541 f   jdapistd.obj
+ 0001:000005de       _jpeg_read_scanlines       100015de f   jdapistd.obj
+ 0001:00000665       _jpeg_start_decompress     10001665 f   jdapistd.obj
+ 0001:0000072a       _jpeg_start_output         1000172a f   jdapistd.obj
+ 0001:00000858       _jpeg_stdio_src            10001858 f   jdatasrc.obj
+ 0001:000008f0       @_guard_check_icall_nop@4  100018f0 f   MSVCRT:guard_support.obj
+ 0001:000008f0       _jpeg_mem_term             100018f0 f   jmemnobs.obj
+ 0001:0000095a       _jpeg_close_file           1000195a f   jdatadst.obj
+ 0001:0000096c       _jpeg_file_dest            1000196c f   jdatadst.obj
+ 0001:000009b6       _jpeg_stdio_dest           100019b6 f   jdatadst.obj
+ 0001:00000add       _jinit_master_decompress   10001add f   jdmaster.obj
+ 0001:00000b0e       _jpeg_calc_output_dimensions 10001b0e f   jdmaster.obj
+ 0001:00000b8f       _jpeg_new_colormap         10001b8f f   jdmaster.obj
+ 0001:000012f9       _jinit_input_controller    100022f9 f   jdinput.obj
+ 0001:00002629       _jinit_marker_reader       10003629 f   jdmarker.obj
+ 0001:0000268f       _jpeg_resync_to_restart    1000368f f   jdmarker.obj
+ 0001:00002782       _jpeg_save_markers         10003782 f   jdmarker.obj
+ 0001:0000282c       _jpeg_set_marker_processor 1000382c f   jdmarker.obj
+ 0001:000032f1       _jinit_huff_decoder        100042f1 f   jdhuff.obj
+ 0001:00003333       _jpeg_fill_bit_buffer      10004333 f   jdhuff.obj
+ 0001:00003427       _jpeg_huff_decode          10004427 f   jdhuff.obj
+ 0001:000034f7       _jpeg_make_d_derived_tbl   100044f7 f   jdhuff.obj
+ 0001:00004222       _jinit_phuff_decoder       10005222 f   jdphuff.obj
+ 0001:000045c5       _jinit_d_main_controller   100055c5 f   jdmainct.obj
+ 0001:00005800       ___scrt_stub_for_is_c_termination_complete 10006800 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005800       __is_c_termination_complete 10006800 f   MSVCRT:ucrt_stubs.obj
+ 0001:00005800       _jpeg_mem_init             10006800 f   jmemnobs.obj
+ 0001:00005803       _jinit_d_coef_controller   10006803 f   jdcoefct.obj
+ 0001:00005aae       _jinit_d_post_controller   10006aae f   jdpostct.obj
+ 0001:00005bea       _jinit_inverse_dct         10006bea f   jddctmgr.obj
+ 0001:00005da5       _jpeg_idct_ifast           10006da5 f   jidctfst.obj
+ 0001:00005dbd       _jpeg_idct_ifast_mmx       10006dbd f i jidctfst.obj
+ 0001:00006595       _jpeg_idct_ifast_orig      10007595 f i jidctfst.obj
+ 0001:00006a23       _jpeg_idct_islow           10007a23 f   jidctint.obj
+ 0001:000072b9       _jinit_upsampler           100082b9 f   jdsample.obj
+ 0001:000076a4       _jinit_color_deconverter   100086a4 f   jdcolor.obj
+ 0001:000083f7       _jinit_merged_upsampler    100093f7 f   jdmerge.obj
+ 0001:00008569       _jpeg_abort                10009569 f   jcomapi.obj
+ 0001:0000859f       _jpeg_alloc_huff_table     1000959f f   jcomapi.obj
+ 0001:000085bb       _jpeg_alloc_quant_table    100095bb f   jcomapi.obj
+ 0001:000085d7       _jpeg_destroy              100095d7 f   jcomapi.obj
+ 0001:000085f8       _jcopy_block_row           100095f8 f   jutils.obj
+ 0001:00008611       _jcopy_sample_rows         10009611 f   jutils.obj
+ 0001:0000864f       _jdiv_round_up             1000964f f   jutils.obj
+ 0001:0000865e       _jround_up                 1000965e f   jutils.obj
+ 0001:00008675       _jzero_far                 10009675 f   jutils.obj
+ 0001:00008688       ___local_stdio_printf_options 10009688 f i jerror.obj
+ 0001:0000868e       __vsnprintf_l              1000968e f i jerror.obj
+ 0001:0000879e       _jpeg_std_error            1000979e f   jerror.obj
+ 0001:00008832       _sprintf                   10009832 f i jerror.obj
+ 0001:0000884c       ___local_stdio_scanf_options 1000984c f i jmemmgr.obj
+ 0001:00008852       __vsscanf_l                10009852 f i jmemmgr.obj
+ 0001:00008fbd       _jinit_memory_mgr          10009fbd f   jmemmgr.obj
+ 0001:00009370       _sscanf                    1000a370 f i jmemmgr.obj
+ 0001:00009388       _jpeg_free_large           1000a388 f   jmemnobs.obj
+ 0001:00009388       _jpeg_free_small           1000a388 f   jmemnobs.obj
+ 0001:00009394       _jpeg_get_large            1000a394 f   jmemnobs.obj
+ 0001:00009394       _jpeg_get_small            1000a394 f   jmemnobs.obj
+ 0001:000093a0       _jpeg_mem_available        1000a3a0 f   jmemnobs.obj
+ 0001:000093a5       _jpeg_open_backing_store   1000a3a5 f   jmemnobs.obj
+ 0001:000093b9       _jpeg_fdct_ifast           1000a3b9 f   jfdctfst.obj
+ 0001:000095cd       _jpeg_fdct_islow           1000a5cd f   jfdctint.obj
+ 0001:0000987c       _jpeg_CreateCompress       1000a87c f   jcapimin.obj
+ 0001:00009938       _jpeg_finish_compress      1000a938 f   jcapimin.obj
+ 0001:00009a22       _jpeg_suppress_tables      1000aa22 f   jcapimin.obj
+ 0001:00009a67       _jpeg_write_m_byte         1000aa67 f   jcapimin.obj
+ 0001:00009a7c       _jpeg_write_m_header       1000aa7c f   jcapimin.obj
+ 0001:00009ac9       _jpeg_write_marker         1000aac9 f   jcapimin.obj
+ 0001:00009b3d       _jpeg_write_tables         1000ab3d f   jcapimin.obj
+ 0001:00009cc6       _jpeg_add_quant_table      1000acc6 f   jcparam.obj
+ 0001:00009db7       _jpeg_default_colorspace   1000adb7 f   jcparam.obj
+ 0001:00009e07       _jpeg_quality_scaling      1000ae07 f   jcparam.obj
+ 0001:00009e3a       _jpeg_set_colorspace       1000ae3a f   jcparam.obj
+ 0001:0000a0d1       _jpeg_set_defaults         1000b0d1 f   jcparam.obj
+ 0001:0000a1fc       _jpeg_set_linear_quality   1000b1fc f   jcparam.obj
+ 0001:0000a22e       _jpeg_set_quality          1000b22e f   jcparam.obj
+ 0001:0000a24a       _jpeg_simple_progression   1000b24a f   jcparam.obj
+ 0001:0000a412       _jpeg_start_compress       1000b412 f   jcapistd.obj
+ 0001:0000a481       _jpeg_write_raw_data       1000b481 f   jcapistd.obj
+ 0001:0000a532       _jpeg_write_scanlines      1000b532 f   jcapistd.obj
+ 0001:0000aadd       _jinit_marker_writer       1000badd f   jcmarker.obj
+ 0001:0000ae00       _jinit_compress_master     1000be00 f   jcinit.obj
+ 0001:0000aea8       _jinit_c_main_controller   1000bea8 f   jcmainct.obj
+ 0001:0000b6af       _jinit_huff_encoder        1000c6af f   jchuff.obj
+ 0001:0000b6e9       _jpeg_gen_optimal_table    1000c6e9 f   jchuff.obj
+ 0001:0000b8f9       _jpeg_make_c_derived_tbl   1000c8f9 f   jchuff.obj
+ 0001:0000bf30       _jinit_downsampler         1000cf30 f   jcsample.obj
+ 0001:0000c275       _jinit_c_master_control    1000d275 f   jcmaster.obj
+ 0001:0000d100       _jinit_c_coef_controller   1000e100 f   jccoefct.obj
+ 0001:0000d462       _jinit_color_converter     1000e462 f   jccolor.obj
+ 0001:0000e1f6       _jinit_phuff_encoder       1000f1f6 f   jcphuff.obj
+ 0001:0000e501       _jinit_forward_dct         1000f501 f   jcdctmgr.obj
+ 0001:0000e6af       _jinit_c_prep_controller   1000f6af f   jcprepct.obj
+ 0001:0000e8c0       @__security_check_cookie@4 1000f8c0 f   MSVCRT:secchk.obj
+ 0001:0000e8d0       ___report_gsfailure        1000f8d0 f   MSVCRT:gs_report.obj
+ 0001:0000e8e0       ___report_rangecheckfailure 1000f8e0 f   MSVCRT:gs_report.obj
+ 0001:0000ed20       __DllMainCRTStartup@12     1000fd20 f   MSVCRT:dll_dllmain.obj
+ 0001:0000ed50       ___security_init_cookie    1000fd50 f   MSVCRT:gs_support.obj
+ 0001:0000ee00       _DllMain@12                1000fe00 f   MSVCRT:dll_dllmain_stub.obj
+ 0001:0000ee30       ?__scrt_initialize_type_info@@YAXXZ 1000fe30 f   MSVCRT:tncleanup.obj
+ 0001:0000ee40       ?__scrt_uninitialize_type_info@@YAXXZ 1000fe40 f   MSVCRT:tncleanup.obj
+ 0001:0000ee50       ___scrt_initialize_default_local_stdio_options 1000fe50 f   MSVCRT:default_local_stdio_options.obj
+ 0001:0000eec0       ___scrt_acquire_startup_lock 1000fec0 f   MSVCRT:utility.obj
+ 0001:0000ef00       ___scrt_dllmain_after_initialize_c 1000ff00 f   MSVCRT:utility.obj
+ 0001:0000ef30       ___scrt_dllmain_before_initialize_c 1000ff30 f   MSVCRT:utility.obj
+ 0001:0000efb0       ___scrt_dllmain_crt_thread_attach 1000ffb0 f   MSVCRT:utility.obj
+ 0001:0000efd0       ___scrt_dllmain_crt_thread_detach 1000ffd0 f   MSVCRT:utility.obj
+ 0001:0000eff0       ___scrt_dllmain_exception_filter 1000fff0 f   MSVCRT:utility.obj
+ 0001:0000f030       ___scrt_dllmain_uninitialize_c 10010030 f   MSVCRT:utility.obj
+ 0001:0000f060       ___scrt_dllmain_uninitialize_critical 10010060 f   MSVCRT:utility.obj
+ 0001:0000f070       ___scrt_initialize_crt     10010070 f   MSVCRT:utility.obj
+ 0001:0000f0b0       ___scrt_is_nonwritable_in_current_image 100100b0 f   MSVCRT:utility.obj
+ 0001:0000f190       ___scrt_release_startup_lock 10010190 f   MSVCRT:utility.obj
+ 0001:0000f1b0       ___scrt_uninitialize_crt   100101b0 f   MSVCRT:utility.obj
+ 0001:0000f1e0       ___scrt_get_dyn_tls_init_callback 100101e0 f   MSVCRT:dyn_tls_init.obj
+ 0001:0000f1f0       ___scrt_fastfail           100101f0 f   MSVCRT:utility_desktop.obj
+ 0001:0000f200       __RTC_Initialize           10010200 f   MSVCRT:initsect.obj
+ 0001:0000f230       __RTC_Terminate            10010230 f   MSVCRT:initsect.obj
+ 0001:0000f260       __except_handler4          10010260 f   MSVCRT:chandler4gs.obj
+ 0001:0000f290       ___isa_available_init      10010290 f   MSVCRT:cpu_disp.obj
+ 0001:0000f5c0       __get_startup_argv_mode    100105c0 f   MSVCRT:argv_mode.obj
+ 0001:0000f5d0       ___scrt_is_ucrt_dll_in_use 100105d0 f   MSVCRT:ucrt_detection.obj
+ 0001:0000f5dc       _memset                    100105dc f   vcruntime:VCRUNTIME140.dll
+ 0001:0000f5e2       _memcpy                    100105e2 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000f5e8       ___std_type_info_destroy_list 100105e8 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000f5ee       __except_handler4_common   100105ee f   vcruntime:VCRUNTIME140.dll
+ 0001:0000f5f4       __initterm                 100105f4 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f5fa       __initterm_e               100105fa f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f600       __seh_filter_dll           10010600 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f606       __configure_narrow_argv    10010606 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f60c       __initialize_narrow_environment 1001060c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f612       __initialize_onexit_table  10010612 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f618       __execute_onexit_table     10010618 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f61e       __cexit                    1001061e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000f630       ___acrt_initialize         10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___acrt_thread_attach      10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___acrt_thread_detach      10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___acrt_uninitialize       10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___acrt_uninitialize_critical 10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___scrt_stub_for_acrt_initialize 10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___scrt_stub_for_acrt_thread_attach 10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___scrt_stub_for_acrt_thread_detach 10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___scrt_stub_for_acrt_uninitialize 10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___scrt_stub_for_acrt_uninitialize_critical 10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___vcrt_initialize         10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___vcrt_thread_attach      10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___vcrt_thread_detach      10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___vcrt_uninitialize       10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f630       ___vcrt_uninitialize_critical 10010630 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000f640       __filter_x86_sse2_floating_point_exception 10010640 f   MSVCRT:x86_exception_filter.obj
+ 0001:0000f640       __filter_x86_sse2_floating_point_exception_default 10010640 f   MSVCRT:x86_exception_filter.obj
+ 0002:00000000       __imp__GetCurrentProcessId@0 10011000     kernel32:KERNEL32.dll
+ 0002:00000004       __imp__GetCurrentThreadId@0 10011004     kernel32:KERNEL32.dll
+ 0002:00000008       __imp__GetSystemTimeAsFileTime@4 10011008     kernel32:KERNEL32.dll
+ 0002:0000000c       __imp__DisableThreadLibraryCalls@4 1001100c     kernel32:KERNEL32.dll
+ 0002:00000010       __imp__InitializeSListHead@4 10011010     kernel32:KERNEL32.dll
+ 0002:00000014       __imp__IsProcessorFeaturePresent@4 10011014     kernel32:KERNEL32.dll
+ 0002:00000018       __imp__QueryPerformanceCounter@4 10011018     kernel32:KERNEL32.dll
+ 0002:0000001c       \177KERNEL32_NULL_THUNK_DATA 1001101c     kernel32:KERNEL32.dll
+ 0002:00000020       __imp____std_type_info_destroy_list 10011020     vcruntime:VCRUNTIME140.dll
+ 0002:00000024       __imp__memcpy              10011024     vcruntime:VCRUNTIME140.dll
+ 0002:00000028       __imp___except_handler4_common 10011028     vcruntime:VCRUNTIME140.dll
+ 0002:0000002c       __imp__memset              1001102c     vcruntime:VCRUNTIME140.dll
+ 0002:00000030       \177VCRUNTIME140_NULL_THUNK_DATA 10011030     vcruntime:VCRUNTIME140.dll
+ 0002:00000034       __imp__getenv              10011034     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:00000038       \177api-ms-win-crt-environment-l1-1-0_NULL_THUNK_DATA 10011038     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:0000003c       __imp__malloc              1001103c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000040       __imp__free                10011040     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000044       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 10011044     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000048       __imp___initialize_onexit_table 10011048     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000004c       __imp___execute_onexit_table 1001104c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000050       __imp___cexit              10011050     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000054       __imp___initterm           10011054     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000058       __imp___seh_filter_dll     10011058     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000005c       __imp___configure_narrow_argv 1001105c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000060       __imp___initialize_narrow_environment 10011060     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000064       __imp___initterm_e         10011064     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000068       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 10011068     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000006c       __imp____stdio_common_vsprintf 1001106c     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000070       __imp__fwrite              10011070     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000074       __imp__fopen               10011074     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000078       __imp__fflush              10011078     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:0000007c       __imp__ferror              1001107c     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000080       __imp__fclose              10011080     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000084       __imp__fread               10011084     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000088       __imp____stdio_common_vsscanf 10011088     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:0000008c       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 1001108c     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000090       ___guard_check_icall_fptr  10011090     MSVCRT:guard_support.obj
+ 0002:00000094       ___castguard_check_failure_os_handled_fptr 10011094     MSVCRT:guard_support.obj
+ 0002:00000098       ___xc_a                    10011098     MSVCRT:initializers.obj
+ 0002:0000009c       ___xc_z                    1001109c     MSVCRT:initializers.obj
+ 0002:000000a0       ___xi_a                    100110a0     MSVCRT:initializers.obj
+ 0002:000000a4       ___xi_z                    100110a4     MSVCRT:initializers.obj
+ 0002:000000a8       ___xp_a                    100110a8     MSVCRT:initializers.obj
+ 0002:000000ac       ___xp_z                    100110ac     MSVCRT:initializers.obj
+ 0002:000000b0       ___xt_a                    100110b0     MSVCRT:initializers.obj
+ 0002:000000b4       ___xt_z                    100110b4     MSVCRT:initializers.obj
+ 0002:000000c0       __real@3ff0000000000000    100110c0     jdapimin.obj
+ 0002:000000c8       ??_C@_02GMLFBBN@wb@        100110c8     jdatadst.obj
+ 0002:000000d0       __xmm@00000003000000020000000100000000 100110d0     jdmaster.obj
+ 0002:000000e0       __xmm@000000ff000000ff000000ff000000ff 100110e0     jdmaster.obj
+ 0002:00000270       _jpeg_natural_order        10011270     jutils.obj
+ 0002:000003b0       _jpeg_std_message_table    100113b0     jerror.obj
+ 0002:000005a4       ??_C@_0BG@MIBALFBH@Bogus?5message?5code?5?$CFd@ 100115a4     jerror.obj
+ 0002:000005bc       ??_C@_0DJ@KONAFFHE@Sorry?0?5there?5are?5legal?5restricti@ 100115bc     jerror.obj
+ 0002:000005f8       ??_C@_0CA@FDMPGPNI@ALIGN_TYPE?5is?5wrong?0?5please?5fix@ 100115f8     jerror.obj
+ 0002:00000618       ??_C@_0CF@DENLILGA@MAX_ALLOC_CHUNK?5is?5wrong?0?5please@ 10011618     jerror.obj
+ 0002:00000640       ??_C@_0BK@DKALDNKG@Bogus?5buffer?5control?5mode@ 10011640     jerror.obj
+ 0002:0000065c       ??_C@_0BP@ONFLCDHG@Invalid?5component?5ID?5?$CFd?5in?5SOS@ 1001165c     jerror.obj
+ 0002:0000067c       ??_C@_0BN@OJEJKKDL@DCT?5coefficient?5out?5of?5range@ 1001167c     jerror.obj
+ 0002:0000069c       ??_C@_0CI@MBJANLAP@IDCT?5output?5block?5size?5?$CFd?5not?5su@ 1001169c     jerror.obj
+ 0002:000006c4       ??_C@_0BP@EOFJNLFD@Bogus?5Huffman?5table?5definition@ 100116c4     jerror.obj
+ 0002:000006e4       ??_C@_0BH@BGDIGLHC@Bogus?5input?5colorspace@ 100116e4     jerror.obj
+ 0002:000006fc       ??_C@_0BG@NEGIHEMC@Bogus?5JPEG?5colorspace@ 100116fc     jerror.obj
+ 0002:00000714       ??_C@_0BE@OGLAEMOG@Bogus?5marker?5length@ 10011714     jerror.obj
+ 0002:00000728       ??_C@_0DN@ELFKFKL@Wrong?5JPEG?5library?5version?3?5libr@ 10011728     jerror.obj
+ 0002:00000768       ??_C@_0DA@HLEOHNPA@Sampling?5factors?5too?5large?5for?5i@ 10011768     jerror.obj
+ 0002:00000798       ??_C@_0BM@OEMICEFD@Invalid?5memory?5pool?5code?5?$CFd@ 10011798     jerror.obj
+ 0002:000007b4       ??_C@_0CD@LDBDNLHK@Unsupported?5JPEG?5data?5precision?5@ 100117b4     jerror.obj
+ 0002:000007d8       ??_C@_0DH@LNGGEGOL@Invalid?5progressive?5parameters?5S@ 100117d8     jerror.obj
+ 0002:00000810       ??_C@_0DH@HIKEGPKP@Invalid?5progressive?5parameters?5a@ 10011810     jerror.obj
+ 0002:00000848       ??_C@_0BH@HMMHPOPE@Bogus?5sampling?5factors@ 10011848     jerror.obj
+ 0002:00000860       ??_C@_0CA@MJDDICLK@Invalid?5scan?5script?5at?5entry?5?$CFd@ 10011860     jerror.obj
+ 0002:00000880       ??_C@_0CK@BAMFIBMM@Improper?5call?5to?5JPEG?5library?5in@ 10011880     jerror.obj
+ 0002:000008b0       ??_C@_0EN@DKAEGIBH@JPEG?5parameter?5struct?5mismatch?3?5@ 100118b0     jerror.obj
+ 0002:00000900       ??_C@_0BL@CBOEEPLK@Bogus?5virtual?5array?5access@ 10011900     jerror.obj
+ 0002:0000091c       ??_C@_0CL@JKHIPJLJ@Buffer?5passed?5to?5JPEG?5library?5is@ 1001191c     jerror.obj
+ 0002:00000948       ??_C@_0BM@PKHCPJDH@Suspension?5not?5allowed?5here@ 10011948     jerror.obj
+ 0002:00000964       ??_C@_0CF@LAEFHNAH@CCIR601?5sampling?5not?5implemented@ 10011964     jerror.obj
+ 0002:0000098c       ??_C@_0CG@BEBDNOCG@Too?5many?5color?5components?3?5?$CFd?0?5m@ 1001198c     jerror.obj
+ 0002:000009b4       ??_C@_0CF@JDLOPNGO@Unsupported?5color?5conversion?5req@ 100119b4     jerror.obj
+ 0002:000009dc       ??_C@_0BD@LDBBBMFL@Bogus?5DAC?5index?5?$CFd@ 100119dc     jerror.obj
+ 0002:000009f0       ??_C@_0BF@CLIOOJFM@Bogus?5DAC?5value?50x?$CFx@ 100119f0     jerror.obj
+ 0002:00000a08       ??_C@_0BD@KJHFPHIC@Bogus?5DHT?5index?5?$CFd@ 10011a08     jerror.obj
+ 0002:00000a1c       ??_C@_0BD@DIMECAOP@Bogus?5DQT?5index?5?$CFd@ 10011a1c     jerror.obj
+ 0002:00000a30       ??_C@_0CF@DAGGEAPM@Empty?5JPEG?5image?5?$CIDNL?5not?5suppor@ 10011a30     jerror.obj
+ 0002:00000a58       ??_C@_0BF@CPNENPBA@Read?5from?5EMS?5failed@ 10011a58     jerror.obj
+ 0002:00000a70       ??_C@_0BE@DGJBKIEB@Write?5to?5EMS?5failed@ 10011a70     jerror.obj
+ 0002:00000a84       ??_C@_0CB@DMGINPNE@Didn?8t?5expect?5more?5than?5one?5scan@ 10011a84     jerror.obj
+ 0002:00000aa8       ??_C@_0BG@BALCKDNL@Input?5file?5read?5error@ 10011aa8     jerror.obj
+ 0002:00000ac0       ??_C@_0CP@IDOBLGGD@Output?5file?5write?5error?5?9?9?9?5out?5@ 10011ac0     jerror.obj
+ 0002:00000af0       ??_C@_0CI@EKDDDHFF@Fractional?5sampling?5not?5implemen@ 10011af0     jerror.obj
+ 0002:00000b18       ??_C@_0CB@LLDOGNPJ@Huffman?5code?5size?5table?5overflow@ 10011b18     jerror.obj
+ 0002:00000b3c       ??_C@_0CB@LFBMFPHI@Missing?5Huffman?5code?5table?5entry@ 10011b3c     jerror.obj
+ 0002:00000b60       ??_C@_0CP@EKFPGPNP@Maximum?5supported?5image?5dimensio@ 10011b60     jerror.obj
+ 0002:00000b90       ??_C@_0BB@JJAIKFBB@Empty?5input?5file@ 10011b90     jerror.obj
+ 0002:00000ba4       ??_C@_0BM@KEKMMNGA@Premature?5end?5of?5input?5file@ 10011ba4     jerror.obj
+ 0002:00000bc0       ??_C@_0DO@OPNPKGO@Cannot?5transcode?5due?5to?5multiple@ 10011bc0     jerror.obj
+ 0002:00000c00       ??_C@_0CH@NIBDNILP@Scan?5script?5does?5not?5transmit?5al@ 10011c00     jerror.obj
+ 0002:00000c28       ??_C@_0CH@EFBBPPCK@Invalid?5color?5quantization?5mode?5@ 10011c28     jerror.obj
+ 0002:00000c50       ??_C@_0BE@EOAAHHJ@Not?5implemented?5yet@ 10011c50     jerror.obj
+ 0002:00000c64       ??_C@_0CO@BEHINNOI@Requested?5feature?5was?5omitted?5at@ 10011c64     jerror.obj
+ 0002:00000c94       ??_C@_0BM@HJHFKLAF@Backing?5store?5not?5supported@ 10011c94     jerror.obj
+ 0002:00000cb0       ??_C@_0CF@BKANFCCL@Huffman?5table?50x?$CF02x?5was?5not?5def@ 10011cb0     jerror.obj
+ 0002:00000cd8       ??_C@_0CC@BKPLBDLJ@JPEG?5datastream?5contains?5no?5imag@ 10011cd8     jerror.obj
+ 0002:00000cfc       ??_C@_0CK@CCHKIENB@Quantization?5table?50x?$CF02x?5was?5no@ 10011cfc     jerror.obj
+ 0002:00000d28       ??_C@_0CL@GNLFDFCL@Not?5a?5JPEG?5file?3?5starts?5with?50x?$CF@ 10011d28     jerror.obj
+ 0002:00000d54       ??_C@_0BO@DJPLELIB@Insufficient?5memory?5?$CIcase?5?$CFd?$CJ@ 10011d54     jerror.obj
+ 0002:00000d74       ??_C@_0CO@HPDBAEEA@Cannot?5quantize?5more?5than?5?$CFd?5col@ 10011d74     jerror.obj
+ 0002:00000da4       ??_C@_0CI@PLMPLCNO@Cannot?5quantize?5to?5fewer?5than?5?$CFd@ 10011da4     jerror.obj
+ 0002:00000dcc       ??_C@_0CH@NHMNHHIB@Cannot?5quantize?5to?5more?5than?5?$CFd?5@ 10011dcc     jerror.obj
+ 0002:00000df4       ??_C@_0CN@IHJJJAFJ@Invalid?5JPEG?5file?5structure?3?5two@ 10011df4     jerror.obj
+ 0002:00000e24       ??_C@_0DA@GJIJGINK@Invalid?5JPEG?5file?5structure?3?5mis@ 10011e24     jerror.obj
+ 0002:00000e54       ??_C@_0CK@HMKECJK@Unsupported?5JPEG?5process?3?5SOF?5ty@ 10011e54     jerror.obj
+ 0002:00000e80       ??_C@_0CN@HGJCMLNE@Invalid?5JPEG?5file?5structure?3?5two@ 10011e80     jerror.obj
+ 0002:00000eb0       ??_C@_0CM@HONLBDPH@Invalid?5JPEG?5file?5structure?3?5SOS@ 10011eb0     jerror.obj
+ 0002:00000edc       ??_C@_0CD@POKNOPOF@Failed?5to?5create?5temporary?5file?5@ 10011edc     jerror.obj
+ 0002:00000f00       ??_C@_0BO@EEPJGHHI@Read?5failed?5on?5temporary?5file@ 10011f00     jerror.obj
+ 0002:00000f20       ??_C@_0BO@GOBJOAAI@Seek?5failed?5on?5temporary?5file@ 10011f20     jerror.obj
+ 0002:00000f40       ??_C@_0DG@KALDLIJB@Write?5failed?5on?5temporary?5file?5?9@ 10011f40     jerror.obj
+ 0002:00000f78       ??_C@_0CK@EPADOAKC@Application?5transferred?5too?5few?5@ 10011f78     jerror.obj
+ 0002:00000fa4       ??_C@_0BP@BPKOBOIP@Unsupported?5marker?5type?50x?$CF02x@ 10011fa4     jerror.obj
+ 0002:00000fc4       ??_C@_0CD@GCLFJCHC@Virtual?5array?5controller?5messed?5@ 10011fc4     jerror.obj
+ 0002:00000fe8       ??_C@_0CH@LJLHCCHC@Image?5too?5wide?5for?5this?5implemen@ 10011fe8     jerror.obj
+ 0002:00001010       ??_C@_0BF@EKLGFGNM@Read?5from?5XMS?5failed@ 10012010     jerror.obj
+ 0002:00001028       ??_C@_0BE@FDPDCBIN@Write?5to?5XMS?5failed@ 10012028     jerror.obj
+ 0002:0000103c       ??_C@_0CD@IMBKIDCD@Copyright?5?$CIC?$CJ?51998?0?5Thomas?5G?4?5La@ 1001203c     jerror.obj
+ 0002:00001060       ??_C@_0BA@LIJBPGPA@6b?5?527?9Mar?91998@ 10012060     jerror.obj
+ 0002:00001070       ??_C@_0DO@EGLODMBB@Caution?3?5quantization?5tables?5are@ 10012070     jerror.obj
+ 0002:000010b0       ??_C@_0EC@EHPKAOHA@Adobe?5APP14?5marker?3?5version?5?$CFd?0?5@ 100120b0     jerror.obj
+ 0002:000010f4       ??_C@_0CK@HCPFFNKJ@Unknown?5APP0?5marker?5?$CInot?5JFIF?$CJ?0?5@ 100120f4     jerror.obj
+ 0002:00001120       ??_C@_0CM@CAEPHFAA@Unknown?5APP14?5marker?5?$CInot?5Adobe?$CJ@ 10012120     jerror.obj
+ 0002:0000114c       ??_C@_0CH@KIJGKPAA@Define?5Arithmetic?5Table?50x?$CF02x?3?5@ 1001214c     jerror.obj
+ 0002:00001174       ??_C@_0BM@MDIEILCE@Define?5Huffman?5Table?50x?$CF02x@ 10012174     jerror.obj
+ 0002:00001190       ??_C@_0CL@KLDOJIKN@Define?5Quantization?5Table?5?$CFd?5?5pr@ 10012190     jerror.obj
+ 0002:000011bc       ??_C@_0BL@EMFIKBEK@Define?5Restart?5Interval?5?$CFu@ 100121bc     jerror.obj
+ 0002:000011d8       ??_C@_0BE@IPCOOGDJ@Freed?5EMS?5handle?5?$CFu@ 100121d8     jerror.obj
+ 0002:000011ec       ??_C@_0BH@GIPOLIGC@Obtained?5EMS?5handle?5?$CFu@ 100121ec     jerror.obj
+ 0002:00001204       ??_C@_0N@HJHFKELG@End?5Of?5Image@ 10012204     jerror.obj
+ 0002:00001214       ??_C@_0CI@FKGPAJC@?5?5?5?5?5?5?5?5?$CF3d?5?$CF3d?5?$CF3d?5?$CF3d?5?$CF3d?5?$CF3d?5@ 10012214     jerror.obj
+ 0002:0000123c       ??_C@_0DF@LOKNABIG@JFIF?5APP0?5marker?3?5version?5?$CFd?4?$CF02@ 1001223c     jerror.obj
+ 0002:00001274       ??_C@_0DM@JLHNPIBE@Warning?3?5thumbnail?5image?5size?5do@ 10012274     jerror.obj
+ 0002:000012b0       ??_C@_0CO@KKPHGHBA@JFIF?5extension?5marker?3?5type?50x?$CF0@ 100122b0     jerror.obj
+ 0002:000012e0       ??_C@_0CB@BADBMAAB@?5?5?5?5with?5?$CFd?5x?5?$CFd?5thumbnail?5image@ 100122e0     jerror.obj
+ 0002:00001304       ??_C@_0CH@EHHJCMGA@Miscellaneous?5marker?50x?$CF02x?0?5len@ 10012304     jerror.obj
+ 0002:0000132c       ??_C@_0BJ@COPODLDN@Unexpected?5marker?50x?$CF02x@ 1001232c     jerror.obj
+ 0002:00001348       ??_C@_0CI@GHPOCOCL@?5?5?5?5?5?5?5?5?$CF4u?5?$CF4u?5?$CF4u?5?$CF4u?5?$CF4u?5?$CF4u?5@ 10012348     jerror.obj
+ 0002:00001370       ??_C@_0CD@CNNAOOFA@Quantizing?5to?5?$CFd?5?$DN?5?$CFd?$CK?$CFd?$CK?$CFd?5colo@ 10012370     jerror.obj
+ 0002:00001394       ??_C@_0BI@NEIBNACE@Quantizing?5to?5?$CFd?5colors@ 10012394     jerror.obj
+ 0002:000013ac       ??_C@_0CE@FDPBEAOO@Selected?5?$CFd?5colors?5for?5quantizat@ 100123ac     jerror.obj
+ 0002:000013d0       ??_C@_0CF@NIMOLBCP@At?5marker?50x?$CF02x?0?5recovery?5actio@ 100123d0     jerror.obj
+ 0002:000013f8       ??_C@_05LLAPAOG@RST?$CFd@  100123f8     jerror.obj
+ 0002:00001400       ??_C@_0DJ@PCBCLFML@Smoothing?5not?5supported?5with?5non@ 10012400     jerror.obj
+ 0002:0000143c       ??_C@_0DK@DMINKOGN@Start?5Of?5Frame?50x?$CF02x?3?5width?$DN?$CFu?0@ 1001243c     jerror.obj
+ 0002:00001478       ??_C@_0BP@EDCAMHHE@?5?5?5?5Component?5?$CFd?3?5?$CFdhx?$CFdv?5q?$DN?$CFd@ 10012478     jerror.obj
+ 0002:00001498       ??_C@_0P@JLCHJELA@Start?5of?5Image@ 10012498     jerror.obj
+ 0002:000014a8       ??_C@_0BN@BLOOHNC@Start?5Of?5Scan?3?5?$CFd?5components@ 100124a8     jerror.obj
+ 0002:000014c8       ??_C@_0BO@CDEKFGLC@?5?5?5?5Component?5?$CFd?3?5dc?$DN?$CFd?5ac?$DN?$CFd@ 100124c8     jerror.obj
+ 0002:000014e8       ??_C@_0BN@GAMIJLDC@?5?5Ss?$DN?$CFd?0?5Se?$DN?$CFd?0?5Ah?$DN?$CFd?0?5Al?$DN?$CFd@ 100124e8     jerror.obj
+ 0002:00001508       ??_C@_0BJ@KDCGAOJB@Closed?5temporary?5file?5?$CFs@ 10012508     jerror.obj
+ 0002:00001524       ??_C@_0BJ@GOCABEP@Opened?5temporary?5file?5?$CFs@ 10012524     jerror.obj
+ 0002:00001540       ??_C@_0EC@ELDEPOJP@JFIF?5extension?5marker?3?5JPEG?9comp@ 10012540     jerror.obj
+ 0002:00001584       ??_C@_0DK@JGAPDCJL@JFIF?5extension?5marker?3?5palette?5t@ 10012584     jerror.obj
+ 0002:000015c0       ??_C@_0DG@FCFDGNHE@JFIF?5extension?5marker?3?5RGB?5thumb@ 100125c0     jerror.obj
+ 0002:000015f8       ??_C@_0DE@EEJCDLOO@Unrecognized?5component?5IDs?5?$CFd?5?$CFd@ 100125f8     jerror.obj
+ 0002:0000162c       ??_C@_0BE@FOGGKKAO@Freed?5XMS?5handle?5?$CFu@ 1001262c     jerror.obj
+ 0002:00001640       ??_C@_0BH@LJLGPEFF@Obtained?5XMS?5handle?5?$CFu@ 10012640     jerror.obj
+ 0002:00001658       ??_C@_0CG@KEGHCDOM@Unknown?5Adobe?5color?5transform?5co@ 10012658     jerror.obj
+ 0002:00001680       ??_C@_0EC@CBCJOINE@Inconsistent?5progression?5sequenc@ 10012680     jerror.obj
+ 0002:000016c4       ??_C@_0DM@PCOGCKJB@Corrupt?5JPEG?5data?3?5?$CFu?5extraneous@ 100126c4     jerror.obj
+ 0002:00001700       ??_C@_0DB@PGMEPGHN@Corrupt?5JPEG?5data?3?5premature?5end@ 10012700     jerror.obj
+ 0002:00001734       ??_C@_0CE@PBLDOPKB@Corrupt?5JPEG?5data?3?5bad?5Huffman?5c@ 10012734     jerror.obj
+ 0002:00001758       ??_C@_0CO@ODCCEDLN@Warning?3?5unknown?5JFIF?5revision?5n@ 10012758     jerror.obj
+ 0002:00001788       ??_C@_0BL@DPFPFMLM@Premature?5end?5of?5JPEG?5file@ 10012788     jerror.obj
+ 0002:000017a4       ??_C@_0DI@NFMBADOH@Corrupt?5JPEG?5data?3?5found?5marker?5@ 100127a4     jerror.obj
+ 0002:000017dc       ??_C@_0CL@BAKCGOKJ@Invalid?5SOS?5parameters?5for?5seque@ 100127dc     jerror.obj
+ 0002:00001808       ??_C@_0CL@OCGBAKPF@Application?5transferred?5too?5many@ 10012808     jerror.obj
+ 0002:00001844       ??_C@_07OOOLPGAB@JPEGMEM@  10012844     jmemmgr.obj
+ 0002:0000184c       ??_C@_05IBIMIMKO@?$CFld?$CFc@ 1001284c     jmemmgr.obj
+ 0002:00001c90       __pDefaultRawDllMain       10012c90     MSVCRT:dll_dllmain.obj
+ 0002:00001c90       __pRawDllMain              10012c90     MSVCRT:dll_dllmain.obj
+ 0002:00001c98       __load_config_used         10012c98     MSVCRT:loadcfg.obj
+ 0002:00001d80       ___safe_se_handler_table   10012d80     <linker-defined>
+ 0002:00001d84       ___volatile_metadata       10012d84     <linker-defined>
+ 0002:00001ff8       ___rtc_iaa                 10012ff8     MSVCRT:initsect.obj
+ 0002:00001ffc       ___rtc_izz                 10012ffc     MSVCRT:initsect.obj
+ 0002:00002000       ___rtc_taa                 10013000     MSVCRT:initsect.obj
+ 0002:00002004       ___rtc_tzz                 10013004     MSVCRT:initsect.obj
+ 0002:00002bc0       __IMPORT_DESCRIPTOR_VCRUNTIME140 10013bc0     vcruntime:VCRUNTIME140.dll
+ 0002:00002bd4       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 10013bd4     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00002be8       __IMPORT_DESCRIPTOR_api-ms-win-crt-environment-l1-1-0 10013be8     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:00002bfc       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 10013bfc     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00002c10       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 10013c10     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00002c24       __IMPORT_DESCRIPTOR_KERNEL32 10013c24     kernel32:KERNEL32.dll
+ 0002:00002c38       __NULL_IMPORT_DESCRIPTOR   10013c38     vcruntime:VCRUNTIME140.dll
+ 0003:00000030       _const1                    10014030     jdmerge.obj
+ 0003:00000038       _const2                    10014038     jdmerge.obj
+ 0003:00000040       _const5                    10014040     jdmerge.obj
+ 0003:00000048       _const6                    10014048     jdmerge.obj
+ 0003:00000050       _const05                   10014050     jdmerge.obj
+ 0003:00000058       _const15                   10014058     jdmerge.obj
+ 0003:00000060       _const45                   10014060     jdmerge.obj
+ 0003:00000068       _const55                   10014068     jdmerge.obj
+ 0003:00000070       __fltused                  10014070     MSVCRT:fltused.obj
+ 0003:00000080       ___security_cookie         10014080     MSVCRT:gs_cookie.obj
+ 0003:000000c0       ___security_cookie_complement 100140c0     MSVCRT:gs_cookie.obj
+ 0003:000000c4       ___scrt_native_dllmain_reason 100140c4     MSVCRT:utility.obj
+ 0003:000000c8       ___isa_enabled             100140c8     MSVCRT:cpu_disp.obj
+ 0003:000000d0       ___isa_inverted            100140d0     MSVCRT:cpu_disp.obj
+ 0003:000000d8       ___scrt_ucrt_dll_is_in_use 100140d8     MSVCRT:ucrt_stubs.obj
+ 0003:000000e8       ?__type_info_root_node@@3U__type_info_node@@A 100140e8     MSVCRT:tncleanup.obj
+ 0003:000000f0       ___scrt_current_native_startup_state 100140f0     MSVCRT:utility.obj
+ 0003:000000f4       ___scrt_native_startup_lock 100140f4     MSVCRT:utility.obj
+ 0003:00000114       ___scrt_debugger_hook_flag 10014114     MSVCRT:utility_desktop.obj
+ 0003:00000118       ___isa_available           10014118     MSVCRT:cpu_disp.obj
+ 0003:0000011c       ___favor                   1001411c     MSVCRT:cpu_disp.obj
+ 0003:00000120       ___avx10_version           10014120     MSVCRT:cpu_disp.obj
+ 0003:00000128       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@9 10014128     <common>
+ 0003:00000130       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 10014130     <common>
+ 0003:00000138       _MMXAvailable              10014138     <common>
+ 0003:0000013c       ___dyn_tls_init_callback   1001413c     <common>
+
+ entry point at        0001:0000ed20
+
+ Static symbols
+
+ 0001:00000000       _default_decompress_parms  10001000 f   jdapimin.obj
+ 0001:00000323       $LN18                      10001323     jdapimin.obj
+ 0001:00000337       $LN17                      10001337     jdapimin.obj
+ 0001:0000078a       _output_pass_setup         1000178a f   jdapistd.obj
+ 0001:000007df       _fill_input_buffer         100017df f   jdatasrc.obj
+ 0001:0000084c       _init_source               1000184c f   jdatasrc.obj
+ 0001:000008bc       _skip_input_data           100018bc f   jdatasrc.obj
+ 0001:000008f0       _null_method               100018f0 f   jccolor.obj
+ 0001:000008f0       _start_pass_downsample     100018f0 f   jcsample.obj
+ 0001:000008f0       _term_source               100018f0 f   jdatasrc.obj
+ 0001:000008f0       _start_pass_dcolor         100018f0 f   jdcolor.obj
+ 0001:000008f3       _empty_output_buffer       100018f3 f   jdatadst.obj
+ 0001:00000935       _init_destination          10001935 f   jdatadst.obj
+ 0001:000009ef       _term_destination          100019ef f   jdatadst.obj
+ 0001:00000a50       _term_destination_file_close 10001a50 f   jdatadst.obj
+ 0001:00000abc       _finish_output_pass        10001abc f   jdmaster.obj
+ 0001:00000bf2       _master_selection          10001bf2 f   jdmaster.obj
+ 0001:00000e44       _prepare_for_output_pass   10001e44 f   jdmaster.obj
+ 0001:00000f62       _prepare_range_limit_table 10001f62 f   jdmaster.obj
+ 0001:00001014       _use_merged_upsample       10002014 f   jdmaster.obj
+ 0001:0000108d       _consume_markers           1000208d f   jdinput.obj
+ 0001:0000112c       _finish_input_pass         1000212c f   jdinput.obj
+ 0001:0000113d       _initial_setup             1000213d f   jdinput.obj
+ 0001:00001338       _latch_quant_tables        10002338 f   jdinput.obj
+ 0001:000013ba       _per_scan_setup            100023ba f   jdinput.obj
+ 0001:00001526       _reset_input_controller    10002526 f   jdinput.obj
+ 0001:0000155e       _start_input_pass          1000255e f   jdinput.obj
+ 0001:00001597       _examine_app0              10002597 f   jdmarker.obj
+ 0001:0000179f       _examine_app14             1000279f f   jdmarker.obj
+ 0001:0000186a       _first_marker              1000286a f   jdmarker.obj
+ 0001:000018fc       _get_dht                   100028fc f   jdmarker.obj
+ 0001:00001bc9       _get_dqt                   10002bc9 f   jdmarker.obj
+ 0001:00001e1a       _get_dri                   10002e1a f   jdmarker.obj
+ 0001:00001efc       _get_interesting_appn      10002efc f   jdmarker.obj
+ 0001:0000202b       _get_sof                   1000302b f   jdmarker.obj
+ 0001:000022f8       _get_soi                   100032f8 f   jdmarker.obj
+ 0001:00002398       _get_sos                   10003398 f   jdmarker.obj
+ 0001:0000287a       _next_marker               1000387a f   jdmarker.obj
+ 0001:00002941       _read_markers              10003941 f   jdmarker.obj
+ 0001:00002b15       $LN100                     10003b15     jdmarker.obj
+ 0001:00002b21       $LN99                      10003b21     jdmarker.obj
+ 0001:00002b2d       $LN102                     10003b2d     jdmarker.obj
+ 0001:00002b51       $LN101                     10003b51     jdmarker.obj
+ 0001:00002b78       _read_restart_marker       10003b78 f   jdmarker.obj
+ 0001:00002bf9       _reset_marker_reader       10003bf9 f   jdmarker.obj
+ 0001:00002c22       _save_marker               10003c22 f   jdmarker.obj
+ 0001:00002e77       _skip_variable             10003e77 f   jdmarker.obj
+ 0001:00002f14       _decode_mcu                10003f14 f   jdhuff.obj
+ 0001:0000375c       _process_restart           1000475c f   jdhuff.obj
+ 0001:000037c3       _start_pass_huff_decoder   100047c3 f   jdhuff.obj
+ 0001:000038d2       _decode_mcu_AC_first       100048d2 f   jdphuff.obj
+ 0001:00003b24       _decode_mcu_AC_refine      10004b24 f   jdphuff.obj
+ 0001:00003f1a       _decode_mcu_DC_first       10004f1a f   jdphuff.obj
+ 0001:00004140       _decode_mcu_DC_refine      10005140 f   jdphuff.obj
+ 0001:00004285       _process_restart           10005285 f   jdphuff.obj
+ 0001:000042ef       _start_pass_phuff_decoder  100052ef f   jdphuff.obj
+ 0001:0000451c       _alloc_funny_pointers      1000551c f   jdmainct.obj
+ 0001:00004688       _make_funny_pointers       10005688 f   jdmainct.obj
+ 0001:00004872       _process_data_context_main 10005872 f   jdmainct.obj
+ 0001:00004996       _process_data_simple_main  10005996 f   jdmainct.obj
+ 0001:000049ff       _set_bottom_pointers       100059ff f   jdmainct.obj
+ 0001:00004a9b       _set_wraparound_pointers   10005a9b f   jdmainct.obj
+ 0001:00004bc2       _start_pass_main           10005bc2 f   jdmainct.obj
+ 0001:00004c1c       _consume_data              10005c1c f   jdcoefct.obj
+ 0001:00004ddc       _decompress_data           10005ddc f   jdcoefct.obj
+ 0001:00004f4d       _decompress_onepass        10005f4d f   jdcoefct.obj
+ 0001:0000518a       _decompress_smooth_data    1000618a f   jdcoefct.obj
+ 0001:00005800       _dummy_consume_data        10006800 f   jdcoefct.obj
+ 0001:00005902       _smoothing_ok              10006902 f   jdcoefct.obj
+ 0001:00005a12       _start_iMCU_row            10006a12 f   jdcoefct.obj
+ 0001:00005a58       _start_input_pass          10006a58 f   jdcoefct.obj
+ 0001:00005a6e       _start_output_pass         10006a6e f   jdcoefct.obj
+ 0001:00005b1f       _post_process_1pass        10006b1f f   jdpostct.obj
+ 0001:00005b86       _start_pass_dpost          10006b86 f   jdpostct.obj
+ 0001:00005c51       _start_pass                10006c51 f   jddctmgr.obj
+ 0001:00006f39       _fullsize_upsample         10007f39 f   jdsample.obj
+ 0001:00006f44       _h2v1_fancy_upsample       10007f44 f   jdsample.obj
+ 0001:00006ff7       _h2v1_upsample             10007ff7 f   jdsample.obj
+ 0001:00007048       _h2v2_fancy_upsample       10008048 f   jdsample.obj
+ 0001:0000718a       _h2v2_upsample             1000818a f   jdsample.obj
+ 0001:000071f5       _int_upsample              100081f5 f   jdsample.obj
+ 0001:00007495       _noop_upsample             10008495 f   jdsample.obj
+ 0001:000074a0       _sep_upsample              100084a0 f   jdsample.obj
+ 0001:0000756f       _start_pass_upsample       1000856f f   jdsample.obj
+ 0001:00007589       _build_ycc_rgb_table       10008589 f   jdcolor.obj
+ 0001:00007625       _gray_rgb_convert          10008625 f   jdcolor.obj
+ 0001:00007681       _grayscale_convert         10008681 f   jdcolor.obj
+ 0001:00007808       _null_convert              10008808 f   jdcolor.obj
+ 0001:0000788f       _ycc_rgb_convert           1000888f f   jdcolor.obj
+ 0001:000079b9       _ycck_cmyk_convert         100089b9 f   jdcolor.obj
+ 0001:00007b02       _build_ycc_rgb_table       10008b02 f   jdmerge.obj
+ 0001:00007b9e       _h2v1_merged_upsample      10008b9e f   jdmerge.obj
+ 0001:00007cf9       _h2v2_merged_upsample      10008cf9 f   jdmerge.obj
+ 0001:00007d11       _h2v2_merged_upsample_mmx  10008d11 f   jdmerge.obj
+ 0001:00008208       _h2v2_merged_upsample_orig 10009208 f   jdmerge.obj
+ 0001:00008469       _merged_1v_upsample        10009469 f   jdmerge.obj
+ 0001:0000849a       _merged_2v_upsample        1000949a f   jdmerge.obj
+ 0001:00008554       _start_pass_merged_upsample 10009554 f   jdmerge.obj
+ 0001:000086c1       _emit_message              100096c1 f   jerror.obj
+ 0001:000086f2       _error_exit                100096f2 f   jerror.obj
+ 0001:00008707       _format_message            10009707 f   jerror.obj
+ 0001:000087ea       _output_message            100097ea f   jerror.obj
+ 0001:0000881b       _reset_error_mgr           1000981b f   jerror.obj
+ 0001:00008878       _access_virt_barray        10009878 f   jmemmgr.obj
+ 0001:000089a7       _access_virt_sarray        100099a7 f   jmemmgr.obj
+ 0001:00008ad3       _alloc_barray              10009ad3 f   jmemmgr.obj
+ 0001:00008b88       _alloc_large               10009b88 f   jmemmgr.obj
+ 0001:00008c24       _alloc_sarray              10009c24 f   jmemmgr.obj
+ 0001:00008cc6       _alloc_small               10009cc6 f   jmemmgr.obj
+ 0001:00008dd1       _do_barray_io              10009dd1 f   jmemmgr.obj
+ 0001:00008e5a       _do_sarray_io              10009e5a f   jmemmgr.obj
+ 0001:00008ed6       _free_pool                 10009ed6 f   jmemmgr.obj
+ 0001:000090cb       _out_of_memory             1000a0cb f   jmemmgr.obj
+ 0001:000090e8       _realize_virt_arrays       1000a0e8 f   jmemmgr.obj
+ 0001:0000926b       _request_virt_barray       1000a26b f   jmemmgr.obj
+ 0001:000092d3       _request_virt_sarray       1000a2d3 f   jmemmgr.obj
+ 0001:0000933b       _self_destruct             1000a33b f   jmemmgr.obj
+ 0001:00009b88       _add_huff_table            1000ab88 f   jcparam.obj
+ 0001:00009c2f       _fill_dc_scans             1000ac2f f   jcparam.obj
+ 0001:00009c87       _fill_scans                1000ac87 f   jcparam.obj
+ 0001:0000a5de       _emit_2bytes               1000b5de f   jcmarker.obj
+ 0001:0000a607       _emit_adobe_app14          1000b607 f   jcmarker.obj
+ 0001:0000a686       _emit_byte                 1000b686 f   jcmarker.obj
+ 0001:0000a6b8       _emit_dht                  1000b6b8 f   jcmarker.obj
+ 0001:0000a7a7       _emit_dqt                  1000b7a7 f   jcmarker.obj
+ 0001:0000a876       _emit_jfif_app0            1000b876 f   jcmarker.obj
+ 0001:0000a914       _emit_marker               1000b914 f   jcmarker.obj
+ 0001:0000a929       _emit_sof                  1000b929 f   jcmarker.obj
+ 0001:0000a9ec       _emit_sos                  1000b9ec f   jcmarker.obj
+ 0001:0000ab2e       _write_file_header         1000bb2e f   jcmarker.obj
+ 0001:0000ab71       _write_file_trailer        1000bb71 f   jcmarker.obj
+ 0001:0000ab82       _write_frame_header        1000bb82 f   jcmarker.obj
+ 0001:0000ac71       _write_marker_byte         1000bc71 f   jcmarker.obj
+ 0001:0000ac76       _write_marker_header       1000bc76 f   jcmarker.obj
+ 0001:0000acb3       _write_scan_header         1000bcb3 f   jcmarker.obj
+ 0001:0000ad80       _write_tables_only         1000bd80 f   jcmarker.obj
+ 0001:0000af22       _process_data_simple_main  1000bf22 f   jcmainct.obj
+ 0001:0000afb5       _start_pass_main           1000bfb5 f   jcmainct.obj
+ 0001:0000aff6       _dump_buffer               1000bff6 f   jchuff.obj
+ 0001:0000b01a       _emit_bits                 1000c01a f   jchuff.obj
+ 0001:0000b0c7       _emit_restart              1000c0c7 f   jchuff.obj
+ 0001:0000b141       _encode_mcu_gather         1000c141 f   jchuff.obj
+ 0001:0000b1d9       _encode_mcu_huff           1000c1d9 f   jchuff.obj
+ 0001:0000b2f5       _encode_one_block          1000c2f5 f   jchuff.obj
+ 0001:0000b485       _finish_pass_gather        1000c485 f   jchuff.obj
+ 0001:0000b541       _finish_pass_huff          1000c541 f   jchuff.obj
+ 0001:0000b5b7       _flush_bits                1000c5b7 f   jchuff.obj
+ 0001:0000b5e1       _htest_one_block           1000c5e1 f   jchuff.obj
+ 0001:0000bae3       _start_pass_huff           1000cae3 f   jchuff.obj
+ 0001:0000bc2c       _expand_right_edge         1000cc2c f   jcsample.obj
+ 0001:0000bc74       _fullsize_downsample       1000cc74 f   jcsample.obj
+ 0001:0000bcb4       _h2v1_downsample           1000ccb4 f   jcsample.obj
+ 0001:0000bd39       _h2v2_downsample           1000cd39 f   jcsample.obj
+ 0001:0000be1a       _int_downsample            1000ce1a f   jcsample.obj
+ 0001:0000c019       _sep_downsample            1000d019 f   jcsample.obj
+ 0001:0000c076       _finish_pass_master        1000d076 f   jcmaster.obj
+ 0001:0000c0cf       _initial_setup             1000d0cf f   jcmaster.obj
+ 0001:0000c319       _pass_startup              1000d319 f   jcmaster.obj
+ 0001:0000c340       _per_scan_setup            1000d340 f   jcmaster.obj
+ 0001:0000c4d6       _prepare_for_pass          1000d4d6 f   jcmaster.obj
+ 0001:0000c651       _select_scan_parameters    1000d651 f   jcmaster.obj
+ 0001:0000c714       _validate_script           1000d714 f   jcmaster.obj
+ 0001:0000cb44       _compress_data             1000db44 f   jccoefct.obj
+ 0001:0000cd62       _compress_first_pass       1000dd62 f   jccoefct.obj
+ 0001:0000cf63       _compress_output           1000df63 f   jccoefct.obj
+ 0001:0000d1cd       _start_iMCU_row            1000e1cd f   jccoefct.obj
+ 0001:0000d210       _start_pass_coef           1000e210 f   jccoefct.obj
+ 0001:0000d2a6       _cmyk_ycck_convert         1000e2a6 f   jccolor.obj
+ 0001:0000d3fa       _grayscale_convert         1000e3fa f   jccolor.obj
+ 0001:0000d60d       _null_convert              1000e60d f   jccolor.obj
+ 0001:0000d6a2       _rgb_gray_convert          1000e6a2 f   jccolor.obj
+ 0001:0000d75f       _rgb_ycc_convert           1000e75f f   jccolor.obj
+ 0001:0000d878       _rgb_ycc_start             1000e878 f   jccolor.obj
+ 0001:0000d912       _dump_buffer               1000e912 f   jcphuff.obj
+ 0001:0000d94a       _emit_bits                 1000e94a f   jcphuff.obj
+ 0001:0000d9eb       _emit_buffered_bits        1000e9eb f   jcphuff.obj
+ 0001:0000da1d       _emit_eobrun               1000ea1d f   jcphuff.obj
+ 0001:0000da96       _emit_restart              1000ea96 f   jcphuff.obj
+ 0001:0000db14       _emit_symbol               1000eb14 f   jcphuff.obj
+ 0001:0000db4b       _encode_mcu_AC_first       1000eb4b f   jcphuff.obj
+ 0001:0000dce1       _encode_mcu_AC_refine      1000ece1 f   jcphuff.obj
+ 0001:0000df14       _encode_mcu_DC_first       1000ef14 f   jcphuff.obj
+ 0001:0000e03a       _encode_mcu_DC_refine      1000f03a f   jcphuff.obj
+ 0001:0000e0e5       _finish_pass_gather_phuff  1000f0e5 f   jcphuff.obj
+ 0001:0000e195       _finish_pass_phuff         1000f195 f   jcphuff.obj
+ 0001:0000e1d4       _flush_bits                1000f1d4 f   jcphuff.obj
+ 0001:0000e22b       _start_pass_phuff          1000f22b f   jcphuff.obj
+ 0001:0000e388       _forward_DCT               1000f388 f   jcdctmgr.obj
+ 0001:0000e566       _start_pass_fdctmgr        1000f566 f   jcdctmgr.obj
+ 0001:0000e680       _expand_bottom_edge        1000f680 f   jcprepct.obj
+ 0001:0000e74c       _pre_process_data          1000f74c f   jcprepct.obj
+ 0001:0000e883       _start_pass_prep           1000f883 f   jcprepct.obj
+ 0001:0000e8f0       ?dllmain_crt_dispatch@@YGHQAUHINSTANCE__@@KQAX@Z 1000f8f0 f   MSVCRT:dll_dllmain.obj
+ 0001:0000e94c       $LN9                       1000f94c     MSVCRT:dll_dllmain.obj
+ 0001:0000e960       ?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 1000f960 f   MSVCRT:dll_dllmain.obj
+ 0001:0000eab0       ?dllmain_crt_process_detach@@YAH_N@Z 1000fab0 f   MSVCRT:dll_dllmain.obj
+ 0001:0000ebb0       ?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 1000fbb0 f   MSVCRT:dll_dllmain.obj
+ 0001:0000ecf0       ?dllmain_raw@@YGHQAUHINSTANCE__@@KQAX@Z 1000fcf0 f   MSVCRT:dll_dllmain.obj
+ 0001:0000ee70       ?find_pe_section@@YAPAU_IMAGE_SECTION_HEADER@@QAEI@Z 1000fe70 f   MSVCRT:utility.obj
+ 0002:000000f0       _extend_test               100110f0     jdhuff.obj
+ 0002:00000130       _extend_offset             10011130     jdhuff.obj
+ 0002:00000170       _extend_test               10011170     jdphuff.obj
+ 0002:000001b0       _extend_offset             100111b0     jdphuff.obj
+ 0002:000001f0       ?aanscales@?L@??start_pass@@9@9 100111f0     jddctmgr.obj
+ 0002:00001834       _first_pool_slop           10012834     jmemmgr.obj
+ 0002:0000183c       _extra_pool_slop           1001283c     jmemmgr.obj
+ 0002:00001858       ?std_luminance_quant_tbl@?1??jpeg_set_linear_quality@@9@9 10012858     jcparam.obj
+ 0002:00001958       ?std_chrominance_quant_tbl@?1??jpeg_set_linear_quality@@9@9 10012958     jcparam.obj
+ 0002:00001a58       ?bits_dc_luminance@?1??std_huff_tables@@9@9 10012a58     jcparam.obj
+ 0002:00001a6c       ?val_dc_luminance@?1??std_huff_tables@@9@9 10012a6c     jcparam.obj
+ 0002:00001a78       ?bits_dc_chrominance@?1??std_huff_tables@@9@9 10012a78     jcparam.obj
+ 0002:00001a8c       ?val_dc_chrominance@?1??std_huff_tables@@9@9 10012a8c     jcparam.obj
+ 0002:00001a98       ?bits_ac_luminance@?1??std_huff_tables@@9@9 10012a98     jcparam.obj
+ 0002:00001ab0       ?val_ac_luminance@?1??std_huff_tables@@9@9 10012ab0     jcparam.obj
+ 0002:00001b54       ?bits_ac_chrominance@?1??std_huff_tables@@9@9 10012b54     jcparam.obj
+ 0002:00001b68       ?val_ac_chrominance@?1??std_huff_tables@@9@9 10012b68     jcparam.obj
+ 0002:00001c10       ?aanscales@?8??start_pass_fdctmgr@@9@9 10012c10     jcdctmgr.obj
+ 0002:00002008       __sehtable$?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 10013008     MSVCRT:dll_dllmain.obj
+ 0002:00002028       __sehtable$?dllmain_crt_process_detach@@YAH_N@Z 10013028     MSVCRT:dll_dllmain.obj
+ 0002:00002050       __sehtable$?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 10013050     MSVCRT:dll_dllmain.obj
+ 0002:00002070       __sehtable$___scrt_is_nonwritable_in_current_image 10013070     MSVCRT:utility.obj
+ 0002:00002090       .edata                     10013090     jpeg3240.exp
+ 0002:000020b8       rgpv                       100130b8     jpeg3240.exp
+ 0002:00002234       rgszName                   10013234     jpeg3240.exp
+ 0002:000023b0       rgwOrd                     100133b0     jpeg3240.exp
+ 0002:0000246e       szName                     1001346e     jpeg3240.exp
+ 0002:0000247b       $N00001                    1001347b     jpeg3240.exp
+ 0002:0000248b       $N00002                    1001348b     jpeg3240.exp
+ 0002:0000249d       $N00003                    1001349d     jpeg3240.exp
+ 0002:000024ab       $N00004                    100134ab     jpeg3240.exp
+ 0002:000024c3       $N00005                    100134c3     jpeg3240.exp
+ 0002:000024db       $N00006                    100134db     jpeg3240.exp
+ 0002:000024f2       $N00007                    100134f2     jpeg3240.exp
+ 0002:0000250a       $N00008                    1001350a     jpeg3240.exp
+ 0002:00002520       $N00009                    10013520     jpeg3240.exp
+ 0002:00002538       $N00010                    10013538     jpeg3240.exp
+ 0002:0000254e       $N00011                    1001354e     jpeg3240.exp
+ 0002:00002566       $N00012                    10013566     jpeg3240.exp
+ 0002:0000257e       $N00013                    1001357e     jpeg3240.exp
+ 0002:00002596       $N00014                    10013596     jpeg3240.exp
+ 0002:000025a8       $N00015                    100135a8     jpeg3240.exp
+ 0002:000025ba       $N00016                    100135ba     jpeg3240.exp
+ 0002:000025cd       $N00017                    100135cd     jpeg3240.exp
+ 0002:000025e0       $N00018                    100135e0     jpeg3240.exp
+ 0002:000025f7       $N00019                    100135f7     jpeg3240.exp
+ 0002:00002609       $N00020                    10013609     jpeg3240.exp
+ 0002:0000261d       $N00021                    1001361d     jpeg3240.exp
+ 0002:00002631       $N00022                    10013631     jpeg3240.exp
+ 0002:00002649       $N00023                    10013649     jpeg3240.exp
+ 0002:0000265a       $N00024                    1001365a     jpeg3240.exp
+ 0002:00002671       $N00025                    10013671     jpeg3240.exp
+ 0002:00002685       $N00026                    10013685     jpeg3240.exp
+ 0002:00002699       $N00027                    10013699     jpeg3240.exp
+ 0002:000026a9       $N00028                    100136a9     jpeg3240.exp
+ 0002:000026bd       $N00029                    100136bd     jpeg3240.exp
+ 0002:000026d3       $N00030                    100136d3     jpeg3240.exp
+ 0002:000026de       $N00031                    100136de     jpeg3240.exp
+ 0002:000026f2       $N00032                    100136f2     jpeg3240.exp
+ 0002:00002708       $N00033                    10013708     jpeg3240.exp
+ 0002:0000271d       $N00034                    1001371d     jpeg3240.exp
+ 0002:00002733       $N00035                    10013733     jpeg3240.exp
+ 0002:0000274a       $N00036                    1001374a     jpeg3240.exp
+ 0002:00002766       $N00037                    10013766     jpeg3240.exp
+ 0002:00002776       $N00038                    10013776     jpeg3240.exp
+ 0002:00002789       $N00039                    10013789     jpeg3240.exp
+ 0002:000027a1       $N00040                    100137a1     jpeg3240.exp
+ 0002:000027ae       $N00041                    100137ae     jpeg3240.exp
+ 0002:000027c4       $N00042                    100137c4     jpeg3240.exp
+ 0002:000027dc       $N00043                    100137dc     jpeg3240.exp
+ 0002:000027ec       $N00044                    100137ec     jpeg3240.exp
+ 0002:000027fc       $N00045                    100137fc     jpeg3240.exp
+ 0002:0000280b       $N00046                    1001380b     jpeg3240.exp
+ 0002:00002820       $N00047                    10013820     jpeg3240.exp
+ 0002:00002835       $N00048                    10013835     jpeg3240.exp
+ 0002:0000284c       $N00049                    1001384c     jpeg3240.exp
+ 0002:0000285f       $N00050                    1001385f     jpeg3240.exp
+ 0002:0000286f       $N00051                    1001386f     jpeg3240.exp
+ 0002:0000287f       $N00052                    1001387f     jpeg3240.exp
+ 0002:00002896       $N00053                    10013896     jpeg3240.exp
+ 0002:000028a5       $N00054                    100138a5     jpeg3240.exp
+ 0002:000028b4       $N00055                    100138b4     jpeg3240.exp
+ 0002:000028cc       $N00056                    100138cc     jpeg3240.exp
+ 0002:000028dd       $N00057                    100138dd     jpeg3240.exp
+ 0002:000028ed       $N00058                    100138ed     jpeg3240.exp
+ 0002:00002901       $N00059                    10013901     jpeg3240.exp
+ 0002:00002916       $N00060                    10013916     jpeg3240.exp
+ 0002:00002926       $N00061                    10013926     jpeg3240.exp
+ 0002:0000293a       $N00062                    1001393a     jpeg3240.exp
+ 0002:00002952       $N00063                    10013952     jpeg3240.exp
+ 0002:0000296a       $N00064                    1001396a     jpeg3240.exp
+ 0002:0000297d       $N00065                    1001397d     jpeg3240.exp
+ 0002:0000298b       $N00066                    1001398b     jpeg3240.exp
+ 0002:00002999       $N00067                    10013999     jpeg3240.exp
+ 0002:000029ab       $N00068                    100139ab     jpeg3240.exp
+ 0002:000029c3       $N00069                    100139c3     jpeg3240.exp
+ 0002:000029d8       $N00070                    100139d8     jpeg3240.exp
+ 0002:000029e9       $N00071                    100139e9     jpeg3240.exp
+ 0002:000029fc       $N00072                    100139fc     jpeg3240.exp
+ 0002:00002a10       $N00073                    10013a10     jpeg3240.exp
+ 0002:00002a27       $N00074                    10013a27     jpeg3240.exp
+ 0002:00002a39       $N00075                    10013a39     jpeg3240.exp
+ 0002:00002a4d       $N00076                    10013a4d     jpeg3240.exp
+ 0002:00002a5f       $N00077                    10013a5f     jpeg3240.exp
+ 0002:00002a77       $N00078                    10013a77     jpeg3240.exp
+ 0002:00002a91       $N00079                    10013a91     jpeg3240.exp
+ 0002:00002aa2       $N00080                    10013aa2     jpeg3240.exp
+ 0002:00002aba       $N00081                    10013aba     jpeg3240.exp
+ 0002:00002ace       $N00082                    10013ace     jpeg3240.exp
+ 0002:00002ae4       $N00083                    10013ae4     jpeg3240.exp
+ 0002:00002af6       $N00084                    10013af6     jpeg3240.exp
+ 0002:00002b05       $N00085                    10013b05     jpeg3240.exp
+ 0002:00002b15       $N00086                    10013b15     jpeg3240.exp
+ 0002:00002b24       $N00087                    10013b24     jpeg3240.exp
+ 0002:00002b39       $N00088                    10013b39     jpeg3240.exp
+ 0002:00002b4b       $N00089                    10013b4b     jpeg3240.exp
+ 0002:00002b5f       $N00090                    10013b5f     jpeg3240.exp
+ 0002:00002b71       $N00091                    10013b71     jpeg3240.exp
+ 0002:00002b85       $N00092                    10013b85     jpeg3240.exp
+ 0002:00002b9a       $N00093                    10013b9a     jpeg3240.exp
+ 0002:00002bac       $N00094                    10013bac     jpeg3240.exp
+ 0002:00002bb6       $N00095                    10013bb6     jpeg3240.exp
+ 0002:00002d2a       .idata$6                   10013d2a     vcruntime:VCRUNTIME140.dll
+ 0002:00002e6a       .idata$6                   10013e6a     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00002e8a       .idata$6                   10013e8a     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:00002eb0       .idata$6                   10013eb0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00002ed0       .idata$6                   10013ed0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00002fa0       .idata$6                   10013fa0     kernel32:KERNEL32.dll
+ 0003:00000000       _fix_141                   10014000     jidctfst.obj
+ 0003:00000008       _fix_184n261               10014008     jidctfst.obj
+ 0003:00000010       _fix_184                   10014010     jidctfst.obj
+ 0003:00000018       _fix_n184                  10014018     jidctfst.obj
+ 0003:00000020       _fix_108n184               10014020     jidctfst.obj
+ 0003:00000028       _const_0x0080              10014028     jidctfst.obj
+ 0003:000000e0       ?cpuidDetected@?1??jpeg_CreateDecompress@@9@9 100140e0     jdapimin.obj
+ 0003:000000e4       ?__proc_attached@@3HA      100140e4     MSVCRT:dll_dllmain.obj
+ 0003:000000f8       ?is_initialized_as_dll@@3_NA 100140f8     MSVCRT:utility.obj
+ 0003:000000f9       ?module_local_atexit_table_initialized@@3_NA 100140f9     MSVCRT:utility.obj
+ 0003:000000fc       ?module_local_atexit_table@@3U_onexit_table_t@@A 100140fc     MSVCRT:utility.obj
+ 0003:00000108       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 10014108     MSVCRT:utility.obj

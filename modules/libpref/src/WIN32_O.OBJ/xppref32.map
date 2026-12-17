@@ -1,0 +1,586 @@
+ xppref32
+
+ Timestamp is 6b22bb61 (Wed Dec 16 18:25:05 2026)
+
+ Preferred load address is 10000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00003101H .text$mn                CODE
+ 0002:00000000 00000158H .idata$5                DATA
+ 0002:00000158 00000008H .00cfg                  DATA
+ 0002:00000160 00000004H .CRT$XCA                DATA
+ 0002:00000164 00000004H .CRT$XCZ                DATA
+ 0002:00000168 00000004H .CRT$XIA                DATA
+ 0002:0000016c 00000004H .CRT$XIZ                DATA
+ 0002:00000170 00000004H .CRT$XPA                DATA
+ 0002:00000174 00000004H .CRT$XPZ                DATA
+ 0002:00000178 00000004H .CRT$XTA                DATA
+ 0002:0000017c 00000004H .CRT$XTZ                DATA
+ 0002:00000180 00000000H .gfids$y                DATA
+ 0002:00000180 00000480H .rdata                  DATA
+ 0002:00000600 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00000600 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00000600 00000004H .rdata$sxdata           DATA
+ 0002:00000604 0000005cH .rdata$voltmd           DATA
+ 0002:00000660 00000240H .rdata$zzzdbg           DATA
+ 0002:000008a0 00000004H .rtc$IAA                DATA
+ 0002:000008a4 00000004H .rtc$IZZ                DATA
+ 0002:000008a8 00000004H .rtc$TAA                DATA
+ 0002:000008ac 00000004H .rtc$TZZ                DATA
+ 0002:000008b0 00000090H .xdata$x                DATA
+ 0002:00000940 0000093cH .edata                  DATA
+ 0002:0000127c 000000f0H .idata$2                DATA
+ 0002:0000136c 00000014H .idata$3                DATA
+ 0002:00001380 00000158H .idata$4                DATA
+ 0002:000014d8 0000062cH .idata$6                DATA
+ 0003:00000000 000001a0H .data                   DATA
+ 0003:000001a0 0000009cH .bss                    DATA
+ 0004:00000000 00000060H .rsrc$01                DATA
+ 0004:00000060 00000370H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___AbsoluteZero            00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table  00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table_size 00000000     <absolute>
+ 0000:00000000       ___arm64x_native_entrypoint 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata_count 00000000     <absolute>
+ 0000:00000000       ___dynamic_value_reloc_table 00000000     <absolute>
+ 0000:00000000       ___enclave_config          00000000     <absolute>
+ 0000:00000000       ___guard_check_icall_a64n_fptr 00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_count     00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_table     00000000     <absolute>
+ 0000:00000000       ___guard_fids_count        00000000     <absolute>
+ 0000:00000000       ___guard_fids_table        00000000     <absolute>
+ 0000:00000000       ___guard_iat_count         00000000     <absolute>
+ 0000:00000000       ___guard_iat_table         00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_count     00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_table     00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat    00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map         00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map_count   00000000     <absolute>
+ 0000:00000000       ___hybrid_image_info_bitfield 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points_count 00000000     <absolute>
+ 0000:00000001       ___safe_se_handler_count   00000001     <absolute>
+ 0000:00000100       ___guard_flags             00000100     <absolute>
+ 0000:00000000       ___ImageBase               10000000     <linker-defined>
+ 0001:00000000       _pref_AllocTable           10001000 f   prefapi.obj
+ 0001:0000000c       _pref_FreeTable            1000100c f   prefapi.obj
+ 0001:00000018       _pref_AllocEntry           10001018 f   prefapi.obj
+ 0001:00000022       _pref_FreeEntry            10001022 f   prefapi.obj
+ 0001:00000087       _pref_NativeDefaultPref    10001087 f   prefapi.obj
+ 0001:0000009a       _pref_NativeUserPref       1000109a f   prefapi.obj
+ 0001:000000ad       _pref_NativeLockPref       100010ad f   prefapi.obj
+ 0001:000000c0       _pref_NativeUnlockPref     100010c0 f   prefapi.obj
+ 0001:00000118       _pref_NativeSetConfig      10001118 f   prefapi.obj
+ 0001:0000012b       _pref_NativeGetPref        1000112b f   prefapi.obj
+ 0001:000001c8       _pref_NativeGetLDAPAttr    100011c8 f   prefapi.obj
+ 0001:000001d6       _pref_NativeLILocalPref    100011d6 f   prefapi.obj
+ 0001:0000022e       _pref_NativeLIUserPref     1000122e f   prefapi.obj
+ 0001:00000263       _pref_NativeLIDefPref      10001263 f   prefapi.obj
+ 0001:00000296       _PREF_AboutConfig          10001296 f   prefapi.obj
+ 0001:000002dc       _PREF_Cleanup              100012dc f   prefapi.obj
+ 0001:0000034b       _PREF_ClearLIPref          1000134b f   prefapi.obj
+ 0001:0000038b       _PREF_ClearUserPref        1000138b f   prefapi.obj
+ 0001:000003cb       _PREF_CopyBinaryPref       100013cb f   prefapi.obj
+ 0001:000003e5       _PREF_CopyCharPref         100013e5 f   prefapi.obj
+ 0001:000003f8       _PREF_CopyConfigString     100013f8 f   prefapi.obj
+ 0001:00000430       _PREF_CopyDefaultBinaryPref 10001430 f   prefapi.obj
+ 0001:0000044a       _PREF_CopyDefaultCharPref  1000144a f   prefapi.obj
+ 0001:0000045d       _PREF_CopyIndexConfigString 1000145d f   prefapi.obj
+ 0001:000004b9       _PREF_CopyPathPref         100014b9 f   prefapi.obj
+ 0001:000004be       _PREF_CopyPrefsTree        100014be f   prefapi.obj
+ 0001:000004d3       _PREF_CreateChildList      100014d3 f   prefapi.obj
+ 0001:00000546       _PREF_DeleteBranch         10001546 f   prefapi.obj
+ 0001:00000581       _PREF_EvaluateConfigScript 10001581 f   prefapi.obj
+ 0001:000005fd       _PREF_EvaluateJSBuffer     100015fd f   prefapi.obj
+ 0001:00000602       _PREF_GetBinaryPref        10001602 f   prefapi.obj
+ 0001:00000670       _PREF_GetBoolPref          10001670 f   prefapi.obj
+ 0001:00000683       _PREF_GetCharPref          10001683 f   prefapi.obj
+ 0001:0000069a       _PREF_GetColorPref         1000169a f   prefapi.obj
+ 0001:00000725       _PREF_GetColorPrefDWord    10001725 f   prefapi.obj
+ 0001:000007b1       _PREF_GetConfigBool        100017b1 f   prefapi.obj
+ 0001:000007dc       _PREF_GetConfigContext     100017dc f   prefapi.obj
+ 0001:000007fb       _PREF_GetConfigInt         100017fb f   prefapi.obj
+ 0001:00000826       _PREF_GetConfigString      10001826 f   prefapi.obj
+ 0001:00000826       _PREF_ReadLockFile         10001826 f   prefapi.obj
+ 0001:0000082a       _PREF_GetDefaultBinaryPref 1000182a f   prefapi.obj
+ 0001:0000082e       _PREF_GetDefaultBoolPref   1000182e f   prefapi.obj
+ 0001:00000841       _PREF_GetDefaultCharPref   10001841 f   prefapi.obj
+ 0001:00000858       _PREF_GetDefaultColorPref  10001858 f   prefapi.obj
+ 0001:000008e3       _PREF_GetDefaultColorPrefDWord 100018e3 f   prefapi.obj
+ 0001:0000096f       _PREF_GetDefaultIntPref    1000196f f   prefapi.obj
+ 0001:00000982       _PREF_GetDefaultRectPref   10001982 f   prefapi.obj
+ 0001:00000a16       _PREF_GetGlobalConfigObject 10001a16 f   prefapi.obj
+ 0001:00000a35       _PREF_GetIntPref           10001a35 f   prefapi.obj
+ 0001:00000a48       _PREF_GetPrefConfigObject  10001a48 f   prefapi.obj
+ 0001:00000a67       _PREF_GetPrefType          10001a67 f   prefapi.obj
+ 0001:00000a9f       _PREF_GetRectPref          10001a9f f   prefapi.obj
+ 0001:00000b4a       _PREF_Init                 10001b4a f   prefapi.obj
+ 0001:00000cce       _PREF_IsAutoAdminEnabled   10001cce f   prefapi.obj
+ 0001:00000cf3       _PREF_NextChild            10001cf3 f   prefapi.obj
+ 0001:00000d2a       _PREF_PrefIsLocked         10001d2a f   prefapi.obj
+ 0001:00000d58       _PREF_QuietEvaluateJSBuffer 10001d58 f   prefapi.obj
+ 0001:00000d8f       _PREF_QuietEvaluateJSBufferWithGlobalScope 10001d8f f   prefapi.obj
+ 0001:00000dc6       _PREF_ReadLIJSFile         10001dc6 f   prefapi.obj
+ 0001:00000def       _PREF_ReadUserJSFile       10001def f   prefapi.obj
+ 0001:00000e02       _PREF_RegisterCallback     10001e02 f   prefapi.obj
+ 0001:00000e3d       _PREF_SaveLIPrefFile       10001e3d f   prefapi.obj
+ 0001:00000e67       _PREF_SavePrefFile         10001e67 f   prefapi.obj
+ 0001:00000e87       _PREF_SavePrefFileAs       10001e87 f   prefapi.obj
+ 0001:00000e98       _PREF_SavePrefFileWith     10001e98 f   prefapi.obj
+ 0001:00000f87       _PREF_SetBinaryPref        10001f87 f   prefapi.obj
+ 0001:00000faa       _PREF_SetBoolPref          10001faa f   prefapi.obj
+ 0001:00000fbf       _PREF_SetCharPref          10001fbf f   prefapi.obj
+ 0001:00000fd4       _PREF_SetColorPref         10001fd4 f   prefapi.obj
+ 0001:00001023       _PREF_SetColorPrefDWord    10002023 f   prefapi.obj
+ 0001:0000107e       _PREF_SetDefaultBinaryPref 1000207e f   prefapi.obj
+ 0001:000010a1       _PREF_SetDefaultBoolPref   100020a1 f   prefapi.obj
+ 0001:000010b6       _PREF_SetDefaultCharPref   100020b6 f   prefapi.obj
+ 0001:000010cb       _PREF_SetDefaultColorPref  100020cb f   prefapi.obj
+ 0001:00001116       _PREF_SetDefaultIntPref    10002116 f   prefapi.obj
+ 0001:0000112b       _PREF_SetDefaultRectPref   1000212b f   prefapi.obj
+ 0001:0000117b       _PREF_SetIntPref           1000217b f   prefapi.obj
+ 0001:00001190       _PREF_SetPathPref          10002190 f   prefapi.obj
+ 0001:000011ad       _PREF_SetRectPref          100021ad f   prefapi.obj
+ 0001:00001201       _PREF_UnregisterCallback   10002201 f   prefapi.obj
+ 0001:000012d6       ___local_stdio_printf_options 100022d6 f i prefapi.obj
+ 0001:000012dc       ___local_stdio_scanf_options 100022dc f i prefapi.obj
+ 0001:000012e2       __vsnprintf_l              100022e2 f i prefapi.obj
+ 0001:00001315       __vsscanf_l                10002315 f i prefapi.obj
+ 0001:0000133b       _pref_Alert                1000233b f   prefapi.obj
+ 0001:0000134f       _pref_BranchCallback       1000234f f   prefapi.obj
+ 0001:00001370       _pref_CompareStrings       10002370 f   prefapi.obj
+ 0001:00001395       _pref_CopyCharPref         10002395 f   prefapi.obj
+ 0001:000013eb       _pref_DeleteItem           100023eb f   prefapi.obj
+ 0001:00001448       _pref_DoCallback           10002448 f   prefapi.obj
+ 0001:00001496       _pref_ErrorReporter        10002496 f   prefapi.obj
+ 0001:0000158a       _pref_GetBoolPref          1000258a f   prefapi.obj
+ 0001:000015d4       _pref_GetCharPref          100025d4 f   prefapi.obj
+ 0001:0000165d       _pref_GetIntPref           1000265d f   prefapi.obj
+ 0001:00001728       _pref_HashPref             10002728 f   prefapi.obj
+ 0001:0000194c       _pref_OpenFile             1000294c f   prefapi.obj
+ 0001:00001aff       _pref_VerifyLockFile       10002aff f   prefapi.obj
+ 0001:00001c26       _pref_addChild             10002c26 f   prefapi.obj
+ 0001:00001d6b       _pref_copyTree             10002d6b f   prefapi.obj
+ 0001:00001ef5       _pref_printDebugInfo       10002ef5 f   prefapi.obj
+ 0001:00001fee       _pref_saveLIPref           10002fee f   prefapi.obj
+ 0001:000020fe       _pref_savePref             100030fe f   prefapi.obj
+ 0001:000021fd       _sprintf                   100031fd f i prefapi.obj
+ 0001:00002217       _sscanf                    10003217 f i prefapi.obj
+ 0001:00002282       _PR_snprintf               10003282 f   libnspr21:libnspr21.dll
+ 0001:00002288       _PR_smprintf               10003288 f   libnspr21:libnspr21.dll
+ 0001:0000228e       _PR_sprintf_append         1000328e f   libnspr21:libnspr21.dll
+ 0001:00002294       _PR_LoadLibrary            10003294 f   libnspr21:libnspr21.dll
+ 0001:0000229a       _PL_NewHashTable           1000329a f   libplds21:libplds21.dll
+ 0001:000022a0       _PL_HashTableDestroy       100032a0 f   libplds21:libplds21.dll
+ 0001:000022a6       _PL_HashTableAdd           100032a6 f   libplds21:libplds21.dll
+ 0001:000022ac       _PL_HashTableEnumerateEntries 100032ac f   libplds21:libplds21.dll
+ 0001:000022b2       _PL_HashTableLookup        100032b2 f   libplds21:libplds21.dll
+ 0001:000022b8       _PL_HashString             100032b8 f   libplds21:libplds21.dll
+ 0001:000022be       _PL_CompareStrings         100032be f   libplds21:libplds21.dll
+ 0001:000022c4       _PL_CompareValues          100032c4 f   libplds21:libplds21.dll
+ 0001:000022ca       _JS_ConvertStub            100032ca f   js3240:js3240.dll
+ 0001:000022d0       _JS_PropertyStub           100032d0 f   js3240:js3240.dll
+ 0001:000022d6       _JS_FinalizeStub           100032d6 f   js3240:js3240.dll
+ 0001:000022dc       _JS_ResolveStub            100032dc f   js3240:js3240.dll
+ 0001:000022e2       _JS_EnumerateStub          100032e2 f   js3240:js3240.dll
+ 0001:000022f0       @_guard_check_icall_nop@4  100032f0 f   MSVCRT:guard_support.obj
+ 0001:000022f0       _MD5_Begin                 100032f0 f   secfreenav32:navstubs.obj
+ 0001:000022f0       _MD5_DestroyContext        100032f0 f   secfreenav32:navstubs.obj
+ 0001:000022f0       _MD5_End                   100032f0 f   secfreenav32:navstubs.obj
+ 0001:000022f0       _MD5_Update                100032f0 f   secfreenav32:navstubs.obj
+ 0001:00002300       _MD5_NewContext            10003300 f   secfreenav32:navstubs.obj
+ 0001:00002300       ___scrt_stub_for_is_c_termination_complete 10003300 f   MSVCRT:ucrt_stubs.obj
+ 0001:00002300       __is_c_termination_complete 10003300 f   MSVCRT:ucrt_stubs.obj
+ 0001:00002310       @__security_check_cookie@4 10003310 f   MSVCRT:secchk.obj
+ 0001:00002750       __DllMainCRTStartup@12     10003750 f   MSVCRT:dll_dllmain.obj
+ 0001:00002780       ___report_gsfailure        10003780 f   MSVCRT:gs_report.obj
+ 0001:00002790       ___security_init_cookie    10003790 f   MSVCRT:gs_support.obj
+ 0001:00002840       _DllMain@12                10003840 f   MSVCRT:dll_dllmain_stub.obj
+ 0001:00002870       ?__scrt_initialize_type_info@@YAXXZ 10003870 f   MSVCRT:tncleanup.obj
+ 0001:00002880       ?__scrt_uninitialize_type_info@@YAXXZ 10003880 f   MSVCRT:tncleanup.obj
+ 0001:00002890       ___scrt_initialize_default_local_stdio_options 10003890 f   MSVCRT:default_local_stdio_options.obj
+ 0001:00002900       ___scrt_acquire_startup_lock 10003900 f   MSVCRT:utility.obj
+ 0001:00002940       ___scrt_dllmain_after_initialize_c 10003940 f   MSVCRT:utility.obj
+ 0001:00002970       ___scrt_dllmain_before_initialize_c 10003970 f   MSVCRT:utility.obj
+ 0001:000029f0       ___scrt_dllmain_crt_thread_attach 100039f0 f   MSVCRT:utility.obj
+ 0001:00002a10       ___scrt_dllmain_crt_thread_detach 10003a10 f   MSVCRT:utility.obj
+ 0001:00002a20       ___scrt_dllmain_exception_filter 10003a20 f   MSVCRT:utility.obj
+ 0001:00002a60       ___scrt_dllmain_uninitialize_c 10003a60 f   MSVCRT:utility.obj
+ 0001:00002a90       ___scrt_dllmain_uninitialize_critical 10003a90 f   MSVCRT:utility.obj
+ 0001:00002aa0       ___scrt_initialize_crt     10003aa0 f   MSVCRT:utility.obj
+ 0001:00002ae0       ___scrt_is_nonwritable_in_current_image 10003ae0 f   MSVCRT:utility.obj
+ 0001:00002bc0       ___scrt_release_startup_lock 10003bc0 f   MSVCRT:utility.obj
+ 0001:00002be0       ___scrt_uninitialize_crt   10003be0 f   MSVCRT:utility.obj
+ 0001:00002c10       ___scrt_get_dyn_tls_init_callback 10003c10 f   MSVCRT:dyn_tls_init.obj
+ 0001:00002c20       ___scrt_fastfail           10003c20 f   MSVCRT:utility_desktop.obj
+ 0001:00002c30       __RTC_Initialize           10003c30 f   MSVCRT:initsect.obj
+ 0001:00002c60       __RTC_Terminate            10003c60 f   MSVCRT:initsect.obj
+ 0001:00002c90       __except_handler4          10003c90 f   MSVCRT:chandler4gs.obj
+ 0001:00002cc0       ___isa_available_init      10003cc0 f   MSVCRT:cpu_disp.obj
+ 0001:00002ff0       __get_startup_argv_mode    10003ff0 f   MSVCRT:argv_mode.obj
+ 0001:00003000       ___scrt_is_ucrt_dll_in_use 10004000 f   MSVCRT:ucrt_detection.obj
+ 0001:0000300c       _memcpy                    1000400c f   vcruntime:VCRUNTIME140.dll
+ 0001:00003012       _strstr                    10004012 f   vcruntime:VCRUNTIME140.dll
+ 0001:00003018       ___std_type_info_destroy_list 10004018 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000301e       __except_handler4_common   1000401e f   vcruntime:VCRUNTIME140.dll
+ 0001:00003024       _strcat                    10004024 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0000302a       _strcmp                    1000402a f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:00003030       _strlen                    10004030 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:00003036       __initterm                 10004036 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000303c       __initterm_e               1000403c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00003042       __seh_filter_dll           10004042 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00003048       __configure_narrow_argv    10004048 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000304e       __initialize_narrow_environment 1000404e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00003054       __initialize_onexit_table  10004054 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000305a       __execute_onexit_table     1000405a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00003060       __cexit                    10004060 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00003070       ___acrt_initialize         10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___acrt_thread_attach      10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___acrt_thread_detach      10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___acrt_uninitialize       10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___acrt_uninitialize_critical 10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___scrt_stub_for_acrt_initialize 10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___scrt_stub_for_acrt_thread_attach 10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___scrt_stub_for_acrt_thread_detach 10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___scrt_stub_for_acrt_uninitialize 10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___scrt_stub_for_acrt_uninitialize_critical 10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___vcrt_initialize         10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___vcrt_thread_attach      10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___vcrt_thread_detach      10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___vcrt_uninitialize       10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003070       ___vcrt_uninitialize_critical 10004070 f   MSVCRT:ucrt_stubs.obj
+ 0001:00003080       __filter_x86_sse2_floating_point_exception 10004080 f   MSVCRT:x86_exception_filter.obj
+ 0001:00003080       __filter_x86_sse2_floating_point_exception_default 10004080 f   MSVCRT:x86_exception_filter.obj
+ 0002:00000000       __imp__QueryPerformanceCounter@4 10005000     kernel32:KERNEL32.dll
+ 0002:00000004       __imp__IsProcessorFeaturePresent@4 10005004     kernel32:KERNEL32.dll
+ 0002:00000008       __imp__InitializeSListHead@4 10005008     kernel32:KERNEL32.dll
+ 0002:0000000c       __imp__DisableThreadLibraryCalls@4 1000500c     kernel32:KERNEL32.dll
+ 0002:00000010       __imp__GetSystemTimeAsFileTime@4 10005010     kernel32:KERNEL32.dll
+ 0002:00000014       __imp__GetCurrentThreadId@0 10005014     kernel32:KERNEL32.dll
+ 0002:00000018       __imp__GetCurrentProcessId@0 10005018     kernel32:KERNEL32.dll
+ 0002:0000001c       \177KERNEL32_NULL_THUNK_DATA 1000501c     kernel32:KERNEL32.dll
+ 0002:00000020       __imp__MessageBoxA@16      10005020     user32:USER32.dll
+ 0002:00000024       \177USER32_NULL_THUNK_DATA 10005024     user32:USER32.dll
+ 0002:00000028       __imp__strstr              10005028     vcruntime:VCRUNTIME140.dll
+ 0002:0000002c       __imp___except_handler4_common 1000502c     vcruntime:VCRUNTIME140.dll
+ 0002:00000030       __imp____std_type_info_destroy_list 10005030     vcruntime:VCRUNTIME140.dll
+ 0002:00000034       __imp__memcpy              10005034     vcruntime:VCRUNTIME140.dll
+ 0002:00000038       \177VCRUNTIME140_NULL_THUNK_DATA 10005038     vcruntime:VCRUNTIME140.dll
+ 0002:0000003c       __imp___stat64i32          1000503c     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00000040       \177api-ms-win-crt-filesystem-l1-1-0_NULL_THUNK_DATA 10005040     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00000044       __imp__realloc             10005044     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000048       __imp__malloc              10005048     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:0000004c       __imp__calloc              1000504c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000050       __imp__free                10005050     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000054       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 10005054     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000058       __imp___errno              10005058     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000005c       __imp___initterm_e         1000505c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000060       __imp___initterm           10005060     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000064       __imp___cexit              10005064     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000068       __imp___seh_filter_dll     10005068     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000006c       __imp___configure_narrow_argv 1000506c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000070       __imp___initialize_narrow_environment 10005070     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000074       __imp___initialize_onexit_table 10005074     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000078       __imp___execute_onexit_table 10005078     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000007c       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 1000507c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000080       __imp__fread               10005080     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000084       __imp____stdio_common_vsscanf 10005084     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000088       __imp__fopen               10005088     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:0000008c       __imp__fclose              1000508c     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000090       __imp__fwrite              10005090     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000094       __imp____stdio_common_vsprintf 10005094     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000098       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 10005098     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:0000009c       __imp__strlen              1000509c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000a0       __imp__strncmp             100050a0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000a4       __imp__strncpy             100050a4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000a8       __imp__strtok              100050a8     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000ac       __imp__strcmp              100050ac     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000b0       __imp__strcat              100050b0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000b4       __imp___strdup             100050b4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000b4       __imp__strdup              100050b4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000b8       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 100050b8     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000000bc       __imp__qsort               100050bc     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0002:000000c0       \177api-ms-win-crt-utility-l1-1-0_NULL_THUNK_DATA 100050c0     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0002:000000c4       __imp__JS_SetBranchCallback 100050c4     js3240:js3240.dll
+ 0002:000000c8       __imp__JS_EvaluateScript   100050c8     js3240:js3240.dll
+ 0002:000000cc       __imp__JS_DefineFunctions  100050cc     js3240:js3240.dll
+ 0002:000000d0       __imp__JS_DefineProperties 100050d0     js3240:js3240.dll
+ 0002:000000d4       __imp__JS_DefineObject     100050d4     js3240:js3240.dll
+ 0002:000000d8       __imp__JS_GetStringBytes   100050d8     js3240:js3240.dll
+ 0002:000000dc       __imp__JS_SetErrorReporter 100050dc     js3240:js3240.dll
+ 0002:000000e0       __imp__JS_NewObject        100050e0     js3240:js3240.dll
+ 0002:000000e4       __imp__JS_MaybeGC          100050e4     js3240:js3240.dll
+ 0002:000000e8       __imp__JS_GC               100050e8     js3240:js3240.dll
+ 0002:000000ec       __imp__JS_InitStandardClasses 100050ec     js3240:js3240.dll
+ 0002:000000f0       __imp__JS_SetVersion       100050f0     js3240:js3240.dll
+ 0002:000000f4       __imp__JS_DestroyContext   100050f4     js3240:js3240.dll
+ 0002:000000f8       __imp__JS_NewContext       100050f8     js3240:js3240.dll
+ 0002:000000fc       __imp__JS_Finish           100050fc     js3240:js3240.dll
+ 0002:00000100       __imp__JS_Init             10005100     js3240:js3240.dll
+ 0002:00000104       __imp__JS_EnumerateStub    10005104     js3240:js3240.dll
+ 0002:00000108       __imp__JS_NewStringCopyZ   10005108     js3240:js3240.dll
+ 0002:0000010c       __imp__JS_FinalizeStub     1000510c     js3240:js3240.dll
+ 0002:00000110       __imp__JS_PropertyStub     10005110     js3240:js3240.dll
+ 0002:00000114       __imp__JS_ConvertStub      10005114     js3240:js3240.dll
+ 0002:00000118       __imp__JS_ResolveStub      10005118     js3240:js3240.dll
+ 0002:0000011c       \177js3240_NULL_THUNK_DATA 1000511c     js3240:js3240.dll
+ 0002:00000120       __imp__PR_snprintf         10005120     libnspr21:libnspr21.dll
+ 0002:00000124       __imp__PR_sprintf_append   10005124     libnspr21:libnspr21.dll
+ 0002:00000128       __imp__PR_LoadLibrary      10005128     libnspr21:libnspr21.dll
+ 0002:0000012c       __imp__PR_smprintf         1000512c     libnspr21:libnspr21.dll
+ 0002:00000130       \177libnspr21_NULL_THUNK_DATA 10005130     libnspr21:libnspr21.dll
+ 0002:00000134       __imp__PL_HashTableAdd     10005134     libplds21:libplds21.dll
+ 0002:00000138       __imp__PL_HashTableDestroy 10005138     libplds21:libplds21.dll
+ 0002:0000013c       __imp__PL_NewHashTable     1000513c     libplds21:libplds21.dll
+ 0002:00000140       __imp__PL_HashString       10005140     libplds21:libplds21.dll
+ 0002:00000144       __imp__PL_HashTableLookup  10005144     libplds21:libplds21.dll
+ 0002:00000148       __imp__PL_CompareStrings   10005148     libplds21:libplds21.dll
+ 0002:0000014c       __imp__PL_CompareValues    1000514c     libplds21:libplds21.dll
+ 0002:00000150       __imp__PL_HashTableEnumerateEntries 10005150     libplds21:libplds21.dll
+ 0002:00000154       \177libplds21_NULL_THUNK_DATA 10005154     libplds21:libplds21.dll
+ 0002:00000158       ___guard_check_icall_fptr  10005158     MSVCRT:guard_support.obj
+ 0002:0000015c       ___castguard_check_failure_os_handled_fptr 1000515c     MSVCRT:guard_support.obj
+ 0002:00000160       ___xc_a                    10005160     MSVCRT:initializers.obj
+ 0002:00000164       ___xc_z                    10005164     MSVCRT:initializers.obj
+ 0002:00000168       ___xi_a                    10005168     MSVCRT:initializers.obj
+ 0002:0000016c       ___xi_z                    1000516c     MSVCRT:initializers.obj
+ 0002:00000170       ___xp_a                    10005170     MSVCRT:initializers.obj
+ 0002:00000174       ___xp_z                    10005174     MSVCRT:initializers.obj
+ 0002:00000178       ___xt_a                    10005178     MSVCRT:initializers.obj
+ 0002:0000017c       ___xt_z                    1000517c     MSVCRT:initializers.obj
+ 0002:00000180       ??_C@_06FJKEMHGD@global@   10005180     prefapi.obj
+ 0002:00000188       ??_C@_04HMICEFNA@pref@     10005188     prefapi.obj
+ 0002:00000190       ??_C@_0M@KFJHCBMJ@defaultPref@ 10005190     prefapi.obj
+ 0002:0000019c       ??_C@_09JOEALOII@user_pref@ 1000519c     prefapi.obj
+ 0002:000001a8       ??_C@_08PGJJOACB@lockPref@ 100051a8     prefapi.obj
+ 0002:000001b4       ??_C@_0L@DLEMIPBB@unlockPref@ 100051b4     prefapi.obj
+ 0002:000001c0       ??_C@_06HEJKKHEK@config@   100051c0     prefapi.obj
+ 0002:000001c8       ??_C@_07INFAMHJH@getPref@  100051c8     prefapi.obj
+ 0002:000001d0       ??_C@_0BC@PGELDFNP@getLDAPAttributes@ 100051d0     prefapi.obj
+ 0002:000001e4       ??_C@_09NMHJHABM@localPref@ 100051e4     prefapi.obj
+ 0002:000001f0       ??_C@_0O@KFECLLFN@localUserPref@ 100051f0     prefapi.obj
+ 0002:00000200       ??_C@_0N@FNCKOFEC@localDefPref@ 10005200     prefapi.obj
+ 0002:00000210       ??_C@_0L@MHLOBFBC@PrefConfig@ 10005210     prefapi.obj
+ 0002:0000021c       ??_C@_01KDCPPGHE@r@        1000521c     prefapi.obj
+ 0002:00000220       ??_C@_0BD@NEOKFDCI@Netscape?5?9?5Warning@ 10005220     prefapi.obj
+ 0002:00000238       ??_C@_0EI@KDKEHJDL@Error?5in?5preference?5file?5?$CIprefs?4@ 10005238     prefapi.obj
+ 0002:00000280       ??_C@_0BI@LJFBGKDA@VonGloda5652TX75235ISBN@ 10005280     prefapi.obj
+ 0002:00000298       ??_C@_0FA@DGOAKFJO@?$CF02x?5?$CF02x?5?$CF02x?5?$CF02x?5?$CF02x?5?$CF02x?5?$CF0@ 10005298     prefapi.obj
+ 0002:000002e8       ??_C@_0O@MBPBDFLP@?$CD?$CF02X?$CF02X?$CF02X@ 100052e8     prefapi.obj
+ 0002:000002f8       ??_C@_0M@MLCONGPP@?$CFd?0?$CFd?0?$CFd?0?$CFd@ 100052f8     prefapi.obj
+ 0002:00000304       ??_C@_0BI@NGPEJIMP@user_pref?$CI?$CC?$CFs?$CC?0?5?$CC?$CFs?$CC?$CJ?$DL?6@ 10005304     prefapi.obj
+ 0002:0000031c       ??_C@_0BH@PDCABHKL@user_pref?$CI?$CC?$CFs?$CC?0?5?$CFld?$CJ?$DL?6@ 1000531c     prefapi.obj
+ 0002:00000334       ??_C@_04LOAJBDKD@true@     10005334     prefapi.obj
+ 0002:0000033c       ??_C@_05LAPONLG@false@     1000533c     prefapi.obj
+ 0002:00000344       ??_C@_0BG@CLICPKBD@user_pref?$CI?$CC?$CFs?$CC?0?5?$CFs?$CJ?$DL?6@ 10005344     prefapi.obj
+ 0002:0000035c       ??_C@_01NOFIACDB@w@        1000535c     prefapi.obj
+ 0002:00000360       ??_C@_0EK@LMOODFGD@?1?1?5Netscape?5User?5Preferences?6?1?1?5@ 10005360     prefapi.obj
+ 0002:000003ac       ??_C@_0M@NGIBDENF@?$CFi?0?$CFi?0?$CFi?0?$CFi@ 100053ac     prefapi.obj
+ 0002:000003b8       ??_C@_03BEOHKAMK@?$CFs?4@  100053b8     prefapi.obj
+ 0002:000003bc       ??_C@_08GHHIBAKL@?$CFs_?$CFd?4?$CFs@ 100053bc     prefapi.obj
+ 0002:000003c8       ??_C@_01LFCBOECM@?4@       100053c8     prefapi.obj
+ 0002:000003cc       ??_C@_01ICJEACDI@?$DL@     100053cc     prefapi.obj
+ 0002:000003d0       ??_C@_05NNFHCGPF@?$CFs?4?$CFs@ 100053d0     prefapi.obj
+ 0002:000003d8       ??_C@_02DKCKIIND@?$CFs@    100053d8     prefapi.obj
+ 0002:000003dc       ??_C@_0BJ@FLMKAKFN@?$DMfont?5color?$DN?$CCblue?$CC?$DO?$CFs?5?$DN?5@ 100053dc     prefapi.obj
+ 0002:000003f8       ??_C@_03FAAAOPJM@red@      100053f8     prefapi.obj
+ 0002:000003fc       ??_C@_05BIMBDNDC@black@    100053fc     prefapi.obj
+ 0002:00000404       ??_C@_05GBEEJKMC@green@    10005404     prefapi.obj
+ 0002:0000040c       ??_C@_0BH@HMOGJGHO@?$DMfont?5color?$DN?$CC?$CFs?$CC?$DO?$CFs?5?$DN?5@ 1000540c     prefapi.obj
+ 0002:00000424       ??_C@_0BB@IHJDDIEI@?$CFs?5?$CFs?$DM?1font?$DO?$DMbr?$DO@ 10005424     prefapi.obj
+ 0002:00000438       ??_C@_0BB@EOOHJIMK@?$CFs?5?$CFd?$DM?1font?$DO?$DMbr?$DO@ 10005438     prefapi.obj
+ 0002:0000044c       ??_C@_06HCPDOBJE@?$DMHTML?$DO@ 1000544c     prefapi.obj
+ 0002:00000458       ??_C@_0FO@LNCAPMCK@An?5error?5occurred?5reading?5the?5st@ 10005458     prefapi.obj
+ 0002:000004b8       ??_C@_02PHMGELLB@?6?6@     100054b8     prefapi.obj
+ 0002:000004bc       ??_C@_03OFAPEBGM@?$CFs?6@  100054bc     prefapi.obj
+ 0002:000004c0       ??_C@_04ONKFDMMC@?$CFs?0?5@ 100054c0     prefapi.obj
+ 0002:000004c8       ??_C@_09NFJFCEEL@line?5?$CFu?3?5@ 100054c8     prefapi.obj
+ 0002:000004d4       ??_C@_04OOCBOIKM@?$CFs?4?5@ 100054d4     prefapi.obj
+ 0002:000004dc       ??_C@_04EBNJJJJI@?$CF?4?$CKs@ 100054dc     prefapi.obj
+ 0002:000004e1       ??_C@_00CNPNBAHC@@         100054e1     prefapi.obj
+ 0002:000004e4       ??_C@_02HAOIJKIC@?$CFc@    100054e4     prefapi.obj
+ 0002:000004e8       ??_C@_0CC@DOAKAODA@Netscape?5?9?9?5JS?5Preference?5Warnin@ 100054e8     prefapi.obj
+ 0002:0000050c       ??_C@_0M@DJPLLKKI@adm3240?4dll@ 1000550c     prefapi.obj
+ 0002:00000518       __pDefaultRawDllMain       10005518     MSVCRT:dll_dllmain.obj
+ 0002:00000518       __pRawDllMain              10005518     MSVCRT:dll_dllmain.obj
+ 0002:00000520       __load_config_used         10005520     MSVCRT:loadcfg.obj
+ 0002:00000600       ___safe_se_handler_table   10005600     <linker-defined>
+ 0002:00000604       ___volatile_metadata       10005604     <linker-defined>
+ 0002:000008a0       ___rtc_iaa                 100058a0     MSVCRT:initsect.obj
+ 0002:000008a4       ___rtc_izz                 100058a4     MSVCRT:initsect.obj
+ 0002:000008a8       ___rtc_taa                 100058a8     MSVCRT:initsect.obj
+ 0002:000008ac       ___rtc_tzz                 100058ac     MSVCRT:initsect.obj
+ 0002:0000127c       __IMPORT_DESCRIPTOR_libnspr21 1000627c     libnspr21:libnspr21.dll
+ 0002:00001290       __IMPORT_DESCRIPTOR_libplds21 10006290     libplds21:libplds21.dll
+ 0002:000012a4       __IMPORT_DESCRIPTOR_js3240 100062a4     js3240:js3240.dll
+ 0002:000012b8       __IMPORT_DESCRIPTOR_USER32 100062b8     user32:USER32.dll
+ 0002:000012cc       __IMPORT_DESCRIPTOR_VCRUNTIME140 100062cc     vcruntime:VCRUNTIME140.dll
+ 0002:000012e0       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 100062e0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000012f4       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 100062f4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00001308       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 10006308     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:0000131c       __IMPORT_DESCRIPTOR_api-ms-win-crt-utility-l1-1-0 1000631c     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0002:00001330       __IMPORT_DESCRIPTOR_api-ms-win-crt-filesystem-l1-1-0 10006330     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00001344       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 10006344     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00001358       __IMPORT_DESCRIPTOR_KERNEL32 10006358     kernel32:KERNEL32.dll
+ 0002:0000136c       __NULL_IMPORT_DESCRIPTOR   1000636c     libnspr21:libnspr21.dll
+ 0003:00000140       ___security_cookie         10007140     MSVCRT:gs_cookie.obj
+ 0003:00000180       ___security_cookie_complement 10007180     MSVCRT:gs_cookie.obj
+ 0003:00000184       ___scrt_native_dllmain_reason 10007184     MSVCRT:utility.obj
+ 0003:00000188       ___isa_enabled             10007188     MSVCRT:cpu_disp.obj
+ 0003:00000190       ___isa_inverted            10007190     MSVCRT:cpu_disp.obj
+ 0003:00000198       ___scrt_ucrt_dll_is_in_use 10007198     MSVCRT:ucrt_stubs.obj
+ 0003:000001a0       _m_mochaTaskState          100071a0     prefapi.obj
+ 0003:000001a4       _m_mochaContext            100071a4     prefapi.obj
+ 0003:000001a8       _m_mochaPrefObject         100071a8     prefapi.obj
+ 0003:000001ac       _m_GlobalConfigObject      100071ac     prefapi.obj
+ 0003:000001b0       _m_AutoAdminLib            100071b0     prefapi.obj
+ 0003:000001e8       ?__type_info_root_node@@3U__type_info_node@@A 100071e8     MSVCRT:tncleanup.obj
+ 0003:000001f0       ___scrt_current_native_startup_state 100071f0     MSVCRT:utility.obj
+ 0003:000001f4       ___scrt_native_startup_lock 100071f4     MSVCRT:utility.obj
+ 0003:00000214       ___scrt_debugger_hook_flag 10007214     MSVCRT:utility_desktop.obj
+ 0003:00000218       ___isa_available           10007218     MSVCRT:cpu_disp.obj
+ 0003:0000021c       ___favor                   1000721c     MSVCRT:cpu_disp.obj
+ 0003:00000220       ___avx10_version           10007220     MSVCRT:cpu_disp.obj
+ 0003:00000228       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@9 10007228     <common>
+ 0003:00000230       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 10007230     <common>
+ 0003:00000238       ___dyn_tls_init_callback   10007238     <common>
+
+ entry point at        0001:00002750
+
+ Static symbols
+
+ 0001:0000126c       _ReadCharPrefUsing         1000226c f   prefapi.obj
+ 0001:000016a7       _pref_HashJSPref           100026a7 f   prefapi.obj
+ 0001:00001a73       _pref_SetValue             10002a73 f   prefapi.obj
+ 0001:00001ab7       _pref_ValueChanged         10002ab7 f   prefapi.obj
+ 0001:0000222f       _str_escape                1000322f f   prefapi.obj
+ 0001:00002320       ?dllmain_crt_dispatch@@YGHQAUHINSTANCE__@@KQAX@Z 10003320 f   MSVCRT:dll_dllmain.obj
+ 0001:0000237c       $LN9                       1000337c     MSVCRT:dll_dllmain.obj
+ 0001:00002390       ?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 10003390 f   MSVCRT:dll_dllmain.obj
+ 0001:000024e0       ?dllmain_crt_process_detach@@YAH_N@Z 100034e0 f   MSVCRT:dll_dllmain.obj
+ 0001:000025e0       ?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 100035e0 f   MSVCRT:dll_dllmain.obj
+ 0001:00002720       ?dllmain_raw@@YGHQAUHINSTANCE__@@KQAX@Z 10003720 f   MSVCRT:dll_dllmain.obj
+ 0001:000028b0       ?find_pe_section@@YAPAU_IMAGE_SECTION_HEADER@@QAEI@Z 100038b0 f   MSVCRT:utility.obj
+ 0002:000008b0       __sehtable$?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 100058b0     MSVCRT:dll_dllmain.obj
+ 0002:000008d0       __sehtable$?dllmain_crt_process_detach@@YAH_N@Z 100058d0     MSVCRT:dll_dllmain.obj
+ 0002:000008f8       __sehtable$?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 100058f8     MSVCRT:dll_dllmain.obj
+ 0002:00000918       __sehtable$___scrt_is_nonwritable_in_current_image 10005918     MSVCRT:utility.obj
+ 0002:00000940       .edata                     10005940     xppref32.exp
+ 0002:00000968       rgpv                       10005968     xppref32.exp
+ 0002:00000a98       rgszName                   10005a98     xppref32.exp
+ 0002:00000bc8       rgwOrd                     10005bc8     xppref32.exp
+ 0002:00000c60       szName                     10005c60     xppref32.exp
+ 0002:00000c6d       $N00001                    10005c6d     xppref32.exp
+ 0002:00000c7e       $N00002                    10005c7e     xppref32.exp
+ 0002:00000c8b       $N00003                    10005c8b     xppref32.exp
+ 0002:00000c9c       $N00004                    10005c9c     xppref32.exp
+ 0002:00000caf       $N00005                    10005caf     xppref32.exp
+ 0002:00000cc3       $N00006                    10005cc3     xppref32.exp
+ 0002:00000cd5       $N00007                    10005cd5     xppref32.exp
+ 0002:00000ceb       $N00008                    10005ceb     xppref32.exp
+ 0002:00000d06       $N00009                    10005d06     xppref32.exp
+ 0002:00000d1f       $N00010                    10005d1f     xppref32.exp
+ 0002:00000d3a       $N00011                    10005d3a     xppref32.exp
+ 0002:00000d4c       $N00012                    10005d4c     xppref32.exp
+ 0002:00000d5f       $N00013                    10005d5f     xppref32.exp
+ 0002:00000d74       $N00014                    10005d74     xppref32.exp
+ 0002:00000d86       $N00015                    10005d86     xppref32.exp
+ 0002:00000da0       $N00016                    10005da0     xppref32.exp
+ 0002:00000db6       $N00017                    10005db6     xppref32.exp
+ 0002:00000dc9       $N00018                    10005dc9     xppref32.exp
+ 0002:00000dda       $N00019                    10005dda     xppref32.exp
+ 0002:00000deb       $N00020                    10005deb     xppref32.exp
+ 0002:00000dfd       $N00021                    10005dfd     xppref32.exp
+ 0002:00000e14       $N00022                    10005e14     xppref32.exp
+ 0002:00000e27       $N00023                    10005e27     xppref32.exp
+ 0002:00000e3d       $N00024                    10005e3d     xppref32.exp
+ 0002:00000e4f       $N00025                    10005e4f     xppref32.exp
+ 0002:00000e64       $N00026                    10005e64     xppref32.exp
+ 0002:00000e7e       $N00027                    10005e7e     xppref32.exp
+ 0002:00000e96       $N00028                    10005e96     xppref32.exp
+ 0002:00000eae       $N00029                    10005eae     xppref32.exp
+ 0002:00000ec7       $N00030                    10005ec7     xppref32.exp
+ 0002:00000ee5       $N00031                    10005ee5     xppref32.exp
+ 0002:00000efc       $N00032                    10005efc     xppref32.exp
+ 0002:00000f14       $N00033                    10005f14     xppref32.exp
+ 0002:00000f2f       $N00034                    10005f2f     xppref32.exp
+ 0002:00000f3f       $N00035                    10005f3f     xppref32.exp
+ 0002:00000f58       $N00036                    10005f58     xppref32.exp
+ 0002:00000f69       $N00037                    10005f69     xppref32.exp
+ 0002:00000f7a       $N00038                    10005f7a     xppref32.exp
+ 0002:00000f84       $N00039                    10005f84     xppref32.exp
+ 0002:00000f9c       $N00040                    10005f9c     xppref32.exp
+ 0002:00000fab       $N00041                    10005fab     xppref32.exp
+ 0002:00000fbd       $N00042                    10005fbd     xppref32.exp
+ 0002:00000fd8       $N00043                    10005fd8     xppref32.exp
+ 0002:00001002       $N00044                    10006002     xppref32.exp
+ 0002:00001014       $N00045                    10006014     xppref32.exp
+ 0002:00001026       $N00046                    10006026     xppref32.exp
+ 0002:0000103a       $N00047                    1000603a     xppref32.exp
+ 0002:00001050       $N00048                    10006050     xppref32.exp
+ 0002:00001064       $N00049                    10006064     xppref32.exp
+ 0002:00001076       $N00050                    10006076     xppref32.exp
+ 0002:0000108a       $N00051                    1000608a     xppref32.exp
+ 0002:000010a0       $N00052                    100060a0     xppref32.exp
+ 0002:000010b3       $N00053                    100060b3     xppref32.exp
+ 0002:000010c4       $N00054                    100060c4     xppref32.exp
+ 0002:000010d5       $N00055                    100060d5     xppref32.exp
+ 0002:000010e7       $N00056                    100060e7     xppref32.exp
+ 0002:000010fe       $N00057                    100060fe     xppref32.exp
+ 0002:00001118       $N00058                    10006118     xppref32.exp
+ 0002:00001130       $N00059                    10006130     xppref32.exp
+ 0002:00001148       $N00060                    10006148     xppref32.exp
+ 0002:00001161       $N00061                    10006161     xppref32.exp
+ 0002:00001178       $N00062                    10006178     xppref32.exp
+ 0002:00001190       $N00063                    10006190     xppref32.exp
+ 0002:000011a0       $N00064                    100061a0     xppref32.exp
+ 0002:000011b1       $N00065                    100061b1     xppref32.exp
+ 0002:000011c2       $N00066                    100061c2     xppref32.exp
+ 0002:000011da       $N00067                    100061da     xppref32.exp
+ 0002:000011ea       $N00068                    100061ea     xppref32.exp
+ 0002:000011fa       $N00069                    100061fa     xppref32.exp
+ 0002:0000120e       $N00070                    1000620e     xppref32.exp
+ 0002:0000121e       $N00071                    1000621e     xppref32.exp
+ 0002:0000122d       $N00072                    1000622d     xppref32.exp
+ 0002:0000123c       $N00073                    1000623c     xppref32.exp
+ 0002:0000124a       $N00074                    1000624a     xppref32.exp
+ 0002:0000125e       $N00075                    1000625e     xppref32.exp
+ 0002:0000126e       $N00076                    1000626e     xppref32.exp
+ 0002:0000151a       .idata$6                   1000651a     libnspr21:libnspr21.dll
+ 0002:000015d0       .idata$6                   100065d0     libplds21:libplds21.dll
+ 0002:0000176c       .idata$6                   1000676c     js3240:js3240.dll
+ 0002:00001786       .idata$6                   10006786     user32:USER32.dll
+ 0002:000017e0       .idata$6                   100067e0     vcruntime:VCRUNTIME140.dll
+ 0002:0000197c       .idata$6                   1000697c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000199e       .idata$6                   1000699e     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000019c0       .idata$6                   100069c0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000019e0       .idata$6                   100069e0     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0002:00001a02       .idata$6                   10006a02     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00001a28       .idata$6                   10006a28     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00001af6       .idata$6                   10006af6     kernel32:KERNEL32.dll
+ 0003:00000000       _pref_HashAllocOps         10007000     prefapi.obj
+ 0003:00000010       _global_class              10007010     prefapi.obj
+ 0003:00000058       _autoconf_methods          10007058     prefapi.obj
+ 0003:000000e8       _autoconf_class            100070e8     prefapi.obj
+ 0003:000001b4       _m_filename                100071b4     prefapi.obj
+ 0003:000001b8       _m_lifilename              100071b8     prefapi.obj
+ 0003:000001bc       _m_Callbacks               100071bc     prefapi.obj
+ 0003:000001c0       _m_ErrorOpeningUserPrefs   100071c0     prefapi.obj
+ 0003:000001c4       _m_CallbacksEnabled        100071c4     prefapi.obj
+ 0003:000001c8       _m_IsAnyPrefLocked         100071c8     prefapi.obj
+ 0003:000001cc       _m_HashTable               100071cc     prefapi.obj
+ 0003:000001d0       _autoconf_props            100071d0     prefapi.obj
+ 0003:000001e0       ?count@?1??pref_BranchCallback@@9@9 100071e0     prefapi.obj
+ 0003:000001e4       ?__proc_attached@@3HA      100071e4     MSVCRT:dll_dllmain.obj
+ 0003:000001f8       ?is_initialized_as_dll@@3_NA 100071f8     MSVCRT:utility.obj
+ 0003:000001f9       ?module_local_atexit_table_initialized@@3_NA 100071f9     MSVCRT:utility.obj
+ 0003:000001fc       ?module_local_atexit_table@@3U_onexit_table_t@@A 100071fc     MSVCRT:utility.obj
+ 0003:00000208       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 10007208     MSVCRT:utility.obj
+ 0004:00000060       $R000000                   10008060     xppref32.res

@@ -1,0 +1,401 @@
+ libplc21
+
+ Timestamp is 6b22b2b3 (Wed Dec 16 17:48:03 2026)
+
+ Preferred load address is 30000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00001f21H .text$mn                CODE
+ 0002:00000000 00000080H .idata$5                DATA
+ 0002:00000080 00000008H .00cfg                  DATA
+ 0002:00000088 00000004H .CRT$XCA                DATA
+ 0002:0000008c 00000004H .CRT$XCZ                DATA
+ 0002:00000090 00000004H .CRT$XIA                DATA
+ 0002:00000094 00000004H .CRT$XIZ                DATA
+ 0002:00000098 00000004H .CRT$XPA                DATA
+ 0002:0000009c 00000004H .CRT$XPZ                DATA
+ 0002:000000a0 00000004H .CRT$XTA                DATA
+ 0002:000000a4 00000004H .CRT$XTZ                DATA
+ 0002:000000a8 00000000H .gfids$y                DATA
+ 0002:000000a8 00000918H .rdata                  DATA
+ 0002:000009c0 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:000009c0 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:000009c0 00000004H .rdata$sxdata           DATA
+ 0002:000009c4 0000005cH .rdata$voltmd           DATA
+ 0002:00000a20 00000240H .rdata$zzzdbg           DATA
+ 0002:00000c60 00000004H .rtc$IAA                DATA
+ 0002:00000c64 00000004H .rtc$IZZ                DATA
+ 0002:00000c68 00000004H .rtc$TAA                DATA
+ 0002:00000c6c 00000004H .rtc$TZZ                DATA
+ 0002:00000c70 00000090H .xdata$x                DATA
+ 0002:00000d00 00000390H .edata                  DATA
+ 0002:00001090 00000064H .idata$2                DATA
+ 0002:000010f4 00000014H .idata$3                DATA
+ 0002:00001108 00000080H .idata$4                DATA
+ 0002:00001188 0000027eH .idata$6                DATA
+ 0003:00000000 000001a0H .data                   DATA
+ 0003:000001a0 00000060H .bss                    DATA
+ 0004:00000000 00000060H .rsrc$01                DATA
+ 0004:00000060 00000348H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___AbsoluteZero            00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table  00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table_size 00000000     <absolute>
+ 0000:00000000       ___arm64x_native_entrypoint 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata_count 00000000     <absolute>
+ 0000:00000000       ___dynamic_value_reloc_table 00000000     <absolute>
+ 0000:00000000       ___enclave_config          00000000     <absolute>
+ 0000:00000000       ___guard_check_icall_a64n_fptr 00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_count     00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_table     00000000     <absolute>
+ 0000:00000000       ___guard_fids_count        00000000     <absolute>
+ 0000:00000000       ___guard_fids_table        00000000     <absolute>
+ 0000:00000000       ___guard_iat_count         00000000     <absolute>
+ 0000:00000000       ___guard_iat_table         00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_count     00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_table     00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat    00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map         00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map_count   00000000     <absolute>
+ 0000:00000000       ___hybrid_image_info_bitfield 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points_count 00000000     <absolute>
+ 0000:00000001       ___safe_se_handler_count   00000001     <absolute>
+ 0000:00000100       ___guard_flags             00000100     <absolute>
+ 0000:00000000       ___ImageBase               30000000     <linker-defined>
+ 0001:00000000       _PL_strlen                 30001000 f   strlen.obj
+ 0001:00000020       _PL_strnlen                30001020 f   strlen.obj
+ 0001:00000050       _PL_strcpy                 30001050 f   strcpy.obj
+ 0001:00000090       _PL_strncpy                30001090 f   strcpy.obj
+ 0001:000000d0       _PL_strncpyz               300010d0 f   strcpy.obj
+ 0001:00000110       _PL_strdup                 30001110 f   strdup.obj
+ 0001:00000150       _PL_strfree                30001150 f   strdup.obj
+ 0001:00000160       _PL_strndup                30001160 f   strdup.obj
+ 0001:000001b0       _PL_strcat                 300011b0 f   strcat.obj
+ 0001:00000200       _PL_strcatn                30001200 f   strcat.obj
+ 0001:00000250       _PL_strncat                30001250 f   strcat.obj
+ 0001:00000290       _PL_strcmp                 30001290 f   strcmp.obj
+ 0001:000002d0       _PL_strncmp                300012d0 f   strcmp.obj
+ 0001:00000320       _PL_strcasecmp             30001320 f   strccmp.obj
+ 0001:00000390       _PL_strncasecmp            30001390 f   strccmp.obj
+ 0001:000003f0       _PL_strchr                 300013f0 f   strchr.obj
+ 0001:00000420       _PL_strnchr                30001420 f   strchr.obj
+ 0001:00000460       _PL_strnrchr               30001460 f   strchr.obj
+ 0001:000004b0       _PL_strrchr                300014b0 f   strchr.obj
+ 0001:000004e0       _PL_strnpbrk               300014e0 f   strpbrk.obj
+ 0001:00000530       _PL_strnprbrk              30001530 f   strpbrk.obj
+ 0001:00000590       _PL_strpbrk                30001590 f   strpbrk.obj
+ 0001:000005e0       _PL_strprbrk               300015e0 f   strpbrk.obj
+ 0001:00000640       _PL_strnrstr               30001640 f   strstr.obj
+ 0001:000006b0       _PL_strnstr                300016b0 f   strstr.obj
+ 0001:00000720       _PL_strrstr                30001720 f   strstr.obj
+ 0001:00000790       _PL_strstr                 30001790 f   strstr.obj
+ 0001:000007f0       _PL_strcaserstr            300017f0 f   strcstr.obj
+ 0001:00000860       _PL_strcasestr             30001860 f   strcstr.obj
+ 0001:000008c0       _PL_strncaserstr           300018c0 f   strcstr.obj
+ 0001:00000930       _PL_strncasestr            30001930 f   strcstr.obj
+ 0001:000009a0       _PL_Base64Decode           300019a0 f   base64.obj
+ 0001:00000a30       _PL_Base64Encode           30001a30 f   base64.obj
+ 0001:00000e20       _PL_FPrintError            30001e20 f   plerror.obj
+ 0001:00000e90       _PL_PrintError             30001e90 f   plerror.obj
+ 0001:00000f20       _PL_CreateOptState         30001f20 f   plgetopt.obj
+ 0001:00000fd0       _PL_DestroyOptState        30001fd0 f   plgetopt.obj
+ 0001:00000ff0       _PL_GetNextOpt             30001ff0 f   plgetopt.obj
+ 0001:000010e0       _PR_Malloc                 300020e0 f   libnspr21:libnspr21.dll
+ 0001:000010e6       _PR_Free                   300020e6 f   libnspr21:libnspr21.dll
+ 0001:000010ec       _PR_GetSpecialFD           300020ec f   libnspr21:libnspr21.dll
+ 0001:000010f2       _PR_fprintf                300020f2 f   libnspr21:libnspr21.dll
+ 0001:000010f8       _PR_GetError               300020f8 f   libnspr21:libnspr21.dll
+ 0001:000010fe       _PR_GetOSError             300020fe f   libnspr21:libnspr21.dll
+ 0001:00001104       _PR_Calloc                 30002104 f   libnspr21:libnspr21.dll
+ 0001:0000110a       _PR_SetError               3000210a f   libnspr21:libnspr21.dll
+ 0001:00001540       __DllMainCRTStartup@12     30002540 f   MSVCRT:dll_dllmain.obj
+ 0001:00001570       ___security_init_cookie    30002570 f   MSVCRT:gs_support.obj
+ 0001:00001620       _DllMain@12                30002620 f   MSVCRT:dll_dllmain_stub.obj
+ 0001:00001650       ?__scrt_initialize_type_info@@YAXXZ 30002650 f   MSVCRT:tncleanup.obj
+ 0001:00001660       ?__scrt_uninitialize_type_info@@YAXXZ 30002660 f   MSVCRT:tncleanup.obj
+ 0001:00001670       ___local_stdio_printf_options 30002670 f i MSVCRT:default_local_stdio_options.obj
+ 0001:00001680       ___local_stdio_scanf_options 30002680 f i MSVCRT:default_local_stdio_options.obj
+ 0001:00001690       ___scrt_initialize_default_local_stdio_options 30002690 f   MSVCRT:default_local_stdio_options.obj
+ 0001:00001700       ___scrt_acquire_startup_lock 30002700 f   MSVCRT:utility.obj
+ 0001:00001740       ___scrt_dllmain_after_initialize_c 30002740 f   MSVCRT:utility.obj
+ 0001:00001770       ___scrt_dllmain_before_initialize_c 30002770 f   MSVCRT:utility.obj
+ 0001:000017f0       ___scrt_dllmain_crt_thread_attach 300027f0 f   MSVCRT:utility.obj
+ 0001:00001810       ___scrt_dllmain_crt_thread_detach 30002810 f   MSVCRT:utility.obj
+ 0001:00001820       ___scrt_dllmain_exception_filter 30002820 f   MSVCRT:utility.obj
+ 0001:00001860       ___scrt_dllmain_uninitialize_c 30002860 f   MSVCRT:utility.obj
+ 0001:00001890       ___scrt_dllmain_uninitialize_critical 30002890 f   MSVCRT:utility.obj
+ 0001:000018a0       ___scrt_initialize_crt     300028a0 f   MSVCRT:utility.obj
+ 0001:000018e0       ___scrt_is_nonwritable_in_current_image 300028e0 f   MSVCRT:utility.obj
+ 0001:000019c0       ___scrt_release_startup_lock 300029c0 f   MSVCRT:utility.obj
+ 0001:000019e0       ___scrt_uninitialize_crt   300029e0 f   MSVCRT:utility.obj
+ 0001:00001a10       ___scrt_get_dyn_tls_init_callback 30002a10 f   MSVCRT:dyn_tls_init.obj
+ 0001:00001a20       ___scrt_fastfail           30002a20 f   MSVCRT:utility_desktop.obj
+ 0001:00001a30       __RTC_Initialize           30002a30 f   MSVCRT:initsect.obj
+ 0001:00001a60       __RTC_Terminate            30002a60 f   MSVCRT:initsect.obj
+ 0001:00001a90       __except_handler4          30002a90 f   MSVCRT:chandler4gs.obj
+ 0001:00001ac0       @_guard_check_icall_nop@4  30002ac0 f i MSVCRT:guard_support.obj
+ 0001:00001ad0       ___isa_available_init      30002ad0 f   MSVCRT:cpu_disp.obj
+ 0001:00001e00       __get_startup_argv_mode    30002e00 f   MSVCRT:argv_mode.obj
+ 0001:00001e10       ___scrt_is_ucrt_dll_in_use 30002e10 f   MSVCRT:ucrt_detection.obj
+ 0001:00001e20       @__security_check_cookie@4 30002e20 f   MSVCRT:secchk.obj
+ 0001:00001e30       ___report_gsfailure        30002e30 f   MSVCRT:gs_report.obj
+ 0001:00001e38       ___std_type_info_destroy_list 30002e38 f   vcruntime:VCRUNTIME140.dll
+ 0001:00001e3e       __except_handler4_common   30002e3e f   vcruntime:VCRUNTIME140.dll
+ 0001:00001e44       __initterm                 30002e44 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e4a       __initterm_e               30002e4a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e50       __seh_filter_dll           30002e50 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e56       __configure_narrow_argv    30002e56 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e5c       __initialize_narrow_environment 30002e5c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e62       __initialize_onexit_table  30002e62 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e68       __execute_onexit_table     30002e68 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e6e       __cexit                    30002e6e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00001e80       ___acrt_initialize         30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___acrt_thread_attach      30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___acrt_thread_detach      30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___acrt_uninitialize       30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___acrt_uninitialize_critical 30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___scrt_stub_for_acrt_initialize 30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___scrt_stub_for_acrt_thread_attach 30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___scrt_stub_for_acrt_thread_detach 30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___scrt_stub_for_acrt_uninitialize 30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___scrt_stub_for_acrt_uninitialize_critical 30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___vcrt_initialize         30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___vcrt_thread_attach      30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___vcrt_thread_detach      30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___vcrt_uninitialize       30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e80       ___vcrt_uninitialize_critical 30002e80 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e90       ___scrt_stub_for_is_c_termination_complete 30002e90 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001e90       __is_c_termination_complete 30002e90 f   MSVCRT:ucrt_stubs.obj
+ 0001:00001ea0       __filter_x86_sse2_floating_point_exception 30002ea0 f   MSVCRT:x86_exception_filter.obj
+ 0001:00001ea0       __filter_x86_sse2_floating_point_exception_default 30002ea0 f   MSVCRT:x86_exception_filter.obj
+ 0002:00000000       __imp__InitializeSListHead@4 30003000     kernel32:KERNEL32.dll
+ 0002:00000004       __imp__DisableThreadLibraryCalls@4 30003004     kernel32:KERNEL32.dll
+ 0002:00000008       __imp__GetSystemTimeAsFileTime@4 30003008     kernel32:KERNEL32.dll
+ 0002:0000000c       __imp__GetCurrentThreadId@0 3000300c     kernel32:KERNEL32.dll
+ 0002:00000010       __imp__GetCurrentProcessId@0 30003010     kernel32:KERNEL32.dll
+ 0002:00000014       __imp__IsProcessorFeaturePresent@4 30003014     kernel32:KERNEL32.dll
+ 0002:00000018       __imp__QueryPerformanceCounter@4 30003018     kernel32:KERNEL32.dll
+ 0002:0000001c       \177KERNEL32_NULL_THUNK_DATA 3000301c     kernel32:KERNEL32.dll
+ 0002:00000020       __imp___except_handler4_common 30003020     vcruntime:VCRUNTIME140.dll
+ 0002:00000024       __imp____std_type_info_destroy_list 30003024     vcruntime:VCRUNTIME140.dll
+ 0002:00000028       \177VCRUNTIME140_NULL_THUNK_DATA 30003028     vcruntime:VCRUNTIME140.dll
+ 0002:0000002c       __imp__free                3000302c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000030       __imp__malloc              30003030     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000034       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 30003034     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000038       __imp___configure_narrow_argv 30003038     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000003c       __imp___initialize_onexit_table 3000303c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000040       __imp___execute_onexit_table 30003040     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000044       __imp___cexit              30003044     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000048       __imp___initterm           30003048     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000004c       __imp___initterm_e         3000304c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000050       __imp___seh_filter_dll     30003050     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000054       __imp___initialize_narrow_environment 30003054     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000058       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 30003058     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000005c       __imp__PR_GetError         3000305c     libnspr21:libnspr21.dll
+ 0002:00000060       __imp__PR_SetError         30003060     libnspr21:libnspr21.dll
+ 0002:00000064       __imp__PR_Calloc           30003064     libnspr21:libnspr21.dll
+ 0002:00000068       __imp__PR_GetOSError       30003068     libnspr21:libnspr21.dll
+ 0002:0000006c       __imp__PR_Malloc           3000306c     libnspr21:libnspr21.dll
+ 0002:00000070       __imp__PR_fprintf          30003070     libnspr21:libnspr21.dll
+ 0002:00000074       __imp__PR_GetSpecialFD     30003074     libnspr21:libnspr21.dll
+ 0002:00000078       __imp__PR_Free             30003078     libnspr21:libnspr21.dll
+ 0002:0000007c       \177libnspr21_NULL_THUNK_DATA 3000307c     libnspr21:libnspr21.dll
+ 0002:00000080       ___guard_check_icall_fptr  30003080     MSVCRT:guard_support.obj
+ 0002:00000084       ___castguard_check_failure_os_handled_fptr 30003084     MSVCRT:guard_support.obj
+ 0002:00000088       ___xc_a                    30003088     MSVCRT:initializers.obj
+ 0002:0000008c       ___xc_z                    3000308c     MSVCRT:initializers.obj
+ 0002:00000090       ___xi_a                    30003090     MSVCRT:initializers.obj
+ 0002:00000094       ___xi_z                    30003094     MSVCRT:initializers.obj
+ 0002:00000098       ___xp_a                    30003098     MSVCRT:initializers.obj
+ 0002:0000009c       ___xp_z                    3000309c     MSVCRT:initializers.obj
+ 0002:000000a0       ___xt_a                    300030a0     MSVCRT:initializers.obj
+ 0002:000000a4       ___xt_z                    300030a4     MSVCRT:initializers.obj
+ 0002:00000128       ??_C@_0EB@NFPJKBDG@ABCDEFGHIJKLMNOPQRSTUVWXYZabcdef@ 30003128     base64.obj
+ 0002:0000016c       ??_C@_0BH@FIPFNPJO@PR_OUT_OF_MEMORY_ERROR@ 3000316c     plerror.obj
+ 0002:00000184       ??_C@_0BI@ENLLGGLM@PR_BAD_DESCRIPTOR_ERROR@ 30003184     plerror.obj
+ 0002:0000019c       ??_C@_0BF@DJMHHJ@PR_WOULD_BLOCK_ERROR@ 3000319c     plerror.obj
+ 0002:000001b4       ??_C@_0BG@JIJKGMHI@PR_ACCESS_FAULT_ERROR@ 300031b4     plerror.obj
+ 0002:000001cc       ??_C@_0BI@EMEEFLAG@PR_INVALID_METHOD_ERROR@ 300031cc     plerror.obj
+ 0002:000001e4       ??_C@_0BI@NBFLFCJE@PR_ILLEGAL_ACCESS_ERROR@ 300031e4     plerror.obj
+ 0002:000001fc       ??_C@_0BB@NHOCCNPK@PR_UNKNOWN_ERROR@ 300031fc     plerror.obj
+ 0002:00000210       ??_C@_0BL@JMMNMKEM@PR_PENDING_INTERRUPT_ERROR@ 30003210     plerror.obj
+ 0002:0000022c       ??_C@_0BJ@LCONFCBJ@PR_NOT_IMPLEMENTED_ERROR@ 3000322c     plerror.obj
+ 0002:00000248       ??_C@_0M@IIEBDIJ@PR_IO_ERROR@ 30003248     plerror.obj
+ 0002:00000254       ??_C@_0BE@PKCOLELC@PR_IO_TIMEOUT_ERROR@ 30003254     plerror.obj
+ 0002:00000268       ??_C@_0BE@BOJHBFEB@PR_IO_PENDING_ERROR@ 30003268     plerror.obj
+ 0002:0000027c       ??_C@_0BI@IICBONIB@PR_DIRECTORY_OPEN_ERROR@ 3000327c     plerror.obj
+ 0002:00000294       ??_C@_0BK@NPCIDKHD@PR_INVALID_ARGUMENT_ERROR@ 30003294     plerror.obj
+ 0002:000002b0       ??_C@_0BP@KMAGDDOD@PR_ADDRESS_NOT_AVAILABLE_ERROR@ 300032b0     plerror.obj
+ 0002:000002d0       ??_C@_0BP@BOOAAEBP@PR_ADDRESS_NOT_SUPPORTED_ERROR@ 300032d0     plerror.obj
+ 0002:000002f0       ??_C@_0BG@MHCGDHJB@PR_IS_CONNECTED_ERROR@ 300032f0     plerror.obj
+ 0002:00000308       ??_C@_0BF@EGHIJNDG@PR_BAD_ADDRESS_ERROR@ 30003308     plerror.obj
+ 0002:00000320       ??_C@_0BI@PHDFCMIK@PR_ADDRESS_IN_USE_ERROR@ 30003320     plerror.obj
+ 0002:00000338       ??_C@_0BJ@KOEOMEHK@PR_CONNECT_REFUSED_ERROR@ 30003338     plerror.obj
+ 0002:00000354       ??_C@_0BN@HNLOPDEP@PR_NETWORK_UNREACHABLE_ERROR@ 30003354     plerror.obj
+ 0002:00000374       ??_C@_0BJ@POLLEEMO@PR_CONNECT_TIMEOUT_ERROR@ 30003374     plerror.obj
+ 0002:00000390       ??_C@_0BH@GGMFOLIO@PR_NOT_CONNECTED_ERROR@ 30003390     plerror.obj
+ 0002:000003a8       ??_C@_0BG@ENHNOIHH@PR_LOAD_LIBRARY_ERROR@ 300033a8     plerror.obj
+ 0002:000003c0       ??_C@_0BI@MGNAFENB@PR_UNLOAD_LIBRARY_ERROR@ 300033c0     plerror.obj
+ 0002:000003d8       ??_C@_0BF@DLCBKNJ@PR_FIND_SYMBOL_ERROR@ 300033d8     plerror.obj
+ 0002:000003f0       ??_C@_0CA@IHAMLFHO@PR_INSUFFICIENT_RESOURCES_ERROR@ 300033f0     plerror.obj
+ 0002:00000410       ??_C@_0BK@IOKJHCEH@PR_DIRECTORY_LOOKUP_ERROR@ 30003410     plerror.obj
+ 0002:0000042c       ??_C@_0BD@EECDKIKK@PR_TPD_RANGE_ERROR@ 3000342c     plerror.obj
+ 0002:00000440       ??_C@_0BO@DGDPCPNB@PR_PROC_DESC_TABLE_FULL_ERROR@ 30003440     plerror.obj
+ 0002:00000460       ??_C@_0BN@CCGNEPKO@PR_SYS_DESC_TABLE_FULL_ERROR@ 30003460     plerror.obj
+ 0002:00000480       ??_C@_0BE@GEINCDMB@PR_NOT_SOCKET_ERROR@ 30003480     plerror.obj
+ 0002:00000494       ??_C@_0BI@OJKLKLGO@PR_NOT_TCP_SOCKET_ERROR@ 30003494     plerror.obj
+ 0002:000004ac       ??_C@_0CB@DPABOJKF@PR_SOCKET_ADDRESS_IS_BOUND_ERROR@ 300034ac     plerror.obj
+ 0002:000004d0       ??_C@_0BK@KKFBPOMM@PR_NO_ACCESS_RIGHTS_ERROR@ 300034d0     plerror.obj
+ 0002:000004ec       ??_C@_0CB@HACLBFJJ@PR_OPERATION_NOT_SUPPORTED_ERROR@ 300034ec     plerror.obj
+ 0002:00000510       ??_C@_0CA@JOBHDIJJ@PR_PROTOCOL_NOT_SUPPORTED_ERROR@ 30003510     plerror.obj
+ 0002:00000530       ??_C@_0BF@NHJFHMN@PR_REMOTE_FILE_ERROR@ 30003530     plerror.obj
+ 0002:00000548       ??_C@_0BJ@LJJJAKMH@PR_BUFFER_OVERFLOW_ERROR@ 30003548     plerror.obj
+ 0002:00000564       ??_C@_0BH@LJGHJLEA@PR_CONNECT_RESET_ERROR@ 30003564     plerror.obj
+ 0002:0000057c       ??_C@_0P@IIMFMOJO@PR_RANGE_ERROR@ 3000357c     plerror.obj
+ 0002:0000058c       ??_C@_0BC@HICOAGKN@PR_DEADLOCK_ERROR@ 3000358c     plerror.obj
+ 0002:000005a0       ??_C@_0BI@NBDHAGFO@PR_FILE_IS_LOCKED_ERROR@ 300035a0     plerror.obj
+ 0002:000005b8       ??_C@_0BG@IOGEIINN@PR_FILE_TOO_BIG_ERROR@ 300035b8     plerror.obj
+ 0002:000005d0       ??_C@_0BJ@FNBFOJAP@PR_NO_DEVICE_SPACE_ERROR@ 300035d0     plerror.obj
+ 0002:000005ec       ??_C@_0O@HNNMNKHL@PR_PIPE_ERROR@ 300035ec     plerror.obj
+ 0002:000005fc       ??_C@_0BI@DNEJPDEL@PR_NO_SEEK_DEVICE_ERROR@ 300035fc     plerror.obj
+ 0002:00000614       ??_C@_0BG@CLAKAMAB@PR_IS_DIRECTORY_ERROR@ 30003614     plerror.obj
+ 0002:0000062c       ??_C@_0O@JDAMEONP@PR_LOOP_ERROR@ 3000362c     plerror.obj
+ 0002:0000063c       ??_C@_0BH@DMCMABKH@PR_NAME_TOO_LONG_ERROR@ 3000363c     plerror.obj
+ 0002:00000654       ??_C@_0BI@EHCNLOKJ@PR_FILE_NOT_FOUND_ERROR@ 30003654     plerror.obj
+ 0002:0000066c       ??_C@_0BH@IKOJNABO@PR_NOT_DIRECTORY_ERROR@ 3000366c     plerror.obj
+ 0002:00000684       ??_C@_0BO@JLEJBCJB@PR_READ_ONLY_FILESYSTEM_ERROR@ 30003684     plerror.obj
+ 0002:000006a4       ??_C@_0BN@DBOBHACA@PR_DIRECTORY_NOT_EMPTY_ERROR@ 300036a4     plerror.obj
+ 0002:000006c4       ??_C@_0BM@KKMHGOEI@PR_FILESYSTEM_MOUNTED_ERROR@ 300036c4     plerror.obj
+ 0002:000006e0       ??_C@_0BJ@MIAJHCKK@PR_NOT_SAME_DEVICE_ERROR@ 300036e0     plerror.obj
+ 0002:000006fc       ??_C@_0BN@LLNBKPDD@PR_DIRECTORY_CORRUPTED_ERROR@ 300036fc     plerror.obj
+ 0002:0000071c       ??_C@_0BF@EBBFLHEF@PR_FILE_EXISTS_ERROR@ 3000371c     plerror.obj
+ 0002:00000734       ??_C@_0BP@GFMDKCHK@PR_MAX_DIRECTORY_ENTRIES_ERROR@ 30003734     plerror.obj
+ 0002:00000754       ??_C@_0BO@ENPHICBC@PR_INVALID_DEVICE_STATE_ERROR@ 30003754     plerror.obj
+ 0002:00000774       ??_C@_0BK@PJPMAKMB@PR_DEVICE_IS_LOCKED_ERROR@ 30003774     plerror.obj
+ 0002:00000790       ??_C@_0BH@LGKOJIDJ@PR_NO_MORE_FILES_ERROR@ 30003790     plerror.obj
+ 0002:000007a8       ??_C@_0BF@HKCHOPHF@PR_END_OF_FILE_ERROR@ 300037a8     plerror.obj
+ 0002:000007c0       ??_C@_0BD@BBMFIBK@PR_FILE_SEEK_ERROR@ 300037c0     plerror.obj
+ 0002:000007d4       ??_C@_0BG@INEGMOJM@PR_FILE_IS_BUSY_ERROR@ 300037d4     plerror.obj
+ 0002:000007ec       ??_C@_0BF@BPNNHPNH@PR_IN_PROGRESS_ERROR@ 300037ec     plerror.obj
+ 0002:00000804       ??_C@_0BL@HKKPADFH@PR_ALREADY_INITIATED_ERROR@ 30003804     plerror.obj
+ 0002:00000820       ??_C@_0BF@OBGDOLCP@PR_GROUP_EMPTY_ERROR@ 30003820     plerror.obj
+ 0002:00000838       ??_C@_0BH@MGAKFEHF@PR_INVALID_STATE_ERROR@ 30003838     plerror.obj
+ 0002:00000850       ??_C@_0N@LMPNLMHC@PR_MAX_ERROR@ 30003850     plerror.obj
+ 0002:00000860       ??_C@_04PFAOODAA@?$CFs?3?5@ 30003860     plerror.obj
+ 0002:00000868       ??_C@_0CB@LBGGCFM@?5?$CI?$CFd?$CJOUT?5OF?5RANGE?0?5oserror?5?$DN?5?$CFd?6@ 30003868     plerror.obj
+ 0002:0000088c       ??_C@_0BG@DAKBBGE@?$CFs?$CI?$CFd?$CJ?0?5oserror?5?$DN?5?$CFd?6@ 3000388c     plerror.obj
+ 0002:000008a4       __pDefaultRawDllMain       300038a4     MSVCRT:dll_dllmain.obj
+ 0002:000008a4       __pRawDllMain              300038a4     MSVCRT:dll_dllmain.obj
+ 0002:000008a8       __load_config_used         300038a8     MSVCRT:loadcfg.obj
+ 0002:000009c0       ___safe_se_handler_table   300039c0     <linker-defined>
+ 0002:000009c4       ___volatile_metadata       300039c4     <linker-defined>
+ 0002:00000c60       ___rtc_iaa                 30003c60     MSVCRT:initsect.obj
+ 0002:00000c64       ___rtc_izz                 30003c64     MSVCRT:initsect.obj
+ 0002:00000c68       ___rtc_taa                 30003c68     MSVCRT:initsect.obj
+ 0002:00000c6c       ___rtc_tzz                 30003c6c     MSVCRT:initsect.obj
+ 0002:00001090       __IMPORT_DESCRIPTOR_libnspr21 30004090     libnspr21:libnspr21.dll
+ 0002:000010a4       __IMPORT_DESCRIPTOR_KERNEL32 300040a4     kernel32:KERNEL32.dll
+ 0002:000010b8       __IMPORT_DESCRIPTOR_VCRUNTIME140 300040b8     vcruntime:VCRUNTIME140.dll
+ 0002:000010cc       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 300040cc     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000010e0       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 300040e0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000010f4       __NULL_IMPORT_DESCRIPTOR   300040f4     libnspr21:libnspr21.dll
+ 0003:00000120       ___scrt_native_dllmain_reason 30005120     MSVCRT:utility.obj
+ 0003:00000140       ___security_cookie         30005140     MSVCRT:gs_cookie.obj
+ 0003:00000180       ___security_cookie_complement 30005180     MSVCRT:gs_cookie.obj
+ 0003:00000188       ___isa_enabled             30005188     MSVCRT:cpu_disp.obj
+ 0003:00000190       ___isa_inverted            30005190     MSVCRT:cpu_disp.obj
+ 0003:00000198       ___scrt_ucrt_dll_is_in_use 30005198     MSVCRT:ucrt_stubs.obj
+ 0003:000001b0       ?__type_info_root_node@@3U__type_info_node@@A 300051b0     MSVCRT:tncleanup.obj
+ 0003:000001b8       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA 300051b8     MSVCRT:default_local_stdio_options.obj
+ 0003:000001c0       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 300051c0     MSVCRT:default_local_stdio_options.obj
+ 0003:000001c8       ___scrt_current_native_startup_state 300051c8     MSVCRT:utility.obj
+ 0003:000001cc       ___scrt_native_startup_lock 300051cc     MSVCRT:utility.obj
+ 0003:000001ec       ___scrt_debugger_hook_flag 300051ec     MSVCRT:utility_desktop.obj
+ 0003:000001f0       ___isa_available           300051f0     MSVCRT:cpu_disp.obj
+ 0003:000001f4       ___favor                   300051f4     MSVCRT:cpu_disp.obj
+ 0003:000001f8       ___avx10_version           300051f8     MSVCRT:cpu_disp.obj
+ 0003:000001fc       ___dyn_tls_init_callback   300051fc     <common>
+
+ entry point at        0001:00001540
+
+ Static symbols
+
+ 0001:00000b60       _codetovalue               30001b60 f   base64.obj
+ 0001:00000bb0       _decode                    30001bb0 f   base64.obj
+ 0001:00001110       ?dllmain_crt_dispatch@@YGHQAUHINSTANCE__@@KQAX@Z 30002110 f   MSVCRT:dll_dllmain.obj
+ 0001:0000116c       $LN9                       3000216c     MSVCRT:dll_dllmain.obj
+ 0001:00001180       ?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 30002180 f   MSVCRT:dll_dllmain.obj
+ 0001:000012d0       ?dllmain_crt_process_detach@@YAH_N@Z 300022d0 f   MSVCRT:dll_dllmain.obj
+ 0001:000013d0       ?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 300023d0 f   MSVCRT:dll_dllmain.obj
+ 0001:00001510       ?dllmain_raw@@YGHQAUHINSTANCE__@@KQAX@Z 30002510 f   MSVCRT:dll_dllmain.obj
+ 0001:000016b0       ?find_pe_section@@YAPAU_IMAGE_SECTION_HEADER@@QAEI@Z 300026b0 f   MSVCRT:utility.obj
+ 0002:000000a8       _uc                        300030a8     strccmp.obj
+ 0002:00000c70       __sehtable$?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 30003c70     MSVCRT:dll_dllmain.obj
+ 0002:00000c90       __sehtable$?dllmain_crt_process_detach@@YAH_N@Z 30003c90     MSVCRT:dll_dllmain.obj
+ 0002:00000cb8       __sehtable$?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 30003cb8     MSVCRT:dll_dllmain.obj
+ 0002:00000cd8       __sehtable$___scrt_is_nonwritable_in_current_image 30003cd8     MSVCRT:utility.obj
+ 0002:00000d00       .edata                     30003d00     libplc21.exp
+ 0002:00000d28       rgpv                       30003d28     libplc21.exp
+ 0002:00000dc0       rgszName                   30003dc0     libplc21.exp
+ 0002:00000e58       rgwOrd                     30003e58     libplc21.exp
+ 0002:00000ea4       szName                     30003ea4     libplc21.exp
+ 0002:00000eb1       $N00001                    30003eb1     libplc21.exp
+ 0002:00000ec1       $N00002                    30003ec1     libplc21.exp
+ 0002:00000ed1       $N00003                    30003ed1     libplc21.exp
+ 0002:00000ee3       $N00004                    30003ee3     libplc21.exp
+ 0002:00000ef6       $N00005                    30003ef6     libplc21.exp
+ 0002:00000f05       $N00006                    30003f05     libplc21.exp
+ 0002:00000f13       $N00007                    30003f13     libplc21.exp
+ 0002:00000f21       $N00008                    30003f21     libplc21.exp
+ 0002:00000f2f       $N00009                    30003f2f     libplc21.exp
+ 0002:00000f3e       $N00010                    30003f3e     libplc21.exp
+ 0002:00000f4c       $N00011                    30003f4c     libplc21.exp
+ 0002:00000f56       $N00012                    30003f56     libplc21.exp
+ 0002:00000f61       $N00013                    30003f61     libplc21.exp
+ 0002:00000f6b       $N00014                    30003f6b     libplc21.exp
+ 0002:00000f75       $N00015                    30003f75     libplc21.exp
+ 0002:00000f7f       $N00016                    30003f7f     libplc21.exp
+ 0002:00000f89       $N00017                    30003f89     libplc21.exp
+ 0002:00000f94       $N00018                    30003f94     libplc21.exp
+ 0002:00000f9e       $N00019                    30003f9e     libplc21.exp
+ 0002:00000fad       $N00020                    30003fad     libplc21.exp
+ 0002:00000fbd       $N00021                    30003fbd     libplc21.exp
+ 0002:00000fcc       $N00022                    30003fcc     libplc21.exp
+ 0002:00000fd7       $N00023                    30003fd7     libplc21.exp
+ 0002:00000fe2       $N00024                    30003fe2     libplc21.exp
+ 0002:00000fed       $N00025                    30003fed     libplc21.exp
+ 0002:00000ff8       $N00026                    30003ff8     libplc21.exp
+ 0002:00001004       $N00027                    30004004     libplc21.exp
+ 0002:0000100f       $N00028                    3000400f     libplc21.exp
+ 0002:0000101a       $N00029                    3000401a     libplc21.exp
+ 0002:00001026       $N00030                    30004026     libplc21.exp
+ 0002:00001033       $N00031                    30004033     libplc21.exp
+ 0002:0000103f       $N00032                    3000403f     libplc21.exp
+ 0002:0000104b       $N00033                    3000404b     libplc21.exp
+ 0002:00001056       $N00034                    30004056     libplc21.exp
+ 0002:00001061       $N00035                    30004061     libplc21.exp
+ 0002:0000106d       $N00036                    3000406d     libplc21.exp
+ 0002:00001078       $N00037                    30004078     libplc21.exp
+ 0002:00001083       $N00038                    30004083     libplc21.exp
+ 0002:000011f6       .idata$6                   300041f6     libnspr21:libnspr21.dll
+ 0002:000012b2       .idata$6                   300042b2     kernel32:KERNEL32.dll
+ 0002:000012fa       .idata$6                   300042fa     vcruntime:VCRUNTIME140.dll
+ 0002:000013c4       .idata$6                   300043c4     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000013e4       .idata$6                   300043e4     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000000       _base                      30005000     base64.obj
+ 0003:00000008       ?tags@?1??PL_FPrintError@@9@9 30005008     plerror.obj
+ 0003:000001a0       ?fd@?1??PL_PrintError@@9@9 300051a0     plerror.obj
+ 0003:000001a4       _static_Nul                300051a4     plgetopt.obj
+ 0003:000001a8       ?__proc_attached@@3HA      300051a8     MSVCRT:dll_dllmain.obj
+ 0003:000001d0       ?is_initialized_as_dll@@3_NA 300051d0     MSVCRT:utility.obj
+ 0003:000001d1       ?module_local_atexit_table_initialized@@3_NA 300051d1     MSVCRT:utility.obj
+ 0003:000001d4       ?module_local_atexit_table@@3U_onexit_table_t@@A 300051d4     MSVCRT:utility.obj
+ 0003:000001e0       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 300051e0     MSVCRT:utility.obj
+ 0004:00000060       $R000000                   30006060     plc.res

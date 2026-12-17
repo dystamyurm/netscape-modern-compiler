@@ -1,0 +1,1801 @@
+ libnspr21
+
+ Timestamp is 6b22b28c (Wed Dec 16 17:47:24 2026)
+
+ Preferred load address is 30000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 0001bfd1H .text$mn                CODE
+ 0002:00000000 000002c4H .idata$5                DATA
+ 0002:000002c4 00000008H .00cfg                  DATA
+ 0002:000002cc 00000004H .CRT$XCA                DATA
+ 0002:000002d0 00000004H .CRT$XCZ                DATA
+ 0002:000002d4 00000004H .CRT$XIA                DATA
+ 0002:000002d8 00000004H .CRT$XIZ                DATA
+ 0002:000002dc 00000004H .CRT$XLA                DATA
+ 0002:000002e0 00000004H .CRT$XLZ                DATA
+ 0002:000002e4 00000004H .CRT$XPA                DATA
+ 0002:000002e8 00000004H .CRT$XPZ                DATA
+ 0002:000002ec 00000004H .CRT$XTA                DATA
+ 0002:000002f0 00000010H .CRT$XTZ                DATA
+ 0002:000002f4 00000000H .gfids$y                DATA
+ 0002:00000300 00000c80H .rdata                  DATA
+ 0002:00000f80 00000000H .rdata$CastGuardVftablesA DATA
+ 0002:00000f80 00000000H .rdata$CastGuardVftablesC DATA
+ 0002:00000f80 00000018H .rdata$T                DATA
+ 0002:00000f98 00000004H .rdata$sxdata           DATA
+ 0002:00000f9c 00000064H .rdata$voltmd           DATA
+ 0002:00001000 000002b0H .rdata$zzzdbg           DATA
+ 0002:000012b0 00000004H .rtc$IAA                DATA
+ 0002:000012b4 00000004H .rtc$IZZ                DATA
+ 0002:000012b8 00000004H .rtc$TAA                DATA
+ 0002:000012bc 00000004H .rtc$TZZ                DATA
+ 0002:000012c0 00000004H .tls                    DATA
+ 0002:000012c4 00000014H .tls$                   DATA
+ 0002:000012d8 00000008H .tls$ZZZ                DATA
+ 0002:000012e0 00000090H .xdata$x                DATA
+ 0002:00001370 00001e70H .edata                  DATA
+ 0002:000031e0 00000104H .idata$2                DATA
+ 0002:000032e4 00000014H .idata$3                DATA
+ 0002:000032f8 000002c4H .idata$4                DATA
+ 0002:000035bc 00000a1cH .idata$6                DATA
+ 0003:00000000 00000440H .data                   DATA
+ 0003:00000440 00000b7cH .bss                    DATA
+ 0004:00000000 00000060H .rsrc$01                DATA
+ 0004:00000060 00000348H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___AbsoluteZero            00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table  00000000     <absolute>
+ 0000:00000000       ___arm64x_extra_rfe_table_size 00000000     <absolute>
+ 0000:00000000       ___arm64x_native_entrypoint 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata 00000000     <absolute>
+ 0000:00000000       ___arm64x_redirection_metadata_count 00000000     <absolute>
+ 0000:00000000       ___dynamic_value_reloc_table 00000000     <absolute>
+ 0000:00000000       ___enclave_config          00000000     <absolute>
+ 0000:00000000       ___guard_check_icall_a64n_fptr 00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_count     00000000     <absolute>
+ 0000:00000000       ___guard_eh_cont_table     00000000     <absolute>
+ 0000:00000000       ___guard_fids_count        00000000     <absolute>
+ 0000:00000000       ___guard_fids_table        00000000     <absolute>
+ 0000:00000000       ___guard_iat_count         00000000     <absolute>
+ 0000:00000000       ___guard_iat_table         00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_count     00000000     <absolute>
+ 0000:00000000       ___guard_longjmp_table     00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_delayload_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat    00000000     <absolute>
+ 0000:00000000       ___hybrid_auxiliary_iat_copy 00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map         00000000     <absolute>
+ 0000:00000000       ___hybrid_code_map_count   00000000     <absolute>
+ 0000:00000000       ___hybrid_image_info_bitfield 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points 00000000     <absolute>
+ 0000:00000000       ___x64_code_ranges_to_entry_points_count 00000000     <absolute>
+ 0000:00000001       ___safe_se_handler_count   00000001     <absolute>
+ 0000:0000002c       __tls_array                0000002c     <absolute>
+ 0000:00000100       ___guard_flags             00000100     <absolute>
+ 0000:00000000       ___ImageBase               30000000     <linker-defined>
+ 0001:00000190       _PR_AddWaitFileDesc        30001190 f   prmwait.obj
+ 0001:00000310       _PR_CancelWaitFileDesc     30001310 f   prmwait.obj
+ 0001:000003f0       _PR_CancelWaitGroup        300013f0 f   prmwait.obj
+ 0001:00000540       _PR_CreateWaitGroup        30001540 f   prmwait.obj
+ 0001:00000670       _PR_DestroyWaitGroup       30001670 f   prmwait.obj
+ 0001:000007a0       _PR_WaitRecvReady          300017a0 f   prmwait.obj
+ 0001:00000cb0       __PR_MapOptionName         30001cb0 f   prmapopt.obj
+ 0001:00000cf0       __PR_SocketGetSocketOption 30001cf0 f   prmapopt.obj
+ 0001:00000ec0       __PR_SocketSetSocketOption 30001ec0 f   prmapopt.obj
+ 0001:00001010       _PR_Accept                 30002010 f   priometh.obj
+ 0001:00001020       _PR_AcceptRead             30002020 f   priometh.obj
+ 0001:00001030       _PR_Available              30002030 f   priometh.obj
+ 0001:00001040       _PR_Available64            30002040 f   priometh.obj
+ 0001:00001050       _PR_Bind                   30002050 f   priometh.obj
+ 0001:00001060       _PR_Close                  30002060 f   priometh.obj
+ 0001:00001070       _PR_Connect                30002070 f   priometh.obj
+ 0001:00001080       _PR_GetDescType            30002080 f   priometh.obj
+ 0001:00001090       _PR_GetOpenFileInfo        30002090 f   priometh.obj
+ 0001:000010a0       _PR_GetOpenFileInfo64      300020a0 f   priometh.obj
+ 0001:000010b0       _PR_GetPeerName            300020b0 f   priometh.obj
+ 0001:000010c0       _PR_GetSockName            300020c0 f   priometh.obj
+ 0001:000010d0       _PR_GetSockOpt             300020d0 f   priometh.obj
+ 0001:000010e0       _PR_GetSocketOption        300020e0 f   priometh.obj
+ 0001:000010f0       _PR_Listen                 300020f0 f   priometh.obj
+ 0001:00001100       _PR_Read                   30002100 f   priometh.obj
+ 0001:00001110       _PR_Recv                   30002110 f   priometh.obj
+ 0001:00001120       _PR_RecvFrom               30002120 f   priometh.obj
+ 0001:00001130       _PR_Seek                   30002130 f   priometh.obj
+ 0001:00001140       _PR_Seek64                 30002140 f   priometh.obj
+ 0001:00001160       _PR_Send                   30002160 f   priometh.obj
+ 0001:00001170       _PR_SendTo                 30002170 f   priometh.obj
+ 0001:00001180       _PR_SetSockOpt             30002180 f   priometh.obj
+ 0001:00001190       _PR_SetSocketOption        30002190 f   priometh.obj
+ 0001:000011a0       _PR_Shutdown               300021a0 f   priometh.obj
+ 0001:000011b0       _PR_Sync                   300021b0 f   priometh.obj
+ 0001:000011c0       _PR_TransmitFile           300021c0 f   priometh.obj
+ 0001:000011d0       _PR_Write                  300021d0 f   priometh.obj
+ 0001:000011e0       _PR_Writev                 300021e0 f   priometh.obj
+ 0001:00001210       __PR_InvalidDesc           30002210 f   priometh.obj
+ 0001:00001230       __PR_InvalidInt            30002230 f   priometh.obj
+ 0001:00001230       __PR_InvalidStatus         30002230 f   priometh.obj
+ 0001:00001250       __PR_InvalidInt64          30002250 f   priometh.obj
+ 0001:00001680       _PR_CreateIOLayerStub      30002680 f   prlayer.obj
+ 0001:000016e0       _PR_GetDefaultIOMethods    300026e0 f   prlayer.obj
+ 0001:000016f0       _PR_GetIdentitiesLayer     300026f0 f   prlayer.obj
+ 0001:00001730       _PR_GetLayersIdentity      30002730 f   prlayer.obj
+ 0001:00001740       _PR_GetNameForIdentity     30002740 f   prlayer.obj
+ 0001:00001770       _PR_GetUniqueIdentity      30002770 f   prlayer.obj
+ 0001:000018e0       _PR_PopIOLayer             300028e0 f   prlayer.obj
+ 0001:00001990       _PR_PushIOLayer            30002990 f   prlayer.obj
+ 0001:00001a30       __PR_InitLayerCache        30002a30 f   prlayer.obj
+ 0001:00001a50       _pl_FDDestructor           30002a50 f   prlayer.obj
+ 0001:00001a80       _PR_Abort                  30002a80 f   prlog.obj
+ 0001:00001aa0       _PR_Assert                 30002aa0 f   prlog.obj
+ 0001:00001ad0       _PR_LogFlush               30002ad0 f   prlog.obj
+ 0001:00001bb0       _PR_LogPrint               30002bb0 f   prlog.obj
+ 0001:00001d70       _PR_NewLogModule           30002d70 f   prlog.obj
+ 0001:00001f10       _PR_SetLogBuffering        30002f10 f   prlog.obj
+ 0001:00001f60       _PR_SetLogFile             30002f60 f   prlog.obj
+ 0001:00001fe0       __PR_InitLog               30002fe0 f   prlog.obj
+ 0001:00002240       __PR_LogCleanup            30003240 f   prlog.obj
+ 0001:00002280       ___local_stdio_scanf_options 30003280 f i prlog.obj
+ 0001:00002290       _sscanf                    30003290 f i prlog.obj
+ 0001:000022c0       _PR_CloseFileMap           300032c0 f   prmmap.obj
+ 0001:000022d0       _PR_CreateFileMap          300032d0 f   prmmap.obj
+ 0001:00002330       _PR_MemMap                 30003330 f   prmmap.obj
+ 0001:00002350       _PR_MemUnmap               30003350 f   prmmap.obj
+ 0001:000028e0       _PR_smprintf               300038e0 f   prprf.obj
+ 0001:00002940       _PR_DestroyProcessAttr     30003940 f   prinit.obj
+ 0001:00002940       _PR_DestroySegment         30003940 f   prseg.obj
+ 0001:00002940       _PR_smprintf_free          30003940 f   prprf.obj
+ 0001:00002950       _PR_snprintf               30003950 f   prprf.obj
+ 0001:00002980       _PR_sprintf_append         30003980 f   prprf.obj
+ 0001:00002a00       _PR_sxprintf               30003a00 f   prprf.obj
+ 0001:00002a50       _PR_vsmprintf              30003a50 f   prprf.obj
+ 0001:00002ab0       _PR_vsnprintf              30003ab0 f   prprf.obj
+ 0001:00002b20       _PR_vsprintf_append        30003b20 f   prprf.obj
+ 0001:00002ba0       _PR_vsxprintf              30003ba0 f   prprf.obj
+ 0001:00002bf0       ___local_stdio_printf_options 30003bf0 f i prprf.obj
+ 0001:00003760       _printf                    30004760 f i prprf.obj
+ 0001:00003790       _sprintf                   30004790 f i prprf.obj
+ 0001:000042a0       _PR_sscanf                 300052a0 f   prscanf.obj
+ 0001:000044e0       _PR_fprintf                300054e0 f   prstdio.obj
+ 0001:00004530       _PR_vfprintf               30005530 f   prstdio.obj
+ 0001:00004720       _PR_CEnterMonitor          30005720 f   prcmon.obj
+ 0001:00004820       _PR_CExitMonitor           30005820 f   prcmon.obj
+ 0001:000048d0       _PR_CNotify                300058d0 f   prcmon.obj
+ 0001:00004950       _PR_CNotifyAll             30005950 f   prcmon.obj
+ 0001:000049d0       _PR_CWait                  300059d0 f   prcmon.obj
+ 0001:00004a60       __PR_InitCMon              30005a60 f   prcmon.obj
+ 0001:00004ae0       _PR_FindLibrary            30005ae0 f   prlink.obj
+ 0001:00004b10       _PR_FindSymbol             30005b10 f   prlink.obj
+ 0001:00004b40       _PR_FindSymbolAndLibrary   30005b40 f   prlink.obj
+ 0001:00004c50       _PR_FreeLibraryName        30005c50 f   prlink.obj
+ 0001:00004c60       _PR_GetLibraryName         30005c60 f   prlink.obj
+ 0001:00004cb0       _PR_GetLibraryPath         30005cb0 f   prlink.obj
+ 0001:00004d30       _PR_LoadLibrary            30005d30 f   prlink.obj
+ 0001:00004e20       _PR_LoadStaticLibrary      30005e20 f   prlink.obj
+ 0001:00004ee0       _PR_SetLibraryPath         30005ee0 f   prlink.obj
+ 0001:00004f60       _PR_UnloadLibrary          30005f60 f   prlink.obj
+ 0001:00005070       __PR_InitLinker            30006070 f   prlink.obj
+ 0001:00005240       _PR_Calloc                 30006240 f   prmem.obj
+ 0001:00005250       _PR_Free                   30006250 f   prmem.obj
+ 0001:00005260       _PR_Malloc                 30006260 f   prmem.obj
+ 0001:00005270       _PR_Realloc                30006270 f   prmem.obj
+ 0001:00005320       _PR_GetPageShift           30006320 f   prosdep.obj
+ 0001:00005340       _PR_GetPageSize            30006340 f   prosdep.obj
+ 0001:00005360       _PR_GetSegmentAccess       30006360 f   prseg.obj
+ 0001:00005370       _PR_GetSegmentSize         30006370 f   prseg.obj
+ 0001:00005380       _PR_GetSegmentVaddr        30006380 f   prseg.obj
+ 0001:00005380       _PR_GetThreadPriority      30006380 f   prcthr.obj
+ 0001:00005390       _PR_GrowSegment            30006390 f   prseg.obj
+ 0001:000053c0       _PR_MapSegment             300063c0 f   prseg.obj
+ 0001:000053d0       _PR_NewSegment             300063d0 f   prseg.obj
+ 0001:000053f0       @_guard_check_icall_nop@4  300063f0 f   MSVCRT:guard_support.obj
+ 0001:000053f0       _PR_BlockClockInterrupts   300063f0 f   prinit.obj
+ 0001:000053f0       _PR_UnblockClockInterrupts 300063f0 f   prinit.obj
+ 0001:000053f0       __PR_InitAtomic            300063f0 f   pratom.obj
+ 0001:000053f0       __PR_InitLocks             300063f0 f   prulock.obj
+ 0001:000053f0       __PR_InitSegs              300063f0 f   prseg.obj
+ 0001:000053f0       __PR_MD_MAKE_NONBLOCK      300063f0 f   ntio.obj
+ 0001:000053f0       __PR_Obsolete              300063f0 f   prinit.obj
+ 0001:00005400       _PR_CreateAlarm            30006400 f   pralarm.obj
+ 0001:000054a0       _PR_DestroyAlarm           300064a0 f   pralarm.obj
+ 0001:00005500       _PR_ResetAlarm             30006500 f   pralarm.obj
+ 0001:000055a0       _PR_SetAlarm               300065a0 f   pralarm.obj
+ 0001:000057f0       _PR_AtomicDecrement        300067f0 f   pratom.obj
+ 0001:00005800       _PR_AtomicIncrement        30006800 f   pratom.obj
+ 0001:00005810       _PR_AtomicSet              30006810 f   pratom.obj
+ 0001:000058b0       _PR_cnvtf                  300068b0 f   prdtoa.obj
+ 0001:00005ab0       _PR_dtoa                   30006ab0 f   prdtoa.obj
+ 0001:00006b60       _PR_strtod                 30007b60 f   prdtoa.obj
+ 0001:00007d80       __PR_InitDtoa              30008d80 f   prdtoa.obj
+ 0001:00008a10       _PR_GetEnv                 30009a10 f   prenv.obj
+ 0001:00008a60       __PR_InitEnv               30009a60 f   prenv.obj
+ 0001:00008a70       _PR_GetError               30009a70 f   prerror.obj
+ 0001:00008a80       _PR_GetErrorString         30009a80 f   prerror.obj
+ 0001:00008a90       _PR_GetErrorText           30009a90 f   prerror.obj
+ 0001:00008ac0       _PR_GetErrorTextLength     30009ac0 f   prerror.obj
+ 0001:00008ad0       _PR_GetOSError             30009ad0 f   prerror.obj
+ 0001:00008ae0       _PR_SetError               30009ae0 f   prerror.obj
+ 0001:00008b20       _PR_SetErrorText           30009b20 f   prerror.obj
+ 0001:00008b90       _PR_CallOnce               30009b90 f   prinit.obj
+ 0001:00008c30       _PR_Cleanup                30009c30 f   prinit.obj
+ 0001:00008d40       _PR_CreateProcess          30009d40 f   prinit.obj
+ 0001:00008d50       _PR_CreateProcessDetached  30009d50 f   prinit.obj
+ 0001:00008d90       _PR_DetachProcess          30009d90 f   prinit.obj
+ 0001:00008da0       _PR_DisableClockInterrupts 30009da0 f   prinit.obj
+ 0001:00008db0       _PR_Init                   30009db0 f   prinit.obj
+ 0001:00008db0       __PR_ImplicitInitialization 30009db0 f   prinit.obj
+ 0001:00008dc0       _PR_Initialize             30009dc0 f   prinit.obj
+ 0001:00008de0       _PR_Initialized            30009de0 f   prinit.obj
+ 0001:00008df0       _PR_KillProcess            30009df0 f   prinit.obj
+ 0001:00008e00       _PR_NewProcessAttr         30009e00 f   prinit.obj
+ 0001:00008e30       _PR_ProcessExit            30009e30 f   prinit.obj
+ 0001:00008e40       _PR_ResetProcessAttr       30009e40 f   prinit.obj
+ 0001:00008e60       _PR_SetStdioRedirect       30009e60 f   prinit.obj
+ 0001:00008ea0       _PR_VersionCheck           30009ea0 f   prinit.obj
+ 0001:00008ef0       _PR_WaitProcess            30009ef0 f   prinit.obj
+ 0001:00009030       _PR_IntervalNow            3000a030 f   prinrval.obj
+ 0001:00009050       _PR_IntervalToMicroseconds 3000a050 f   prinrval.obj
+ 0001:000090a0       _PR_IntervalToMilliseconds 3000a0a0 f   prinrval.obj
+ 0001:000090f0       _PR_IntervalToSeconds      3000a0f0 f   prinrval.obj
+ 0001:00009110       _PR_MicrosecondsToInterval 3000a110 f   prinrval.obj
+ 0001:000091a0       _PR_MillisecondsToInterval 3000a1a0 f   prinrval.obj
+ 0001:00009250       _PR_SecondsToInterval      3000a250 f   prinrval.obj
+ 0001:00009270       _PR_TicksPerSecond         3000a270 f   prinrval.obj
+ 0001:00009290       __PR_InitClock             3000a290 f   prinrval.obj
+ 0001:000092a0       _PR_CeilingLog2            3000a2a0 f   prlog2.obj
+ 0001:00009320       _PR_FloorLog2              3000a320 f   prlog2.obj
+ 0001:00009390       _LL_MaxInt                 3000a390 f   prlong.obj
+ 0001:000093a0       _LL_MinInt                 3000a3a0 f   prlong.obj
+ 0001:000093b0       _LL_Zero                   3000a3b0 f   prlong.obj
+ 0001:000096e0       _PR_CreateNetAddr          3000a6e0 f   prnetdb.obj
+ 0001:00009750       _PR_DestroyNetAddr         3000a750 f   prnetdb.obj
+ 0001:00009760       _PR_EnumerateHostEnt       3000a760 f   prnetdb.obj
+ 0001:000097c0       _PR_FamilyInet             3000a7c0 f   prnetdb.obj
+ 0001:000097d0       _PR_GetHostByAddr          3000a7d0 f   prnetdb.obj
+ 0001:00009870       _PR_GetHostByName          3000a870 f   prnetdb.obj
+ 0001:00009900       _PR_GetHostName            3000a900 f   prnetdb.obj
+ 0001:00009920       _PR_GetProtoByName         3000a920 f   prnetdb.obj
+ 0001:000099d0       _PR_GetProtoByNumber       3000a9d0 f   prnetdb.obj
+ 0001:00009a80       _PR_InitializeNetAddr      3000aa80 f   prnetdb.obj
+ 0001:00009af0       _PR_NetAddrSize            3000aaf0 f   prnetdb.obj
+ 0001:00009b10       _PR_NetAddrToString        3000ab10 f   prnetdb.obj
+ 0001:00009b70       _PR_SetIPv6Enable          3000ab70 f   prnetdb.obj
+ 0001:00009b90       _PR_StringToNetAddr        3000ab90 f   prnetdb.obj
+ 0001:00009be0       _PR_htonl                  3000abe0 f   prnetdb.obj
+ 0001:00009bf0       _PR_htonll                 3000abf0 f   prnetdb.obj
+ 0001:00009c10       _PR_htons                  3000ac10 f   prnetdb.obj
+ 0001:00009c20       _PR_ntohl                  3000ac20 f   prnetdb.obj
+ 0001:00009c30       _PR_ntohll                 3000ac30 f   prnetdb.obj
+ 0001:00009c50       _PR_ntohs                  3000ac50 f   prnetdb.obj
+ 0001:00009c60       __PR_InitNet               3000ac60 f   prnetdb.obj
+ 0001:00009c80       _PR_GetDirectorySepartor   3000ac80 f   prsystem.obj
+ 0001:00009c90       _PR_GetSystemInfo          3000ac90 f   prsystem.obj
+ 0001:00009d30       _PR_GetGCRegisters         3000ad30 f   prthinfo.obj
+ 0001:00009d40       _PR_GetStackSpaceLeft      3000ad40 f   prthinfo.obj
+ 0001:00009d80       _PR_ScanStackPointers      3000ad80 f   prthinfo.obj
+ 0001:00009db0       _PR_ThreadScanStackPointers 3000adb0 f   prthinfo.obj
+ 0001:0000a210       _PR_ExplodeTime            3000b210 f   prtime.obj
+ 0001:0000a240       _PR_FormatTime             3000b240 f   prtime.obj
+ 0001:0000a2d0       _PR_FormatTimeUSEnglish    3000b2d0 f   prtime.obj
+ 0001:0000a9b0       _PR_GMTParameters          3000b9b0 f   prtime.obj
+ 0001:0000a9c0       _PR_ImplodeTime            3000b9c0 f   prtime.obj
+ 0001:0000aad0       _PR_LocalTimeParameters    3000bad0 f   prtime.obj
+ 0001:0000ac30       _PR_NormalizeTime          3000bc30 f   prtime.obj
+ 0001:0000af60       _PR_ParseTimeString        3000bf60 f   prtime.obj
+ 0001:0000bef0       _PR_USPacificTimeParameters 3000cef0 f   prtime.obj
+ 0001:0000bfe0       _PR_CloseDir               3000cfe0 f   prdir.obj
+ 0001:0000c010       _PR_MkDir                  3000d010 f   prdir.obj
+ 0001:0000c030       _PR_OpenDir                3000d030 f   prdir.obj
+ 0001:0000c080       _PR_ReadDir                3000d080 f   prdir.obj
+ 0001:0000c0b0       _PR_RmDir                  3000d0b0 f   prdir.obj
+ 0001:0000c3f0       _PR_Access                 3000d3f0 f   prfile.obj
+ 0001:0000c410       _PR_CreatePipe             3000d410 f   prfile.obj
+ 0001:0000c4f0       _PR_Delete                 3000d4f0 f   prfile.obj
+ 0001:0000c500       _PR_GetFileInfo            3000d500 f   prfile.obj
+ 0001:0000c520       _PR_GetFileInfo64          3000d520 f   prfile.obj
+ 0001:0000c540       _PR_GetFileMethods         3000d540 f   prfile.obj
+ 0001:0000c550       _PR_ImportFile             3000d550 f   prfile.obj
+ 0001:0000c580       _PR_LockFile               3000d580 f   prfile.obj
+ 0001:0000c5f0       _PR_Open                   3000d5f0 f   prfile.obj
+ 0001:0000c650       _PR_Rename                 3000d650 f   prfile.obj
+ 0001:0000c670       _PR_Stat                   3000d670 f   prfile.obj
+ 0001:0000c680       _PR_TLockFile              3000d680 f   prfile.obj
+ 0001:0000c6f0       _PR_UnlockFile             3000d6f0 f   prfile.obj
+ 0001:0000c760       _PR_AllocFileDesc          3000d760 f   prio.obj
+ 0001:0000c820       _PR_FreeFileDesc           3000d820 f   prio.obj
+ 0001:0000c860       _PR_GetSpecialFD           3000d860 f   prio.obj
+ 0001:0000c8b0       _PR_Poll                   3000d8b0 f   prio.obj
+ 0001:0000c980       __PR_InitIO                3000d980 f   prio.obj
+ 0001:0000d340       ___scrt_stub_for_is_c_termination_complete 3000e340 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000d340       __is_c_termination_complete 3000e340 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000d840       _PR_ChangeFileDescNativeHandle 3000e840 f   prsocket.obj
+ 0001:0000d860       _PR_FD_CLR                 3000e860 f   prsocket.obj
+ 0001:0000d8a0       _PR_FD_ISSET               3000e8a0 f   prsocket.obj
+ 0001:0000d8d0       _PR_FD_NCLR                3000e8d0 f   prsocket.obj
+ 0001:0000d930       _PR_FD_NISSET              3000e930 f   prsocket.obj
+ 0001:0000d960       _PR_FD_NSET                3000e960 f   prsocket.obj
+ 0001:0000d980       _PR_FD_SET                 3000e980 f   prsocket.obj
+ 0001:0000d9a0       _PR_FD_ZERO                3000e9a0 f   prsocket.obj
+ 0001:0000d9c0       _PR_FileDesc2NativeHandle  3000e9c0 f   prsocket.obj
+ 0001:0000da00       _PR_GetConnectStatus       3000ea00 f   prsocket.obj
+ 0001:0000dad0       _PR_GetTCPMethods          3000ead0 f   prsocket.obj
+ 0001:0000dae0       _PR_GetUDPMethods          3000eae0 f   prsocket.obj
+ 0001:0000daf0       _PR_ImportTCPSocket        3000eaf0 f   prsocket.obj
+ 0001:0000db30       _PR_ImportUDPSocket        3000eb30 f   prsocket.obj
+ 0001:0000db70       _PR_NTFast_Accept          3000eb70 f   prsocket.obj
+ 0001:0000dcc0       _PR_NTFast_AcceptRead      3000ecc0 f   prsocket.obj
+ 0001:0000ddd0       _PR_NTFast_AcceptRead_WithTimeoutCallback 3000edd0 f   prsocket.obj
+ 0001:0000dee0       _PR_NTFast_UpdateAcceptContext 3000eee0 f   prsocket.obj
+ 0001:0000df00       _PR_NewTCPSocket           3000ef00 f   prsocket.obj
+ 0001:0000df90       _PR_NewTCPSocketPair       3000ef90 f   prsocket.obj
+ 0001:0000dfb0       _PR_NewUDPSocket           3000efb0 f   prsocket.obj
+ 0001:0000e010       _PR_Select                 3000f010 f   prsocket.obj
+ 0001:0000e460       _PR_Socket                 3000f460 f   prsocket.obj
+ 0001:0000e520       __PR_EmulateAcceptRead     3000f520 f   prsocket.obj
+ 0001:0000e5b0       __PR_EmulateTransmitFile   3000f5b0 f   prsocket.obj
+ 0001:0000e6e0       _GetExecutionEnvironment   3000f6e0 f   prcthr.obj
+ 0001:0000e6f0       _PR_AttachThreadGCAble     3000f6f0 f   prcthr.obj
+ 0001:0000e720       _PR_ClearInterrupt         3000f720 f   prcthr.obj
+ 0001:0000e7c0       _PR_ClearThreadGCAble      3000f7c0 f   prcthr.obj
+ 0001:0000e810       _PR_CreateThreadGCAble     3000f810 f   prcthr.obj
+ 0001:0000e840       _PR_GetCurrentThread       3000f840 f   prcthr.obj
+ 0001:0000e870       _PR_GetSP                  3000f870 f   prcthr.obj
+ 0001:0000e880       _PR_GetThreadAffinityMask  3000f880 f   prcthr.obj
+ 0001:0000e8a0       _PR_GetThreadID            3000f8a0 f   prcthr.obj
+ 0001:0000e8b0       _PR_GetThreadScope         3000f8b0 f   prcthr.obj
+ 0001:0000e8e0       _PR_GetThreadState         3000f8e0 f   prcthr.obj
+ 0001:0000e8f0       _PR_GetThreadType          3000f8f0 f   prcthr.obj
+ 0001:0000e900       _PR_Interrupt              3000f900 f   prcthr.obj
+ 0001:0000e9f0       _PR_SetCPUAffinityMask     3000f9f0 f   prcthr.obj
+ 0001:0000ea40       _PR_SetThreadAffinityMask  3000fa40 f   prcthr.obj
+ 0001:0000ea50       _PR_SetThreadGCAble        3000fa50 f   prcthr.obj
+ 0001:0000eaa0       _PR_SetThreadRecycleMode   3000faa0 f   prcthr.obj
+ 0001:0000eab0       _PR_Sleep                  3000fab0 f   prcthr.obj
+ 0001:0000ec80       _PR_Yield                  3000fc80 f   prcthr.obj
+ 0001:0000ecb0       _SetExecutionEnvironment   3000fcb0 f   prcthr.obj
+ 0001:0000ecc0       __PR_CleanupThread         3000fcc0 f   prcthr.obj
+ 0001:0000ee60       _PR_SetThreadDumpProc      3000fe60 f   prdump.obj
+ 0001:0000ee80       _PR_ShowStatus             3000fe80 f   prdump.obj
+ 0001:0000efb0       __PR_DumpPrintf            3000ffb0 f   prdump.obj
+ 0001:0000f000       __PR_DumpThread            30010000 f   prdump.obj
+ 0001:0000f0a0       _PR_DestroyMonitor         300100a0 f   prmon.obj
+ 0001:0000f0d0       _PR_EnterMonitor           300100d0 f   prmon.obj
+ 0001:0000f110       _PR_ExitMonitor            30010110 f   prmon.obj
+ 0001:0000f150       _PR_GetMonitorEntryCount   30010150 f   prmon.obj
+ 0001:0000f180       _PR_NewMonitor             30010180 f   prmon.obj
+ 0001:0000f1e0       _PR_NewNamedMonitor        300101e0 f   prmon.obj
+ 0001:0000f1f0       _PR_Notify                 300101f0 f   prmon.obj
+ 0001:0000f230       _PR_NotifyAll              30010230 f   prmon.obj
+ 0001:0000f270       _PR_TestAndEnterMonitor    30010270 f   prmon.obj
+ 0001:0000f2c0       _PR_Wait                   300102c0 f   prmon.obj
+ 0001:0000f310       _PR_DestroySem             30010310 f   prsem.obj
+ 0001:0000f330       _PR_NewSem                 30010330 f   prsem.obj
+ 0001:0000f390       _PR_PostSem                30010390 f   prsem.obj
+ 0001:0000f3d0       _PR_WaitSem                300103d0 f   prsem.obj
+ 0001:0000f430       _PR_GetThreadExit          30010430 f   prtpd.obj
+ 0001:0000f480       _PR_GetThreadPrivate       30010480 f   prtpd.obj
+ 0001:0000f4b0       _PR_NewThreadPrivateIndex  300104b0 f   prtpd.obj
+ 0001:0000f5b0       _PR_SetThreadExit          300105b0 f   prtpd.obj
+ 0001:0000f650       _PR_SetThreadPrivate       30010650 f   prtpd.obj
+ 0001:0000f770       __PR_CleanupTPD            30010770 f   prtpd.obj
+ 0001:0000f780       __PR_InitTPD               30010780 f   prtpd.obj
+ 0001:0000f790       _PR_SetConcurrency         30010790 f   prucpu.obj
+ 0001:0000fae0       __PR_GetPrimordialCPU      30010ae0 f   prucpu.obj
+ 0001:0000fb00       __PR_InitCPUs              30010b00 f   prucpu.obj
+ 0001:0000fc00       _PRP_DestroyNakedCondVar   30010c00 f   prucv.obj
+ 0001:0000fc00       _PR_DestroyCondVar         30010c00 f   prucv.obj
+ 0001:0000fc20       _PRP_NakedBroadcast        30010c20 f   prucv.obj
+ 0001:0000fe20       _PRP_NakedNotify           30010e20 f   prucv.obj
+ 0001:0000fe50       _PRP_NakedWait             30010e50 f   prucv.obj
+ 0001:0000fe80       _PRP_NewNakedCondVar       30010e80 f   prucv.obj
+ 0001:0000feb0       _PR_NewCondVar             30010eb0 f   prucv.obj
+ 0001:0000ff00       _PR_NotifyAllCondVar       30010f00 f   prucv.obj
+ 0001:00010110       _PR_NotifyCondVar          30011110 f   prucv.obj
+ 0001:00010150       _PR_WaitCondVar            30011150 f   prucv.obj
+ 0001:00010190       __PR_ClockInterrupt        30011190 f   prucv.obj
+ 0001:00010420       __PR_NotifyCondVar         30011420 f   prucv.obj
+ 0001:00010640       __PR_NotifyLockedThread    30011640 f   prucv.obj
+ 0001:00010710       __PR_WaitCondVar           30011710 f   prucv.obj
+ 0001:00010940       _PRP_TryLock               30011940 f   prulock.obj
+ 0001:00010960       _PR_DestroyLock            30011960 f   prulock.obj
+ 0001:00010980       _PR_Lock                   30011980 f   prulock.obj
+ 0001:00010ab0       _PR_NewLock                30011ab0 f   prulock.obj
+ 0001:00010af0       _PR_TestAndLock            30011af0 f   prulock.obj
+ 0001:00010cd0       _PR_Unlock                 30011cd0 f   prulock.obj
+ 0001:00010ec0       __PR_AssignLock            30011ec0 f   prulock.obj
+ 0001:00010fb0       __PR_IntsOn                30011fb0 f   prulock.obj
+ 0001:000110d0       __PR_FreeStack             300120d0 f   prustack.obj
+ 0001:00011130       __PR_InitStacks            30012130 f   prustack.obj
+ 0001:00011140       _PR_AttachThread           30012140 f   pruthr.obj
+ 0001:00011160       _PR_CreateThread           30012160 f   pruthr.obj
+ 0001:00011190       _PR_DetachThread           30012190 f   pruthr.obj
+ 0001:00011260       _PR_EnumerateThreads       30012260 f   pruthr.obj
+ 0001:000112e0       _PR_JoinThread             300122e0 f   pruthr.obj
+ 0001:00011540       _PR_ResumeAll              30012540 f   pruthr.obj
+ 0001:000117e0       _PR_SetThreadPriority      300127e0 f   pruthr.obj
+ 0001:00011830       _PR_SuspendAll             30012830 f   pruthr.obj
+ 0001:00011a90       __PRI_AttachThread         30012a90 f   pruthr.obj
+ 0001:00011bf0       __PR_AddSleepQ             30012bf0 f   pruthr.obj
+ 0001:00011cc0       __PR_AddThreadToRunQ       30012cc0 f   pruthr.obj
+ 0001:00011da0       __PR_CreateThread          30012da0 f   pruthr.obj
+ 0001:00012380       __PR_DelSleepQ             30013380 f   pruthr.obj
+ 0001:00012460       __PR_InitThreads           30013460 f   pruthr.obj
+ 0001:00012680       __PR_NativeCreateThread    30013680 f   pruthr.obj
+ 0001:00012800       __PR_NativeDestroyThread   30013800 f   pruthr.obj
+ 0001:00012850       __PR_NativeRunThread       30013850 f   pruthr.obj
+ 0001:00012a60       __PR_NotifyJoinWaiters     30013a60 f   pruthr.obj
+ 0001:00012b30       __PR_RecycleThread         30013b30 f   pruthr.obj
+ 0001:00012bf0       __PR_Schedule              30013bf0 f   pruthr.obj
+ 0001:00012db0       __PR_SetThreadPriority     30013db0 f   pruthr.obj
+ 0001:00012fd0       __PR_UserDestroyThread     30013fd0 f   pruthr.obj
+ 0001:000137a0       _IsFileLocal               300147a0 f   ntio.obj
+ 0001:00013a40       _PR_NT_UseNonblock         30014a40 f   ntio.obj
+ 0001:00013ae0       __PR_MD_ACCESS             30014ae0 f   ntio.obj
+ 0001:00013b40       __PR_MD_BIND               30014b40 f   ntio.obj
+ 0001:00013b80       __PR_MD_CLOSE              30014b80 f   ntio.obj
+ 0001:00013cd0       __PR_MD_CLOSE_DIR          30014cd0 f   ntio.obj
+ 0001:00013d20       __PR_MD_CONNECT            30014d20 f   ntio.obj
+ 0001:00013f80       __PR_MD_DELETE             30014f80 f   ntio.obj
+ 0001:00013fb0       __PR_MD_FAST_ACCEPT        30014fb0 f   ntio.obj
+ 0001:000141f0       __PR_MD_FAST_ACCEPT_READ   300151f0 f   ntio.obj
+ 0001:00014730       __PR_MD_FSYNC              30015730 f   ntio.obj
+ 0001:00014770       __PR_MD_GETFILEINFO        30015770 f   ntio.obj
+ 0001:000147c0       __PR_MD_GETFILEINFO64      300157c0 f   ntio.obj
+ 0001:000149f0       __PR_MD_GETOPENFILEINFO    300159f0 f   ntio.obj
+ 0001:00014ab0       __PR_MD_GETOPENFILEINFO64  30015ab0 f   ntio.obj
+ 0001:00014b80       __PR_MD_GETPEERNAME        30015b80 f   ntio.obj
+ 0001:00014c30       __PR_MD_GETSOCKNAME        30015c30 f   ntio.obj
+ 0001:00014c60       __PR_MD_GETSOCKOPT         30015c60 f   ntio.obj
+ 0001:00014ca0       __PR_MD_INIT_IO            30015ca0 f   ntio.obj
+ 0001:00014ea0       __PR_MD_LISTEN             30015ea0 f   ntio.obj
+ 0001:00014ed0       __PR_MD_LOCKFILE           30015ed0 f   ntio.obj
+ 0001:00015040       __PR_MD_LSEEK              30016040 f   ntio.obj
+ 0001:00015080       __PR_MD_LSEEK64            30016080 f   ntio.obj
+ 0001:000150d0       __PR_MD_MKDIR              300160d0 f   ntio.obj
+ 0001:00015100       __PR_MD_OPEN               30016100 f   ntio.obj
+ 0001:00015240       __PR_MD_OPEN_DIR           30016240 f   ntio.obj
+ 0001:00015370       __PR_MD_PAUSE_CPU          30016370 f   ntio.obj
+ 0001:00015620       __PR_MD_READ               30016620 f   ntio.obj
+ 0001:00015820       __PR_MD_READ_DIR           30016820 f   ntio.obj
+ 0001:000158e0       __PR_MD_RECV               300168e0 f   ntio.obj
+ 0001:00015c00       __PR_MD_RECVFROM           30016c00 f   ntio.obj
+ 0001:00015e50       __PR_MD_RENAME             30016e50 f   ntio.obj
+ 0001:00015e80       __PR_MD_RMDIR              30016e80 f   ntio.obj
+ 0001:00015eb0       __PR_MD_SEND               30016eb0 f   ntio.obj
+ 0001:000160c0       __PR_MD_SENDTO             300170c0 f   ntio.obj
+ 0001:000161f0       __PR_MD_SETSOCKOPT         300171f0 f   ntio.obj
+ 0001:00016230       __PR_MD_SHUTDOWN           30017230 f   ntio.obj
+ 0001:00016260       __PR_MD_SOCKET             30017260 f   ntio.obj
+ 0001:00016290       __PR_MD_SOCKETAVAILABLE    30017290 f   ntio.obj
+ 0001:000162d0       __PR_MD_STAT               300172d0 f   ntio.obj
+ 0001:000163a0       __PR_MD_TLOCKFILE          300173a0 f   ntio.obj
+ 0001:00016500       __PR_MD_TRANSMITFILE       30017500 f   ntio.obj
+ 0001:000167f0       __PR_MD_UNLOCKFILE         300177f0 f   ntio.obj
+ 0001:00016850       __PR_MD_UPDATE_ACCEPT_CONTEXT 30017850 f   ntio.obj
+ 0001:00016870       __PR_MD_WAIT               30017870 f   ntio.obj
+ 0001:00016970       __PR_MD_WAKEUP_WAITER      30017970 f   ntio.obj
+ 0001:00016a10       __PR_MD_WRITE              30017a10 f   ntio.obj
+ 0001:00016c00       __PR_MD_WRITEV             30017c00 f   ntio.obj
+ 0001:00016cc0       __PR_MD_connect_thread     30017cc0 f   ntio.obj
+ 0001:00016cf0       __PR_Unblock_IO_Wait       30017cf0 f   ntio.obj
+ 0001:00016e70       __nt_nonblock_accept       30017e70 f   ntio.obj
+ 0001:00017030       __nt_nonblock_send         30018030 f   ntio.obj
+ 0001:00017230       __nt_nonblock_sendto       30018230 f   ntio.obj
+ 0001:00017450       __nt_nonblock_writev       30018450 f   ntio.obj
+ 0001:000178e0       __MD_HomeGCRegisters       300188e0 f   ntgc.obj
+ 0001:00017a20       __PR_MD_CLEANUP_BEFORE_EXIT 30018a20 f   ntthread.obj
+ 0001:00017a30       __PR_MD_CLEAN_THREAD       30018a30 f   ntthread.obj
+ 0001:00017af0       __PR_MD_CREATE_PRIMORDIAL_USER_THREAD 30018af0 f   ntthread.obj
+ 0001:00017b40       __PR_MD_CREATE_THREAD      30018b40 f   ntthread.obj
+ 0001:00017c30       __PR_MD_CREATE_USER_THREAD 30018c30 f   ntthread.obj
+ 0001:00017c80       __PR_MD_EARLY_INIT         30018c80 f   ntthread.obj
+ 0001:00017cb0       __PR_MD_EXIT               30018cb0 f   ntthread.obj
+ 0001:00017cc0       __PR_MD_EXIT_THREAD        30018cc0 f   ntthread.obj
+ 0001:00017d60       __PR_MD_GETTHREADAFFINITYMASK 30018d60 f   ntthread.obj
+ 0001:00017d80       __PR_MD_INIT_CONTEXT       30018d80 f   ntthread.obj
+ 0001:00017df0       __PR_MD_INIT_THREAD        30018df0 f   ntthread.obj
+ 0001:00017e10       __PR_MD_RESTORE_CONTEXT    30018e10 f   ntthread.obj
+ 0001:00017eb0       __PR_MD_RESUME_THREAD      30018eb0 f   ntthread.obj
+ 0001:00017ed0       __PR_MD_SETTHREADAFFINITYMASK 30018ed0 f   ntthread.obj
+ 0001:00017ef0       __PR_MD_SET_PRIORITY       30018ef0 f   ntthread.obj
+ 0001:00017f70       __PR_MD_SUSPEND_THREAD     30018f70 f   ntthread.obj
+ 0001:00017f90       __PR_MD_SWITCH_CONTEXT     30018f90 f   ntthread.obj
+ 0001:00017fb0       __PR_MD_YIELD              30018fb0 f   ntthread.obj
+ 0001:00017fc0       __nt_handle_restarted_io   30018fc0 f   ntthread.obj
+ 0001:000180b0       __pr_fiber_mainline        300190b0 f   ntthread.obj
+ 0001:00018110       _PR_Now                    30019110 f   ntmisc.obj
+ 0001:00018170       __MD_CloseFileMap          30019170 f   ntmisc.obj
+ 0001:00018190       __MD_CreateFileMap         30019190 f   ntmisc.obj
+ 0001:00018210       __MD_MemMap                30019210 f   ntmisc.obj
+ 0001:00018250       __MD_MemUnmap              30019250 f   ntmisc.obj
+ 0001:00018280       __MD_WindowsGetHostName    30019280 f   ntmisc.obj
+ 0001:000182b0       __PR_CreateWindowsProcess  300192b0 f   ntmisc.obj
+ 0001:00018500       __PR_DetachWindowsProcess  30019500 f   ntmisc.obj
+ 0001:00018520       __PR_KillWindowsProcess    30019520 f   ntmisc.obj
+ 0001:00018550       __PR_MD_ATOMIC_DECREMENT   30019550 f   ntmisc.obj
+ 0001:00018560       __PR_MD_ATOMIC_INCREMENT   30019560 f   ntmisc.obj
+ 0001:00018570       __PR_MD_GET_ENV            30019570 f   ntmisc.obj
+ 0001:00018580       __PR_WaitWindowsProcess    30019580 f   ntmisc.obj
+ 0001:000185e0       __PR_Win32InitTimeZone     300195e0 f   ntmisc.obj
+ 0001:00018960       __PR_MD_GET_INTERVAL       30019960 f   ntinrval.obj
+ 0001:000189b0       __PR_MD_INTERVAL_INIT      300199b0 f   ntinrval.obj
+ 0001:00018a10       __PR_MD_INTERVAL_PER_SEC   30019a10 f   ntinrval.obj
+ 0001:00018a30       __MD_unix_readdir_error    30019a30 f   win32_errors.obj
+ 0001:00018b10       __MD_win32_map_accept_error 30019b10 f   win32_errors.obj
+ 0001:00018c00       __MD_win32_map_acceptex_error 30019c00 f   win32_errors.obj
+ 0001:00018c70       __MD_win32_map_access_error 30019c70 f   win32_errors.obj
+ 0001:00018c70       __MD_win32_map_stat_error  30019c70 f   win32_errors.obj
+ 0001:00018cb0       __MD_win32_map_bind_error  30019cb0 f   win32_errors.obj
+ 0001:00018da0       __MD_win32_map_close_error 30019da0 f   win32_errors.obj
+ 0001:00018e00       __MD_win32_map_closedir_error 30019e00 f   win32_errors.obj
+ 0001:00018e30       __MD_win32_map_connect_error 30019e30 f   win32_errors.obj
+ 0001:00018f90       __MD_win32_map_delete_error 30019f90 f   win32_errors.obj
+ 0001:00019040       __MD_win32_map_fstat_error 3001a040 f   win32_errors.obj
+ 0001:00019190       __MD_win32_map_fsync_error 3001a190 f   win32_errors.obj
+ 0001:00019230       __MD_win32_map_gethostname_error 3001a230 f   win32_errors.obj
+ 0001:00019260       __MD_win32_map_getpeername_error 3001a260 f   win32_errors.obj
+ 0001:00019330       __MD_win32_map_getsockname_error 3001a330 f   win32_errors.obj
+ 0001:000193f0       __MD_win32_map_getsockopt_error 3001a3f0 f   win32_errors.obj
+ 0001:000193f0       __MD_win32_map_setsockopt_error 3001a3f0 f   win32_errors.obj
+ 0001:000194b0       __MD_win32_map_listen_error 3001a4b0 f   win32_errors.obj
+ 0001:00019510       __MD_win32_map_lockf_error 3001a510 f   win32_errors.obj
+ 0001:00019600       __MD_win32_map_lseek_error 3001a600 f   win32_errors.obj
+ 0001:00019650       __MD_win32_map_mkdir_error 3001a650 f   win32_errors.obj
+ 0001:00019860       __MD_win32_map_open_error  3001a860 f   win32_errors.obj
+ 0001:00019a70       __MD_win32_map_opendir_error 3001aa70 f   win32_errors.obj
+ 0001:00019c40       __MD_win32_map_read_error  3001ac40 f   win32_errors.obj
+ 0001:00019e60       __MD_win32_map_recv_error  3001ae60 f   win32_errors.obj
+ 0001:00019e60       __MD_win32_map_recvfrom_error 3001ae60 f   win32_errors.obj
+ 0001:00019ef0       __MD_win32_map_rename_error 3001aef0 f   win32_errors.obj
+ 0001:0001a0d0       __MD_win32_map_rmdir_error 3001b0d0 f   win32_errors.obj
+ 0001:0001a2b0       __MD_win32_map_select_error 3001b2b0 f   win32_errors.obj
+ 0001:0001a310       __MD_win32_map_send_error  3001b310 f   win32_errors.obj
+ 0001:0001a310       __MD_win32_map_sendto_error 3001b310 f   win32_errors.obj
+ 0001:0001a430       __MD_win32_map_shutdown_error 3001b430 f   win32_errors.obj
+ 0001:0001a490       __MD_win32_map_socket_error 3001b490 f   win32_errors.obj
+ 0001:0001a500       __MD_win32_map_transmitfile_error 3001b500 f   win32_errors.obj
+ 0001:0001a740       __MD_win32_map_write_error 3001b740 f   win32_errors.obj
+ 0001:0001a9e0       __PR_MD_PR_POLL            3001b9e0 f   w32poll.obj
+ 0001:0001ad79       _htonl@4                   3001bd79 f   wsock32:WSOCK32.dll
+ 0001:0001ad7f       _htons@4                   3001bd7f f   wsock32:WSOCK32.dll
+ 0001:0001ad85       _inet_addr@4               3001bd85 f   wsock32:WSOCK32.dll
+ 0001:0001ad8b       _ntohl@4                   3001bd8b f   wsock32:WSOCK32.dll
+ 0001:0001ad91       _ntohs@4                   3001bd91 f   wsock32:WSOCK32.dll
+ 0001:0001ad97       _gethostbyaddr@12          3001bd97 f   wsock32:WSOCK32.dll
+ 0001:0001ad9d       _gethostbyname@4           3001bd9d f   wsock32:WSOCK32.dll
+ 0001:0001ada3       _getprotobynumber@4        3001bda3 f   wsock32:WSOCK32.dll
+ 0001:0001ada9       _getprotobyname@4          3001bda9 f   wsock32:WSOCK32.dll
+ 0001:0001adaf       _getsockopt@20             3001bdaf f   wsock32:WSOCK32.dll
+ 0001:0001adb5       _setsockopt@20             3001bdb5 f   wsock32:WSOCK32.dll
+ 0001:0001adbb       _WSAGetLastError@0         3001bdbb f   wsock32:WSOCK32.dll
+ 0001:0001adc1       ___WSAFDIsSet@8            3001bdc1 f   wsock32:WSOCK32.dll
+ 0001:0001adc7       _accept@12                 3001bdc7 f   wsock32:WSOCK32.dll
+ 0001:0001adcd       _bind@12                   3001bdcd f   wsock32:WSOCK32.dll
+ 0001:0001add3       _closesocket@4             3001bdd3 f   wsock32:WSOCK32.dll
+ 0001:0001add9       _connect@12                3001bdd9 f   wsock32:WSOCK32.dll
+ 0001:0001addf       _ioctlsocket@12            3001bddf f   wsock32:WSOCK32.dll
+ 0001:0001ade5       _getpeername@12            3001bde5 f   wsock32:WSOCK32.dll
+ 0001:0001adeb       _getsockname@12            3001bdeb f   wsock32:WSOCK32.dll
+ 0001:0001adf1       _listen@8                  3001bdf1 f   wsock32:WSOCK32.dll
+ 0001:0001adf7       _recv@16                   3001bdf7 f   wsock32:WSOCK32.dll
+ 0001:0001adfd       _recvfrom@24               3001bdfd f   wsock32:WSOCK32.dll
+ 0001:0001ae03       _select@20                 3001be03 f   wsock32:WSOCK32.dll
+ 0001:0001ae09       _send@16                   3001be09 f   wsock32:WSOCK32.dll
+ 0001:0001ae0f       _sendto@24                 3001be0f f   wsock32:WSOCK32.dll
+ 0001:0001ae15       _shutdown@8                3001be15 f   wsock32:WSOCK32.dll
+ 0001:0001ae1b       _socket@12                 3001be1b f   wsock32:WSOCK32.dll
+ 0001:0001ae21       _WSAStartup@8              3001be21 f   wsock32:WSOCK32.dll
+ 0001:0001ae27       _WSASetLastError@4         3001be27 f   wsock32:WSOCK32.dll
+ 0001:0001ae2d       _TransmitFile@28           3001be2d f   wsock32:WSOCK32.dll
+ 0001:0001ae33       _AcceptEx@32               3001be33 f   wsock32:WSOCK32.dll
+ 0001:0001ae39       _GetAcceptExSockaddrs@32   3001be39 f   wsock32:WSOCK32.dll
+ 0001:0001ae3f       _WSACleanup@0              3001be3f f   wsock32:WSOCK32.dll
+ 0001:0001ae45       _gethostname@8             3001be45 f   wsock32:WSOCK32.dll
+ 0001:0001ae50       ___report_gsfailure        3001be50 f   MSVCRT:gs_report.obj
+ 0001:0001ae60       ___report_rangecheckfailure 3001be60 f   MSVCRT:gs_report.obj
+ 0001:0001ae70       @__security_check_cookie@4 3001be70 f   MSVCRT:secchk.obj
+ 0001:0001ae80       __aulldiv                  3001be80 f   MSVCRT:ulldiv.obj
+ 0001:0001aef0       __aullrem                  3001bef0 f   MSVCRT:ullrem.obj
+ 0001:0001af70       __allmul                   3001bf70 f   MSVCRT:llmul.obj
+ 0001:0001afb0       __dtol3                    3001bfb0 f   MSVCRT:ftol3.obj
+ 0001:0001b060       __alldiv                   3001c060 f   MSVCRT:lldiv.obj
+ 0001:0001b110       __alldvrm                  3001c110 f   MSVCRT:lldvrm.obj
+ 0001:0001b620       __DllMainCRTStartup@12     3001c620 f   MSVCRT:dll_dllmain.obj
+ 0001:0001b650       ___isa_available_init      3001c650 f   MSVCRT:cpu_disp.obj
+ 0001:0001b980       ___security_init_cookie    3001c980 f   MSVCRT:gs_support.obj
+ 0001:0001ba30       _DllMain@12                3001ca30 f   MSVCRT:dll_dllmain_stub.obj
+ 0001:0001ba60       ?__scrt_initialize_type_info@@YAXXZ 3001ca60 f   MSVCRT:tncleanup.obj
+ 0001:0001ba70       ?__scrt_uninitialize_type_info@@YAXXZ 3001ca70 f   MSVCRT:tncleanup.obj
+ 0001:0001ba80       ___scrt_initialize_default_local_stdio_options 3001ca80 f   MSVCRT:default_local_stdio_options.obj
+ 0001:0001baf0       ___scrt_acquire_startup_lock 3001caf0 f   MSVCRT:utility.obj
+ 0001:0001bb30       ___scrt_dllmain_after_initialize_c 3001cb30 f   MSVCRT:utility.obj
+ 0001:0001bb60       ___scrt_dllmain_before_initialize_c 3001cb60 f   MSVCRT:utility.obj
+ 0001:0001bbe0       ___scrt_dllmain_crt_thread_attach 3001cbe0 f   MSVCRT:utility.obj
+ 0001:0001bc00       ___scrt_dllmain_crt_thread_detach 3001cc00 f   MSVCRT:utility.obj
+ 0001:0001bc10       ___scrt_dllmain_exception_filter 3001cc10 f   MSVCRT:utility.obj
+ 0001:0001bc50       ___scrt_dllmain_uninitialize_c 3001cc50 f   MSVCRT:utility.obj
+ 0001:0001bc80       ___scrt_dllmain_uninitialize_critical 3001cc80 f   MSVCRT:utility.obj
+ 0001:0001bc90       ___scrt_initialize_crt     3001cc90 f   MSVCRT:utility.obj
+ 0001:0001bcd0       ___scrt_is_nonwritable_in_current_image 3001ccd0 f   MSVCRT:utility.obj
+ 0001:0001bdb0       ___scrt_release_startup_lock 3001cdb0 f   MSVCRT:utility.obj
+ 0001:0001bdd0       ___scrt_uninitialize_crt   3001cdd0 f   MSVCRT:utility.obj
+ 0001:0001be00       ___scrt_get_dyn_tls_init_callback 3001ce00 f   MSVCRT:dyn_tls_init.obj
+ 0001:0001be10       ___scrt_fastfail           3001ce10 f   MSVCRT:utility_desktop.obj
+ 0001:0001be20       __RTC_Initialize           3001ce20 f   MSVCRT:initsect.obj
+ 0001:0001be50       __RTC_Terminate            3001ce50 f   MSVCRT:initsect.obj
+ 0001:0001be80       __except_handler4          3001ce80 f   MSVCRT:chandler4gs.obj
+ 0001:0001beb0       __get_startup_argv_mode    3001ceb0 f   MSVCRT:argv_mode.obj
+ 0001:0001bec0       ___scrt_is_ucrt_dll_in_use 3001cec0 f   MSVCRT:ucrt_detection.obj
+ 0001:0001becc       _memcpy                    3001cecc f   vcruntime:VCRUNTIME140.dll
+ 0001:0001bed2       _strchr                    3001ced2 f   vcruntime:VCRUNTIME140.dll
+ 0001:0001bed8       _memchr                    3001ced8 f   vcruntime:VCRUNTIME140.dll
+ 0001:0001bede       _strrchr                   3001cede f   vcruntime:VCRUNTIME140.dll
+ 0001:0001bee4       _strstr                    3001cee4 f   vcruntime:VCRUNTIME140.dll
+ 0001:0001beea       _memset                    3001ceea f   vcruntime:VCRUNTIME140.dll
+ 0001:0001bef0       ___std_type_info_destroy_list 3001cef0 f   vcruntime:VCRUNTIME140.dll
+ 0001:0001bef6       __except_handler4_common   3001cef6 f   vcruntime:VCRUNTIME140.dll
+ 0001:0001befc       __stat                     3001cefc f   ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0001:0001befc       __stat32                   3001cefc f   ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0001:0001bf02       __initterm                 3001cf02 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf08       __initterm_e               3001cf08 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf0e       __seh_filter_dll           3001cf0e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf14       __configure_narrow_argv    3001cf14 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf1a       __initialize_narrow_environment 3001cf1a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf20       __initialize_onexit_table  3001cf20 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf26       __execute_onexit_table     3001cf26 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf2c       __cexit                    3001cf2c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001bf40       ___acrt_initialize         3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___acrt_thread_attach      3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___acrt_thread_detach      3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___acrt_uninitialize       3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___acrt_uninitialize_critical 3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___scrt_stub_for_acrt_initialize 3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___scrt_stub_for_acrt_thread_attach 3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___scrt_stub_for_acrt_thread_detach 3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___scrt_stub_for_acrt_uninitialize 3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___scrt_stub_for_acrt_uninitialize_critical 3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___vcrt_initialize         3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___vcrt_thread_attach      3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___vcrt_thread_detach      3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___vcrt_uninitialize       3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf40       ___vcrt_uninitialize_critical 3001cf40 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001bf50       __filter_x86_sse2_floating_point_exception 3001cf50 f   MSVCRT:x86_exception_filter.obj
+ 0001:0001bf50       __filter_x86_sse2_floating_point_exception_default 3001cf50 f   MSVCRT:x86_exception_filter.obj
+ 0002:00000000       __imp__CreateSemaphoreA@16 3001d000     kernel32:KERNEL32.dll
+ 0002:00000004       __imp__InitializeSListHead@4 3001d004     kernel32:KERNEL32.dll
+ 0002:00000008       __imp__DisableThreadLibraryCalls@4 3001d008     kernel32:KERNEL32.dll
+ 0002:0000000c       __imp__GetSystemTimeAsFileTime@4 3001d00c     kernel32:KERNEL32.dll
+ 0002:00000010       __imp__GetCurrentThreadId@0 3001d010     kernel32:KERNEL32.dll
+ 0002:00000014       __imp__GetCurrentProcessId@0 3001d014     kernel32:KERNEL32.dll
+ 0002:00000018       __imp__IsProcessorFeaturePresent@4 3001d018     kernel32:KERNEL32.dll
+ 0002:0000001c       __imp__QueryPerformanceFrequency@4 3001d01c     kernel32:KERNEL32.dll
+ 0002:00000020       __imp__QueryPerformanceCounter@4 3001d020     kernel32:KERNEL32.dll
+ 0002:00000024       __imp__WideCharToMultiByte@32 3001d024     kernel32:KERNEL32.dll
+ 0002:00000028       __imp__GetTimeZoneInformation@4 3001d028     kernel32:KERNEL32.dll
+ 0002:0000002c       __imp__CreateFileMappingA@24 3001d02c     kernel32:KERNEL32.dll
+ 0002:00000030       __imp__UnmapViewOfFile@4   3001d030     kernel32:KERNEL32.dll
+ 0002:00000034       __imp__MapViewOfFile@20    3001d034     kernel32:KERNEL32.dll
+ 0002:00000038       __imp__CreateProcessA@40   3001d038     kernel32:KERNEL32.dll
+ 0002:0000003c       __imp__GetExitCodeProcess@8 3001d03c     kernel32:KERNEL32.dll
+ 0002:00000040       __imp__TerminateProcess@8  3001d040     kernel32:KERNEL32.dll
+ 0002:00000044       __imp__FreeEnvironmentStringsA@4 3001d044     kernel32:KERNEL32.dll
+ 0002:00000048       __imp__GetEnvironmentStrings@0 3001d048     kernel32:KERNEL32.dll
+ 0002:0000004c       __imp__SetThreadAffinityMask@8 3001d04c     kernel32:KERNEL32.dll
+ 0002:00000050       __imp__ConvertThreadToFiber@4 3001d050     kernel32:KERNEL32.dll
+ 0002:00000054       __imp__CreateFiber@12      3001d054     kernel32:KERNEL32.dll
+ 0002:00000058       __imp__SwitchToFiber@4     3001d058     kernel32:KERNEL32.dll
+ 0002:0000005c       __imp__GetProcessAffinityMask@12 3001d05c     kernel32:KERNEL32.dll
+ 0002:00000060       __imp__ResumeThread@4      3001d060     kernel32:KERNEL32.dll
+ 0002:00000064       __imp__SuspendThread@4     3001d064     kernel32:KERNEL32.dll
+ 0002:00000068       __imp__SetThreadPriority@8 3001d068     kernel32:KERNEL32.dll
+ 0002:0000006c       __imp__GetCurrentProcess@0 3001d06c     kernel32:KERNEL32.dll
+ 0002:00000070       __imp__SetLastError@4      3001d070     kernel32:KERNEL32.dll
+ 0002:00000074       __imp__GetThreadContext@8  3001d074     kernel32:KERNEL32.dll
+ 0002:00000078       __imp__MoveFileA@8         3001d078     kernel32:KERNEL32.dll
+ 0002:0000007c       __imp__GetLogicalDriveStringsA@8 3001d07c     kernel32:KERNEL32.dll
+ 0002:00000080       __imp__lstrlenA@4          3001d080     kernel32:KERNEL32.dll
+ 0002:00000084       __imp__DebugBreak@0        3001d084     kernel32:KERNEL32.dll
+ 0002:00000088       __imp__OutputDebugStringA@4 3001d088     kernel32:KERNEL32.dll
+ 0002:0000008c       __imp__EnterCriticalSection@4 3001d08c     kernel32:KERNEL32.dll
+ 0002:00000090       __imp__LeaveCriticalSection@4 3001d090     kernel32:KERNEL32.dll
+ 0002:00000094       __imp__GetLastError@0      3001d094     kernel32:KERNEL32.dll
+ 0002:00000098       __imp__FreeLibrary@4       3001d098     kernel32:KERNEL32.dll
+ 0002:0000009c       __imp__GetModuleHandleA@4  3001d09c     kernel32:KERNEL32.dll
+ 0002:000000a0       __imp__GetProcAddress@8    3001d0a0     kernel32:KERNEL32.dll
+ 0002:000000a4       __imp__LoadLibraryA@4      3001d0a4     kernel32:KERNEL32.dll
+ 0002:000000a8       __imp__GetSystemInfo@4     3001d0a8     kernel32:KERNEL32.dll
+ 0002:000000ac       __imp__CloseHandle@4       3001d0ac     kernel32:KERNEL32.dll
+ 0002:000000b0       __imp__CreatePipe@16       3001d0b0     kernel32:KERNEL32.dll
+ 0002:000000b4       __imp__GetStdHandle@4      3001d0b4     kernel32:KERNEL32.dll
+ 0002:000000b8       __imp__Sleep@4             3001d0b8     kernel32:KERNEL32.dll
+ 0002:000000bc       __imp__InitializeCriticalSection@4 3001d0bc     kernel32:KERNEL32.dll
+ 0002:000000c0       __imp__DeleteCriticalSection@4 3001d0c0     kernel32:KERNEL32.dll
+ 0002:000000c4       __imp__CreateDirectoryA@8  3001d0c4     kernel32:KERNEL32.dll
+ 0002:000000c8       __imp__CreateFileA@28      3001d0c8     kernel32:KERNEL32.dll
+ 0002:000000cc       __imp__DeleteFileA@4       3001d0cc     kernel32:KERNEL32.dll
+ 0002:000000d0       __imp__FindClose@4         3001d0d0     kernel32:KERNEL32.dll
+ 0002:000000d4       __imp__FindFirstFileA@8    3001d0d4     kernel32:KERNEL32.dll
+ 0002:000000d8       __imp__FindNextFileA@8     3001d0d8     kernel32:KERNEL32.dll
+ 0002:000000dc       __imp__FlushFileBuffers@4  3001d0dc     kernel32:KERNEL32.dll
+ 0002:000000e0       __imp__GetDriveTypeA@4     3001d0e0     kernel32:KERNEL32.dll
+ 0002:000000e4       __imp__GetFileInformationByHandle@8 3001d0e4     kernel32:KERNEL32.dll
+ 0002:000000e8       __imp__GetFullPathNameA@16 3001d0e8     kernel32:KERNEL32.dll
+ 0002:000000ec       __imp__LockFileEx@24       3001d0ec     kernel32:KERNEL32.dll
+ 0002:000000f0       __imp__ReadFile@20         3001d0f0     kernel32:KERNEL32.dll
+ 0002:000000f4       __imp__RemoveDirectoryA@4  3001d0f4     kernel32:KERNEL32.dll
+ 0002:000000f8       __imp__SetFilePointer@16   3001d0f8     kernel32:KERNEL32.dll
+ 0002:000000fc       __imp__UnlockFileEx@20     3001d0fc     kernel32:KERNEL32.dll
+ 0002:00000100       __imp__WriteFile@20        3001d100     kernel32:KERNEL32.dll
+ 0002:00000104       __imp__GetVolumeInformationA@32 3001d104     kernel32:KERNEL32.dll
+ 0002:00000108       __imp__SetErrorMode@4      3001d108     kernel32:KERNEL32.dll
+ 0002:0000010c       __imp__CreateIoCompletionPort@16 3001d10c     kernel32:KERNEL32.dll
+ 0002:00000110       __imp__GetQueuedCompletionStatus@20 3001d110     kernel32:KERNEL32.dll
+ 0002:00000114       __imp__PostQueuedCompletionStatus@16 3001d114     kernel32:KERNEL32.dll
+ 0002:00000118       __imp__ReleaseSemaphore@12 3001d118     kernel32:KERNEL32.dll
+ 0002:0000011c       __imp__WaitForSingleObject@8 3001d11c     kernel32:KERNEL32.dll
+ 0002:00000120       __imp__GetVersionExA@4     3001d120     kernel32:KERNEL32.dll
+ 0002:00000124       __imp__DeleteFiber@4       3001d124     kernel32:KERNEL32.dll
+ 0002:00000128       \177KERNEL32_NULL_THUNK_DATA 3001d128     kernel32:KERNEL32.dll
+ 0002:0000012c       __imp__memcpy              3001d12c     vcruntime:VCRUNTIME140.dll
+ 0002:00000130       __imp__strchr              3001d130     vcruntime:VCRUNTIME140.dll
+ 0002:00000134       __imp____std_type_info_destroy_list 3001d134     vcruntime:VCRUNTIME140.dll
+ 0002:00000138       __imp__memset              3001d138     vcruntime:VCRUNTIME140.dll
+ 0002:0000013c       __imp__strstr              3001d13c     vcruntime:VCRUNTIME140.dll
+ 0002:00000140       __imp__strrchr             3001d140     vcruntime:VCRUNTIME140.dll
+ 0002:00000144       __imp__memchr              3001d144     vcruntime:VCRUNTIME140.dll
+ 0002:00000148       __imp___except_handler4_common 3001d148     vcruntime:VCRUNTIME140.dll
+ 0002:0000014c       \177VCRUNTIME140_NULL_THUNK_DATA 3001d14c     vcruntime:VCRUNTIME140.dll
+ 0002:00000150       __imp__timeGetTime@0       3001d150     winmm:WINMM.dll
+ 0002:00000154       \177WINMM_NULL_THUNK_DATA  3001d154     winmm:WINMM.dll
+ 0002:00000158       __imp__select@20           3001d158     wsock32:WSOCK32.dll
+ 0002:0000015c       __imp__recvfrom@24         3001d15c     wsock32:WSOCK32.dll
+ 0002:00000160       __imp__htonl@4             3001d160     wsock32:WSOCK32.dll
+ 0002:00000164       __imp__recv@16             3001d164     wsock32:WSOCK32.dll
+ 0002:00000168       __imp__listen@8            3001d168     wsock32:WSOCK32.dll
+ 0002:0000016c       __imp__getsockname@12      3001d16c     wsock32:WSOCK32.dll
+ 0002:00000170       __imp__getpeername@12      3001d170     wsock32:WSOCK32.dll
+ 0002:00000174       __imp__ioctlsocket@12      3001d174     wsock32:WSOCK32.dll
+ 0002:00000178       __imp__connect@12          3001d178     wsock32:WSOCK32.dll
+ 0002:0000017c       __imp__closesocket@4       3001d17c     wsock32:WSOCK32.dll
+ 0002:00000180       __imp__send@16             3001d180     wsock32:WSOCK32.dll
+ 0002:00000184       __imp__accept@12           3001d184     wsock32:WSOCK32.dll
+ 0002:00000188       __imp____WSAFDIsSet@8      3001d188     wsock32:WSOCK32.dll
+ 0002:0000018c       __imp__WSAGetLastError@0   3001d18c     wsock32:WSOCK32.dll
+ 0002:00000190       __imp__setsockopt@20       3001d190     wsock32:WSOCK32.dll
+ 0002:00000194       __imp__getsockopt@20       3001d194     wsock32:WSOCK32.dll
+ 0002:00000198       __imp__getprotobyname@4    3001d198     wsock32:WSOCK32.dll
+ 0002:0000019c       __imp__getprotobynumber@4  3001d19c     wsock32:WSOCK32.dll
+ 0002:000001a0       __imp__gethostbyname@4     3001d1a0     wsock32:WSOCK32.dll
+ 0002:000001a4       __imp__gethostbyaddr@12    3001d1a4     wsock32:WSOCK32.dll
+ 0002:000001a8       __imp__ntohs@4             3001d1a8     wsock32:WSOCK32.dll
+ 0002:000001ac       __imp__ntohl@4             3001d1ac     wsock32:WSOCK32.dll
+ 0002:000001b0       __imp__inet_addr@4         3001d1b0     wsock32:WSOCK32.dll
+ 0002:000001b4       __imp__htons@4             3001d1b4     wsock32:WSOCK32.dll
+ 0002:000001b8       __imp__sendto@24           3001d1b8     wsock32:WSOCK32.dll
+ 0002:000001bc       __imp__shutdown@8          3001d1bc     wsock32:WSOCK32.dll
+ 0002:000001c0       __imp__socket@12           3001d1c0     wsock32:WSOCK32.dll
+ 0002:000001c4       __imp__WSAStartup@8        3001d1c4     wsock32:WSOCK32.dll
+ 0002:000001c8       __imp__WSASetLastError@4   3001d1c8     wsock32:WSOCK32.dll
+ 0002:000001cc       __imp__TransmitFile@28     3001d1cc     wsock32:WSOCK32.dll
+ 0002:000001d0       __imp__AcceptEx@32         3001d1d0     wsock32:WSOCK32.dll
+ 0002:000001d4       __imp__GetAcceptExSockaddrs@32 3001d1d4     wsock32:WSOCK32.dll
+ 0002:000001d8       __imp__WSACleanup@0        3001d1d8     wsock32:WSOCK32.dll
+ 0002:000001dc       __imp__gethostname@8       3001d1dc     wsock32:WSOCK32.dll
+ 0002:000001e0       __imp__bind@12             3001d1e0     wsock32:WSOCK32.dll
+ 0002:000001e4       \177WSOCK32_NULL_THUNK_DATA 3001d1e4     wsock32:WSOCK32.dll
+ 0002:000001e8       __imp__strtoul             3001d1e8     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:000001ec       __imp__strtol              3001d1ec     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:000001f0       \177api-ms-win-crt-convert-l1-1-0_NULL_THUNK_DATA 3001d1f0     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:000001f4       __imp__getenv              3001d1f4     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:000001f8       \177api-ms-win-crt-environment-l1-1-0_NULL_THUNK_DATA 3001d1f8     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:000001fc       __imp___access             3001d1fc     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00000200       __imp___stat32             3001d200     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00000204       \177api-ms-win-crt-filesystem-l1-1-0_NULL_THUNK_DATA 3001d204     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00000208       __imp__calloc              3001d208     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:0000020c       __imp__realloc             3001d20c     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000210       __imp__malloc              3001d210     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000214       __imp__free                3001d214     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00000218       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 3001d218     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:0000021c       __imp___initterm_e         3001d21c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000220       __imp___cexit              3001d220     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000224       __imp____fpe_flt_rounds    3001d224     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000228       __imp___execute_onexit_table 3001d228     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000022c       __imp___initialize_onexit_table 3001d22c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000230       __imp___errno              3001d230     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000234       __imp___initialize_narrow_environment 3001d234     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000238       __imp___configure_narrow_argv 3001d238     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000023c       __imp___seh_filter_dll     3001d23c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000240       __imp___exit               3001d240     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000244       __imp___beginthreadex      3001d244     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000248       __imp___initterm           3001d248     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:0000024c       __imp__abort               3001d24c     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000250       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 3001d250     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000254       __imp____acrt_iob_func     3001d254     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000258       __imp__setvbuf             3001d258     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:0000025c       __imp__fclose              3001d25c     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000260       __imp____stdio_common_vsscanf 3001d260     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000264       __imp____stdio_common_vfprintf 3001d264     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000268       __imp__fopen               3001d268     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:0000026c       __imp___get_osfhandle      3001d26c     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000270       __imp____stdio_common_vsprintf 3001d270     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000274       __imp__fputs               3001d274     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000278       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 3001d278     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:0000027c       __imp___stricmp            3001d27c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:0000027c       __imp__strcmpi             3001d27c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:0000027c       __imp__stricmp             3001d27c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000280       __imp__isalpha             3001d280     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000284       __imp__isdigit             3001d284     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000288       __imp__isspace             3001d288     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:0000028c       __imp__tolower             3001d28c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000290       __imp__strpbrk             3001d290     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000294       __imp___strdup             3001d294     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000294       __imp__strdup              3001d294     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000298       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 3001d298     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:0000029c       __imp____daylight          3001d29c     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002a0       __imp___ftime64            3001d2a0     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002a4       __imp____timezone          3001d2a4     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002a8       __imp____tzname            3001d2a8     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002ac       __imp__strftime            3001d2ac     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002b0       __imp___mktime64           3001d2b0     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002b4       __imp___localtime64        3001d2b4     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002b8       \177api-ms-win-crt-time-l1-1-0_NULL_THUNK_DATA 3001d2b8     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000002bc       __imp__qsort               3001d2bc     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0002:000002c0       \177api-ms-win-crt-utility-l1-1-0_NULL_THUNK_DATA 3001d2c0     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0002:000002c4       ___guard_check_icall_fptr  3001d2c4     MSVCRT:guard_support.obj
+ 0002:000002c8       ___castguard_check_failure_os_handled_fptr 3001d2c8     MSVCRT:guard_support.obj
+ 0002:000002cc       ___xc_a                    3001d2cc     MSVCRT:initializers.obj
+ 0002:000002d0       ___xc_z                    3001d2d0     MSVCRT:initializers.obj
+ 0002:000002d4       ___xi_a                    3001d2d4     MSVCRT:initializers.obj
+ 0002:000002d8       ___xi_z                    3001d2d8     MSVCRT:initializers.obj
+ 0002:000002dc       ___xl_a                    3001d2dc     MSVCRT:tlssup.obj
+ 0002:000002e0       ___xl_z                    3001d2e0     MSVCRT:tlssup.obj
+ 0002:000002e4       ___xp_a                    3001d2e4     MSVCRT:initializers.obj
+ 0002:000002e8       ___xp_z                    3001d2e8     MSVCRT:initializers.obj
+ 0002:000002ec       ___xt_a                    3001d2ec     MSVCRT:initializers.obj
+ 0002:000002f0       ___xt_z                    3001d2f0     MSVCRT:initializers.obj
+ 0002:00000338       ??_C@_0BB@FOFFBPIC@NSPR_LOG_MODULES@ 3001d338     prlog.obj
+ 0002:0000034c       ??_C@_0BG@FDNKGKNI@?$CF64?$FLA?9Za?9z0?99?$FN?$CFn?3?$CFd?$CFn@ 3001d34c     prlog.obj
+ 0002:00000364       ??_C@_04JNABKDKF@sync@     3001d364     prlog.obj
+ 0002:0000036c       ??_C@_07NBFOMEGJ@bufsize@  3001d36c     prlog.obj
+ 0002:00000374       ??_C@_03NFKEKGGK@all@      3001d374     prlog.obj
+ 0002:00000378       ??_C@_0CF@PJNLIFIJ@Unrecognized?5NSPR_LOG_MODULE?3?5?$CFs@ 3001d378     prlog.obj
+ 0002:000003a0       ??_C@_05CIGKPEHD@?5?0?5?$CFn@ 3001d3a0     prlog.obj
+ 0002:000003a8       ??_C@_0O@DFNODIOH@NSPR_LOG_FILE@ 3001d3a8     prlog.obj
+ 0002:000003b8       ??_C@_0CF@OOHPCBGD@Unable?5to?5create?5nspr?5log?5file?5?8@ 3001d3b8     prlog.obj
+ 0002:000003e0       ??_C@_01NOFIACDB@w@        3001d3e0     prlog.obj
+ 0002:000003e4       ??_C@_09FBIJNJHA@?$CFld?$FL?$CFp?$FN?3?5@ 3001d3e4     prlog.obj
+ 0002:000003f0       ??_C@_08FLEMCONJ@Aborting@ 3001d3f0     prlog.obj
+ 0002:000003fc       ??_C@_0CB@CEKDDGMF@Assertion?5failure?3?5?$CFs?0?5at?5?$CFs?3?$CFd?6@ 3001d3fc     prlog.obj
+ 0002:00000420       ??_C@_0BB@JCEFLFJE@0123456789abcdef@ 3001d420     prprf.obj
+ 0002:00000434       ??_C@_0BB@JGGOGLEG@0123456789ABCDEF@ 3001d434     prprf.obj
+ 0002:00000448       ??_C@_01CLKCMJKC@?5@       3001d448     prprf.obj
+ 0002:0000044c       ??_C@_01GBGANLPD@0@        3001d44c     prprf.obj
+ 0002:00000450       ??_C@_06OJHGLDPL@?$CInull?$CJ@ 3001d450     prprf.obj
+ 0002:00000458       ??_C@_0BM@EDANBGNC@NETSCAPE_LOCALIZATION_DEBUG@ 3001d458     prprf.obj
+ 0002:00000474       ??_C@_0DA@IJFABNOB@either?5no?5?$CKOR?$CK?5all?5arguments?5are@ 3001d474     prprf.obj
+ 0002:000004a4       ??_C@_0BM@NKBIDME@PR_MALLOC?$CI?$CJ?5error?5for?5?$CC?$CFs?$CC?6@ 3001d4a4     prprf.obj
+ 0002:000004c0       ??_C@_0DF@OEMDAELK@invalid?5argument?5number?5?$CIvalid?5r@ 3001d4c0     prprf.obj
+ 0002:000004f8       ??_C@_0DL@KHAMPEHE@?$CK?5width?5specifier?5not?5support?5fo@ 3001d4f8     prprf.obj
+ 0002:00000534       ??_C@_0DP@FPNIBCM@?$CK?5precision?5specifier?5not?5suppor@ 3001d534     prprf.obj
+ 0002:00000574       ??_C@_0BD@CPJCMAJK@unknown?5type?5?$CC?$CFs?$CC?6@ 3001d574     prprf.obj
+ 0002:00000588       ??_C@_0CA@LPDKMKNH@numbered?5argument?5type?5unknown?6@ 3001d588     prprf.obj
+ 0002:000005a8       ??_C@_01FGNFDNOH@?$CF@     3001d5a8     prprf.obj
+ 0002:000005ac       ??_C@_01LOCGONAA@?$AA@     3001d5ac     prprf.obj
+ 0002:000005e0       ??_C@_0CK@JKELFPOI@unable?5to?5grow?5monitor?5cache?5has@ 3001d5e0     prcmon.obj
+ 0002:0000060c       ??_C@_0CK@JOFFJCLF@expanded?5monitor?5cache?5to?5?$CFd?5?$CIbu@ 3001d60c     prcmon.obj
+ 0002:00000638       ??_C@_08HPBFPDOD@error?5?$CFd@ 3001d638     prlink.obj
+ 0002:00000644       ??_C@_0M@DICCFICH@linker?9lock@ 3001d644     prlink.obj
+ 0002:00000650       ??_C@_0L@NMLACBOJ@Executable@ 3001d650     prlink.obj
+ 0002:0000065c       ??_C@_0BJ@FKLHIDOM@Loaded?5library?5?$CFs?5?$CIinit?$CJ@ 3001d65c     prlink.obj
+ 0002:00000678       ??_C@_0BA@MPOJOFMM@LD_LIBRARY_PATH@ 3001d678     prlink.obj
+ 0002:00000688       ??_C@_06PHCAGNF@?4?$DL?2lib@ 3001d688     prlink.obj
+ 0002:00000690       ??_C@_04HLONOPDM@?4dll@    3001d690     prlink.obj
+ 0002:00000698       ??_C@_07MHLIEPKG@?$CFs?2?$CFs?$CFs@ 3001d698     prlink.obj
+ 0002:000006a0       ??_C@_05BMGBEOOC@?$CFs?2?$CFs@ 3001d6a0     prlink.obj
+ 0002:000006a8       ??_C@_0BJ@NNHLCGND@?$CFs?5incr?5?$DN?$DO?5?$CFd?5?$CIfind?5lib?$CJ@ 3001d6a8     prlink.obj
+ 0002:000006c4       ??_C@_0L@GADJFIGK@NODL_TABLE@ 3001d6c4     prlink.obj
+ 0002:000006d0       ??_C@_0BN@CIHPHABI@Loaded?5library?5?$CFs?5?$CIload?5lib?$CJ@ 3001d6d0     prlink.obj
+ 0002:000006f0       ??_C@_0O@NCLJPEKD@?$CFs?5decr?5?$DN?$DO?5?$CFd@ 3001d6f0     prlink.obj
+ 0002:00000700       ??_C@_0BE@NAMHCMDI@Unloaded?5library?5?$CFs@ 3001d700     prlink.obj
+ 0002:00000714       ??_C@_0BH@EPINKNDE@?$CFs?5incr?5?$DN?$DO?5?$CFd?5?$CIfor?5?$CFs?$CJ@ 3001d714     prlink.obj
+ 0002:0000072c       ??_C@_0BP@EOHJCGBL@Loaded?5library?5?$CFs?5?$CIstatic?5lib?$CJ@ 3001d72c     prlink.obj
+ 0002:00000750       __real@3fe0000000000000    3001d750     pralarm.obj
+ 0002:00000760       __xmm@41f00000000000000000000000000000 3001d760     pralarm.obj
+ 0002:00000888       ??_C@_08KEBCLIFP@Infinity@ 3001d888     prdtoa.obj
+ 0002:00000894       ??_C@_03ICJPMMHB@NaN@      3001d894     prdtoa.obj
+ 0002:00000898       ??_C@_03HMNOHIEN@?$CF?$CLd@ 3001d898     prdtoa.obj
+ 0002:000008a0       __real@0000000000000000    3001d8a0     prdtoa.obj
+ 0002:000008a8       __real@3fc68a288b60c8b3    3001d8a8     prdtoa.obj
+ 0002:000008b0       __real@3fcfffff94a03595    3001d8b0     prdtoa.obj
+ 0002:000008b8       __real@3fd287a7636f4361    3001d8b8     prdtoa.obj
+ 0002:000008c0       __real@3fd34413509f79fb    3001d8c0     prdtoa.obj
+ 0002:000008c8       __real@3fdfffff94a03595    3001d8c8     prdtoa.obj
+ 0002:000008d0       __real@3fe0000035afe535    3001d8d0     prdtoa.obj
+ 0002:000008d8       __real@3ff0000000000000    3001d8d8     prdtoa.obj
+ 0002:000008e0       __real@3ff8000000000000    3001d8e0     prdtoa.obj
+ 0002:000008e8       __real@4000000000000000    3001d8e8     prdtoa.obj
+ 0002:000008f0       __real@4014000000000000    3001d8f0     prdtoa.obj
+ 0002:000008f8       __real@401c000000000000    3001d8f8     prdtoa.obj
+ 0002:00000900       __real@4024000000000000    3001d900     prdtoa.obj
+ 0002:00000908       __real@75154fdd7f73bf3c    3001d908     prdtoa.obj
+ 0002:00000910       __real@bff0000000000000    3001d910     prdtoa.obj
+ 0002:00000920       __xmm@80000000000000008000000000000000 3001d920     prdtoa.obj
+ 0002:00000930       ??_C@_0N@JMHEBJEK@2?41?5yyyymmdd@ 3001d930     prinit.obj
+ 0002:00000940       ??_C@_05DDECJJKE@clock@    3001d940     prinit.obj
+ 0002:00000948       ??_C@_04JGPGOAJF@cmon@     3001d948     prinit.obj
+ 0002:00000950       ??_C@_02KFNNKBCK@io@       3001d950     prinit.obj
+ 0002:00000954       ??_C@_03KPACMFAJ@mon@      3001d954     prinit.obj
+ 0002:00000958       ??_C@_06JIEOPDBD@linker@   3001d958     prinit.obj
+ 0002:00000960       ??_C@_04PNAHEAFM@cvar@     3001d960     prinit.obj
+ 0002:00000968       ??_C@_05KMAGFECK@sched@    3001d968     prinit.obj
+ 0002:00000970       ??_C@_06FJHNOCKE@thread@   3001d970     prinit.obj
+ 0002:00000978       ??_C@_02DPGMDCM@gc@        3001d978     prinit.obj
+ 0002:0000097c       ??_C@_0BP@DBJKIJNP@PR_Cleanup?3?5shutting?5down?5NSPR@ 3001d97c     prinit.obj
+ 0002:0000099c       ??_C@_0CO@OIGMNGDI@PR_Cleanup?3?5clean?5up?5before?5dest@ 3001d99c     prinit.obj
+ 0002:000009cc       ??_C@_0M@CDHNGIPM@?$CFu?4?$CFu?4?$CFu?4?$CFu@ 3001d9cc     prnetdb.obj
+ 0002:000009d8       ??_C@_05NFENELLP@WINNT@    3001d9d8     prsystem.obj
+ 0002:000009e0       ??_C@_03NDFEINMN@x86@      3001d9e0     prsystem.obj
+ 0002:000009e4       ??_C@_03KOEHGMDN@Sun@      3001d9e4     prtime.obj
+ 0002:000009e8       ??_C@_03PDAGKDH@Mon@       3001d9e8     prtime.obj
+ 0002:000009ec       ??_C@_03NAGEINEP@Tue@      3001d9ec     prtime.obj
+ 0002:000009f0       ??_C@_03MHOMLAJA@Wed@      3001d9f0     prtime.obj
+ 0002:000009f4       ??_C@_03IOFIKPDN@Thu@      3001d9f4     prtime.obj
+ 0002:000009f8       ??_C@_03IDIOELNC@Fri@      3001d9f8     prtime.obj
+ 0002:000009fc       ??_C@_03FEFJNEK@Sat@       3001d9fc     prtime.obj
+ 0002:00000a00       ??_C@_06OOPIFAJ@Sunday@    3001da00     prtime.obj
+ 0002:00000a08       ??_C@_06JLEDEDGH@Monday@   3001da08     prtime.obj
+ 0002:00000a10       ??_C@_07BAAGCFCM@Tuesday@  3001da10     prtime.obj
+ 0002:00000a18       ??_C@_09DLIGFAKA@Wednesday@ 3001da18     prtime.obj
+ 0002:00000a24       ??_C@_08HACCIKIA@Thursday@ 3001da24     prtime.obj
+ 0002:00000a30       ??_C@_06JECMNKMI@Friday@   3001da30     prtime.obj
+ 0002:00000a38       ??_C@_08INBOOONO@Saturday@ 3001da38     prtime.obj
+ 0002:00000a44       ??_C@_03JIHJHPIE@Jan@      3001da44     prtime.obj
+ 0002:00000a48       ??_C@_03HJBDCHOM@Feb@      3001da48     prtime.obj
+ 0002:00000a4c       ??_C@_03ODNJBKGA@Mar@      3001da4c     prtime.obj
+ 0002:00000a50       ??_C@_03LEOLGMJP@Apr@      3001da50     prtime.obj
+ 0002:00000a54       ??_C@_03CNMDKL@May@        3001da54     prtime.obj
+ 0002:00000a58       ??_C@_03IDFGHECI@Jun@      3001da58     prtime.obj
+ 0002:00000a5c       ??_C@_03LBGABGKK@Jul@      3001da5c     prtime.obj
+ 0002:00000a60       ??_C@_03IFJFEIGA@Aug@      3001da60     prtime.obj
+ 0002:00000a64       ??_C@_03GGCAPAJC@Sep@      3001da64     prtime.obj
+ 0002:00000a68       ??_C@_03BMAOKBAD@Oct@      3001da68     prtime.obj
+ 0002:00000a6c       ??_C@_03JPJOFNIA@Nov@      3001da6c     prtime.obj
+ 0002:00000a70       ??_C@_03MKABNOCG@Dec@      3001da70     prtime.obj
+ 0002:00000a74       ??_C@_07CGJPFGJA@January@  3001da74     prtime.obj
+ 0002:00000a7c       ??_C@_08GNJGEPFN@February@ 3001da7c     prtime.obj
+ 0002:00000a88       ??_C@_05HPCKOFNC@March@    3001da88     prtime.obj
+ 0002:00000a90       ??_C@_05DMJDNLEJ@April@    3001da90     prtime.obj
+ 0002:00000a98       ??_C@_04CNLMGBGM@June@     3001da98     prtime.obj
+ 0002:00000aa0       ??_C@_04MIEPOIFP@July@     3001daa0     prtime.obj
+ 0002:00000aa8       ??_C@_06LBBHFDDG@August@   3001daa8     prtime.obj
+ 0002:00000ab0       ??_C@_09BHHEALKD@September@ 3001dab0     prtime.obj
+ 0002:00000abc       ??_C@_07JJNFCEND@October@  3001dabc     prtime.obj
+ 0002:00000ac4       ??_C@_08HCHEGEOA@November@ 3001dac4     prtime.obj
+ 0002:00000ad0       ??_C@_08EDHMEBNP@December@ 3001dad0     prtime.obj
+ 0002:00000adc       ??_C@_0BF@GENKMLLO@?$CFa?5?$CFb?5?$CFd?5?$CFH?3?$CFM?3?$CFS?5?$CFY@ 3001dadc     prtime.obj
+ 0002:00000af4       ??_C@_05HNNDPHHB@?$CF?42ld@ 3001daf4     prtime.obj
+ 0002:00000afc       ??_C@_04FHKNIFPB@?$CF?43d@ 3001dafc     prtime.obj
+ 0002:00000b04       ??_C@_02DEDBPAFC@AM@       3001db04     prtime.obj
+ 0002:00000b08       ??_C@_02CJNFDJBF@PM@       3001db08     prtime.obj
+ 0002:00000b0c       ??_C@_04FGGPOPMG@?$CF?42d@ 3001db0c     prtime.obj
+ 0002:00000b14       ??_C@_02DPKJAMEF@?$CFd@    3001db14     prtime.obj
+ 0002:00000b18       ??_C@_08KAHCGMHG@?$CFm?1?$CFd?1?$CFy@ 3001db18     prtime.obj
+ 0002:00000b24       ??_C@_08OAHPJFNN@?$CFH?3?$CFM?3?$CFS@ 3001db24     prtime.obj
+ 0002:00000b30       ??_C@_04FCOCJDHE@?$CF?44d@ 3001db30     prtime.obj
+ 0002:00000b38       ??_C@_02HOGMBHDI@?$CFZ@    3001db38     prtime.obj
+ 0002:00000b3c       ??_C@_0L@OPPKPNLG@read?5?9?$DO?5?$CFd@ 3001db3c     prfile.obj
+ 0002:00000b48       ??_C@_0M@JPLLAFGA@write?5?9?$DO?5?$CFd@ 3001db48     prfile.obj
+ 0002:00000b54       ??_C@_0O@LLDLGALD@connect?5?9?$DO?5?$CFd@ 3001db54     prsocket.obj
+ 0002:00000b64       ??_C@_0CF@BFOONGPI@recv?3?5fd?$DN?$CFp?5osfd?$DN?$CFd?5buf?$DN?$CFp?5amoun@ 3001db64     prsocket.obj
+ 0002:00000b8c       ??_C@_0CG@CMEHBMJG@recv?5?9?$DO?5?$CFd?0?5error?5?$DN?5?$CFd?0?5os?5error@ 3001db8c     prsocket.obj
+ 0002:00000bb4       ??_C@_0CF@HEONJPEH@send?3?5fd?$DN?$CFp?5osfd?$DN?$CFd?5buf?$DN?$CFp?5amoun@ 3001dbb4     prsocket.obj
+ 0002:00000bdc       ??_C@_0L@PBMNONKH@send?5?9?$DO?5?$CFd@ 3001dbdc     prsocket.obj
+ 0002:00000be8       ??_C@_09PAJOJHCH@PR_Poll?$CI?$CJ@ 3001dbe8     prsocket.obj
+ 0002:00000bf4       ??_C@_0M@FPLAADEN@PR_Select?$CI?$CJ@ 3001dbf4     prsocket.obj
+ 0002:00000c00       ??_C@_0BO@CPJEFKNF@PR_Sleep?$CIPR_INTERVAL_NO_WAIT?$CJ@ 3001dc00     prcthr.obj
+ 0002:00000c20       ??_C@_0L@GKCMEGHM@PR_Yield?$CI?$CJ@ 3001dc20     prcthr.obj
+ 0002:00000c2c       ??_C@_0BD@CDCCIMO@PR_Yield?3?5yielding@ 3001dc2c     prcthr.obj
+ 0002:00000c40       ??_C@_0P@EDNCJOIB@PR_Yield?3?5done@ 3001dc40     prcthr.obj
+ 0002:00000c50       ??_C@_0CA@LEBGEEJC@?$CF05d?$FL?$CF08p?$FN?5pri?$DN?$CF2d?5flags?$DN0x?$CF02x@ 3001dc50     prdump.obj
+ 0002:00000c70       ??_C@_08BCMHAGCD@?5lock?$DN?$CFp@ 3001dc70     prdump.obj
+ 0002:00000c7c       ??_C@_0BJ@IFNPECAF@?5condvar?$DN?$CFp?5sleep?$DN?$CFlldms@ 3001dc7c     prdump.obj
+ 0002:00000c98       ??_C@_0L@POOLKPGE@?5suspended@ 3001dc98     prdump.obj
+ 0002:00000ca4       ??_C@_01EEMJAFIK@?6@       3001dca4     prdump.obj
+ 0002:00000ca8       ??_C@_0BB@CHEKPEOI@Current?5Thread?3?6@ 3001dca8     prdump.obj
+ 0002:00000cbc       ??_C@_0BD@FIPHJOFA@Runnable?5Threads?3?6@ 3001dcbc     prdump.obj
+ 0002:00000cd0       ??_C@_0BN@KCCJCLOB@CondVar?5timed?5wait?5Threads?3?6@ 3001dcd0     prdump.obj
+ 0002:00000cf0       ??_C@_0BH@BMIJIOII@CondVar?5wait?5Threads?3?6@ 3001dcf0     prdump.obj
+ 0002:00000d08       ??_C@_0BE@CJKPEPGL@Suspended?5Threads?3?6@ 3001dd08     prdump.obj
+ 0002:00000d1c       ??_C@_0CA@MPNBAGLO@PR_Wait?3?5cvar?$DN?$CFp?5waiting?5for?5?$CFd@ 3001dd1c     prucv.obj
+ 0002:00000d3c       ??_C@_0BO@HNNEBJAG@PR_Wait?3?5cvar?$DN?$CFp?5done?5waiting@ 3001dd3c     prucv.obj
+ 0002:00000d5c       ??_C@_0BL@LCBFCALP@_PR_NotifyCondVar?3?5cvar?$DN?$CFp@ 3001dd5c     prucv.obj
+ 0002:00000d78       ??_C@_0BP@GNCOLIBM@ExpireWaits?3?5elapsed?$DN?$CFlld?5usec@ 3001dd78     prucv.obj
+ 0002:00000d98       ??_C@_0BG@LBIGCOAO@PR_NotifyAll?3?5cvar?$DN?$CFp@ 3001dd98     prucv.obj
+ 0002:00000db0       ??_C@_0BD@KOINECED@IntsOn?$FL0?$FN?3?5?$CFs?5intr@ 3001ddb0     prulock.obj
+ 0002:00000dc4       ??_C@_0P@PAIIOEID@thread?5exiting@ 3001ddc4     pruthr.obj
+ 0002:00000dd4       ??_C@_07NAAKFDPJ@pausing@  3001ddd4     pruthr.obj
+ 0002:00000ddc       ??_C@_0BE@DDBGMFBD@switching?5to?5?$CFd?$FL?$CFp?$FN@ 3001dddc     pruthr.obj
+ 0002:00000df8       ??_C@_04FGAJMCLA@?2?$CK?4?$CK@ 3001ddf8     ntio.obj
+ 0002:00000e00       ??_C@_02EAOCEIGI@?$DP?$CK@ 3001de00     ntio.obj
+ 0002:00000e04       ??_C@_03OJOMBHFH@?4?2?1@   3001de04     ntio.obj
+ 0002:00000e08       ??_C@_03GIOIKFCO@C?3?2@    3001de08     ntio.obj
+ 0002:00000e0c       ??_C@_0DB@CBOFALLF@PR_SetThreadPriority?3?5can?8t?5set?5@ 3001de0c     ntthread.obj
+ 0002:00000e40       ??_C@_06IOBDPLFO@?5?$AM?6?$AN?7?$AL@ 3001de40     ntmisc.obj
+ 0002:00000e80       __pDefaultRawDllMain       3001de80     MSVCRT:dll_dllmain.obj
+ 0002:00000e80       __pRawDllMain              3001de80     MSVCRT:dll_dllmain.obj
+ 0002:00000e88       __load_config_used         3001de88     MSVCRT:loadcfg.obj
+ 0002:00000f80       __tls_used                 3001df80     MSVCRT:tlssup.obj
+ 0002:00000f98       ___safe_se_handler_table   3001df98     <linker-defined>
+ 0002:00000f9c       ___volatile_metadata       3001df9c     <linker-defined>
+ 0002:000012b0       ___rtc_iaa                 3001e2b0     MSVCRT:initsect.obj
+ 0002:000012b4       ___rtc_izz                 3001e2b4     MSVCRT:initsect.obj
+ 0002:000012b8       ___rtc_taa                 3001e2b8     MSVCRT:initsect.obj
+ 0002:000012bc       ___rtc_tzz                 3001e2bc     MSVCRT:initsect.obj
+ 0002:000012c0       __tls_start                3001e2c0     MSVCRT:tlssup.obj
+ 0002:000012c4       __pr_io_restarted_io       3001e2c4     ntio.obj
+ 0002:000012c8       __pr_current_fiber         3001e2c8     ntthread.obj
+ 0002:000012cc       __pr_fiber_last_run        3001e2cc     ntthread.obj
+ 0002:000012d0       __pr_ints_off              3001e2d0     ntthread.obj
+ 0002:000012d4       __pr_current_cpu           3001e2d4     ntthread.obj
+ 0002:000012d8       __tls_end                  3001e2d8     MSVCRT:tlssup.obj
+ 0002:000031e0       __IMPORT_DESCRIPTOR_WSOCK32 300201e0     wsock32:WSOCK32.dll
+ 0002:000031f4       __IMPORT_DESCRIPTOR_WINMM  300201f4     winmm:WINMM.dll
+ 0002:00003208       __IMPORT_DESCRIPTOR_KERNEL32 30020208     kernel32:KERNEL32.dll
+ 0002:0000321c       __IMPORT_DESCRIPTOR_VCRUNTIME140 3002021c     vcruntime:VCRUNTIME140.dll
+ 0002:00003230       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 30020230     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00003244       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 30020244     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00003258       __IMPORT_DESCRIPTOR_api-ms-win-crt-environment-l1-1-0 30020258     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:0000326c       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 3002026c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00003280       __IMPORT_DESCRIPTOR_api-ms-win-crt-convert-l1-1-0 30020280     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:00003294       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 30020294     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000032a8       __IMPORT_DESCRIPTOR_api-ms-win-crt-time-l1-1-0 300202a8     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000032bc       __IMPORT_DESCRIPTOR_api-ms-win-crt-filesystem-l1-1-0 300202bc     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:000032d0       __IMPORT_DESCRIPTOR_api-ms-win-crt-utility-l1-1-0 300202d0     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0002:000032e4       __NULL_IMPORT_DESCRIPTOR   300202e4     wsock32:WSOCK32.dll
+ 0003:000000f8       __pr_active_local_threadQ  300210f8     prinit.obj
+ 0003:00000100       __pr_active_global_threadQ 30021100     prinit.obj
+ 0003:00000108       __pr_cpuQ                  30021108     prinit.obj
+ 0003:00000238       __pr_fileMethods           30021238     prfile.obj
+ 0003:000003a8       __pr_freeStacks            300213a8     prustack.obj
+ 0003:000003b0       __pr_maxFreeStacks         300213b0     prustack.obj
+ 0003:000003b8       __nt_ticksPerSec           300213b8     ntinrval.obj
+ 0003:000003c0       ___security_cookie         300213c0     MSVCRT:gs_cookie.obj
+ 0003:00000400       ___security_cookie_complement 30021400     MSVCRT:gs_cookie.obj
+ 0003:00000410       __fltused                  30021410     MSVCRT:fltused.obj
+ 0003:00000420       ___isa_enabled             30021420     MSVCRT:cpu_disp.obj
+ 0003:00000428       ___isa_inverted            30021428     MSVCRT:cpu_disp.obj
+ 0003:00000430       ___scrt_native_dllmain_reason 30021430     MSVCRT:utility.obj
+ 0003:00000434       ___scrt_ucrt_dll_is_in_use 30021434     MSVCRT:ucrt_stubs.obj
+ 0003:00000500       __pr_initialized           30021500     prinit.obj
+ 0003:00000518       __pr_dnsLock               30021518     prnetdb.obj
+ 0003:0000051c       __getproto_lock            3002151c     prnetdb.obj
+ 0003:00000524       __pr_recycleThreads        30021524     prcthr.obj
+ 0003:00000528       __pr_tpd_destructors       30021528     prtpd.obj
+ 0003:00000538       __pr_primordialCPU         30021538     prucpu.obj
+ 0003:0000053c       __pr_cpu_affinity_mask     3002153c     prucpu.obj
+ 0003:00000544       _suspendAllOn              30021544     pruthr.obj
+ 0003:00000548       _suspendAllThread          30021548     pruthr.obj
+ 0003:00000550       _dwCachedVolumeSerialNumbers 30021550     ntio.obj
+ 0003:000005b8       _dwLastCachedDrive         300215b8     ntio.obj
+ 0003:000005bc       _dwRemoveableDrivesToCheck 300215bc     ntio.obj
+ 0003:00000e0c       __pr_schedLock             30021e0c     ntthread.obj
+ 0003:00000e10       __pr_interruptTable        30021e10     ntthread.obj
+ 0003:00000e1c       __nt_bitShift              30021e1c     ntinrval.obj
+ 0003:00000e20       __nt_highMask              30021e20     ntinrval.obj
+ 0003:00000e24       __tls_index                30021e24     MSVCRT:tlssup.obj
+ 0003:00000e2c       ___isa_available           30021e2c     MSVCRT:cpu_disp.obj
+ 0003:00000e30       ___favor                   30021e30     MSVCRT:cpu_disp.obj
+ 0003:00000e34       ___avx10_version           30021e34     MSVCRT:cpu_disp.obj
+ 0003:00000e38       ?__type_info_root_node@@3U__type_info_node@@A 30021e38     MSVCRT:tncleanup.obj
+ 0003:00000e40       ___scrt_current_native_startup_state 30021e40     MSVCRT:utility.obj
+ 0003:00000e44       ___scrt_native_startup_lock 30021e44     MSVCRT:utility.obj
+ 0003:00000e64       ___scrt_debugger_hook_flag 30021e64     MSVCRT:utility_desktop.obj
+ 0003:00000e68       __nt_idleCount             30021e68     <common>
+ 0003:00000e70       __nt_idleList              30021e70     <common>
+ 0003:00000e80       __nt_idleLock              30021e80     <common>
+ 0003:00000ea0       _cachedVolumeLock          30021ea0     <common>
+ 0003:00000eb8       __nt_version_gets_lockfile_completion 30021eb8     <common>
+ 0003:00000ec0       __pr_ioq_lock              30021ec0     <common>
+ 0003:00000ed8       __pr_global_threads        30021ed8     <common>
+ 0003:00000edc       __pr_local_threads         30021edc     <common>
+ 0003:00000ee0       __pr_primordialExitCVar    30021ee0     <common>
+ 0003:00000ee4       __pr_primordialExitCount   30021ee4     <common>
+ 0003:00000ee8       __pr_activeLock            30021ee8     <common>
+ 0003:00000ef0       __pr_deadUserQ             30021ef0     <common>
+ 0003:00000ef8       __pr_deadNativeQ           30021ef8     <common>
+ 0003:00000f00       __pr_numUserDead           30021f00     <common>
+ 0003:00000f04       __pr_numNativeDead         30021f04     <common>
+ 0003:00000f08       __pr_deadQLock             30021f08     <common>
+ 0003:00000f0c       __pr_numFreeStacks         30021f0c     <common>
+ 0003:00000f10       __pr_stackLock             30021f10     <common>
+ 0003:00000f14       __pr_numCPU                30021f14     <common>
+ 0003:00000f18       __pr_md_idle_cpus          30021f18     <common>
+ 0003:00000f1c       __pr_dumpOut               30021f1c     <common>
+ 0003:00000f20       __pr_filedesc_freelist_lock 30021f20     <common>
+ 0003:00000f24       __pr_filedesc_freelist     30021f24     <common>
+ 0003:00000f28       __pr_flock_lock            30021f28     <common>
+ 0003:00000f2c       __pr_sleeplock             30021f2c     <common>
+ 0003:00000f30       __pr_stderr                30021f30     <common>
+ 0003:00000f34       __pr_stdout                30021f34     <common>
+ 0003:00000f38       __pr_stdin                 30021f38     <common>
+ 0003:00000f3c       __pr_gc_lm                 30021f3c     <common>
+ 0003:00000f40       __pr_thread_lm             30021f40     <common>
+ 0003:00000f44       __pr_sched_lm              30021f44     <common>
+ 0003:00000f48       __pr_linker_lm             30021f48     <common>
+ 0003:00000f4c       __pr_mon_lm                30021f4c     <common>
+ 0003:00000f50       __pr_cvar_lm               30021f50     <common>
+ 0003:00000f54       __pr_io_lm                 30021f54     <common>
+ 0003:00000f58       __pr_cmon_lm               30021f58     <common>
+ 0003:00000f5c       __pr_clock_lm              30021f5c     <common>
+ 0003:00000f60       __pr_terminationCVLock     30021f60     <common>
+ 0003:00000f64       __pr_systemActive          30021f64     <common>
+ 0003:00000f68       __pr_userActive            30021f68     <common>
+ 0003:00000f6c       __pr_utid                  30021f6c     <common>
+ 0003:00000f80       __pr_cpuLock               30021f80     <common>
+ 0003:00000f98       __pr_pageSize              30021f98     <common>
+ 0003:00000f9c       __pr_pageShift             30021f9c     <common>
+ 0003:00000fa0       __pr_mcache_ready          30021fa0     <common>
+ 0003:00000fa4       __pr_mcacheLock            30021fa4     <common>
+ 0003:00000fa8       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 30021fa8     <common>
+ 0003:00000fb0       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@9 30021fb0     <common>
+ 0003:00000fb8       ___dyn_tls_init_callback   30021fb8     <common>
+
+ entry point at        0001:0001b620
+
+ Static symbols
+
+ 0002:fffe3000       .idata$6                   30000000     ucrt:api-ms-win-crt-math-l1-1-0.dll
+ 0001:00000000       _MW_AddHashInternal        30001000 f   prmwait.obj
+ 0001:00000090       _MW_Init                   30001090 f   prmwait.obj
+ 0001:00000120       _MW_Init2                  30001120 f   prmwait.obj
+ 0001:00000970       __MW_DoneInternal          30001970 f   prmwait.obj
+ 0001:000009c0       __MW_LookupInternal        300019c0 f   prmwait.obj
+ 0001:00000a30       __MW_PollInternal          30001a30 f   prmwait.obj
+ 0001:00000e88       $LN33                      30001e88     prmapopt.obj
+ 0001:00000fd4       $LN30                      30001fd4     prmapopt.obj
+ 0001:00001270       _pl_TopClose               30002270 f   prlayer.obj
+ 0001:000012a0       _pl_DefRead                300022a0 f   prlayer.obj
+ 0001:000012c0       _pl_DefWrite               300022c0 f   prlayer.obj
+ 0001:000012e0       _pl_DefAvailable           300022e0 f   prlayer.obj
+ 0001:00001300       _pl_DefAvailable64         30002300 f   prlayer.obj
+ 0001:00001320       _pl_DefFsync               30002320 f   prlayer.obj
+ 0001:00001340       _pl_DefSeek                30002340 f   prlayer.obj
+ 0001:00001360       _pl_DefSeek64              30002360 f   prlayer.obj
+ 0001:00001380       _pl_DefFileInfo            30002380 f   prlayer.obj
+ 0001:000013a0       _pl_DefFileInfo64          300023a0 f   prlayer.obj
+ 0001:000013c0       _pl_DefWritev              300023c0 f   prlayer.obj
+ 0001:000013e0       _pl_DefConnect             300023e0 f   prlayer.obj
+ 0001:00001400       _pl_TopAccept              30002400 f   prlayer.obj
+ 0001:00001480       _pl_DefBind                30002480 f   prlayer.obj
+ 0001:000014a0       _pl_DefListen              300024a0 f   prlayer.obj
+ 0001:000014c0       _pl_DefShutdown            300024c0 f   prlayer.obj
+ 0001:000014e0       _pl_DefRecv                300024e0 f   prlayer.obj
+ 0001:00001500       _pl_DefSend                30002500 f   prlayer.obj
+ 0001:00001520       _pl_DefRecvfrom            30002520 f   prlayer.obj
+ 0001:00001540       _pl_DefSendto              30002540 f   prlayer.obj
+ 0001:00001560       _pl_DefPoll                30002560 f   prlayer.obj
+ 0001:00001580       _pl_DefAcceptread          30002580 f   prlayer.obj
+ 0001:000015a0       _pl_DefTransmitfile        300025a0 f   prlayer.obj
+ 0001:000015c0       _pl_DefGetsockname         300025c0 f   prlayer.obj
+ 0001:000015e0       _pl_DefGetpeername         300025e0 f   prlayer.obj
+ 0001:00001600       _pl_DefGetsockopt          30002600 f   prlayer.obj
+ 0001:00001620       _pl_DefSetsockopt          30002620 f   prlayer.obj
+ 0001:00001640       _pl_DefGetsocketoption     30002640 f   prlayer.obj
+ 0001:00001660       _pl_DefSetsocketoption     30002660 f   prlayer.obj
+ 0001:00002360       _BuildArgArray             30003360 f   prprf.obj
+ 0001:00002764       $LN163                     30003764     prprf.obj
+ 0001:00002780       $LN162                     30003780     prprf.obj
+ 0001:000027b8       $LN164                     300037b8     prprf.obj
+ 0001:000027f0       _FuncStuff                 300037f0 f   prprf.obj
+ 0001:00002820       _GrowStuff                 30003820 f   prprf.obj
+ 0001:000028a0       _LimitStuff                300038a0 f   prprf.obj
+ 0001:00002c00       _cvt_f                     30003c00 f   prprf.obj
+ 0001:00002cc0       _dosprintf                 30003cc0 f   prprf.obj
+ 0001:0000357c       $LN271                     3000457c     prprf.obj
+ 0001:000035a8       $LN270                     300045a8     prprf.obj
+ 0001:000035dc       $LN272                     300045dc     prprf.obj
+ 0001:00003600       _fill_n                    30004600 f   prprf.obj
+ 0001:000037d0       _Convert                   300047d0 f   prscanf.obj
+ 0001:00003ae4       $LN94                      30004ae4     prscanf.obj
+ 0001:00003b04       $LN93                      30004b04     prscanf.obj
+ 0001:00003b58       $LN95                      30004b58     prscanf.obj
+ 0001:00003b70       _DoScanf                   30004b70 f   prscanf.obj
+ 0001:00003cf0       _GetFloat                  30004cf0 f   prscanf.obj
+ 0001:00003f40       _GetInt                    30004f40 f   prscanf.obj
+ 0001:00004268       $LN69                      30005268     prscanf.obj
+ 0001:0000427c       $LN68                      3000527c     prscanf.obj
+ 0001:000042e0       _StringGetChar             300052e0 f   prscanf.obj
+ 0001:00004300       _StringUngetChar           30005300 f   prscanf.obj
+ 0001:00004310       __pr_strtoull              30005310 f   prscanf.obj
+ 0001:00004580       _ExpandMonitorCache        30005580 f   prcmon.obj
+ 0001:00004a80       _DLLErrorInternal          30005a80 f   prlink.obj
+ 0001:00005100       _pr_FindSymbolInLib        30006100 f   prlink.obj
+ 0001:000051b0       _pr_UnlockedFindLibrary    300061b0 f   prlink.obj
+ 0001:00005280       _GetPageSize               30006280 f   prosdep.obj
+ 0001:00005680       _pr_alarmNotifier          30006680 f   pralarm.obj
+ 0001:00005820       _Balloc                    30006820 f   prdtoa.obj
+ 0001:00006b3c       $LN306                     30007b3c     prdtoa.obj
+ 0001:00007d30       $LN354                     30008d30     prdtoa.obj
+ 0001:00007d44       $LN353                     30008d44     prdtoa.obj
+ 0001:00007da0       _b2d                       30008da0 f   prdtoa.obj
+ 0001:00007ed0       _cmp                       30008ed0 f   prdtoa.obj
+ 0001:00007f30       _d2b                       30008f30 f   prdtoa.obj
+ 0001:00008060       _diff                      30009060 f   prdtoa.obj
+ 0001:00008180       _hi0bits                   30009180 f   prdtoa.obj
+ 0001:00008220       _lo0bits                   30009220 f   prdtoa.obj
+ 0001:000082f0       _lshift                    300092f0 f   prdtoa.obj
+ 0001:00008400       _mult                      30009400 f   prdtoa.obj
+ 0001:000085c0       _multadd                   300095c0 f   prdtoa.obj
+ 0001:00008680       _pow5mult                  30009680 f   prdtoa.obj
+ 0001:00008840       _quorem                    30009840 f   prdtoa.obj
+ 0001:00008f00       __PR_InitStuff             30009f00 f   prinit.obj
+ 0001:000093c0       _CopyHostent               3000a3c0 f   prnetdb.obj
+ 0001:000095b0       _CopyProtoent              3000a5b0 f   prnetdb.obj
+ 0001:00009e70       _pr_ScanStack              3000ae70 f   prthinfo.obj
+ 0001:00009e90       _ApplySecOffset            3000ae90 f   prtime.obj
+ 0001:00009ff0       _ComputeGMT                3000aff0 f   prtime.obj
+ 0001:0000a160       _IsLeapYear                3000b160 f   prtime.obj
+ 0001:0000a1a0       _MT_safe_localtime         3000b1a0 f   prtime.obj
+ 0001:0000a8f4       $LN222                     3000b8f4     prtime.obj
+ 0001:0000a950       $LN221                     3000b950     prtime.obj
+ 0001:0000be18       $LN406                     3000ce18     prtime.obj
+ 0001:0000be64       $LN405                     3000ce64     prtime.obj
+ 0001:0000beb4       $LN407                     3000ceb4     prtime.obj
+ 0001:0000c0c0       _FileRead                  3000d0c0 f   prfile.obj
+ 0001:0000c160       _FileWrite                 3000d160 f   prfile.obj
+ 0001:0000c230       _FileSeek                  3000d230 f   prfile.obj
+ 0001:0000c240       _FileSeek64                3000d240 f   prfile.obj
+ 0001:0000c260       _FileAvailable             3000d260 f   prfile.obj
+ 0001:0000c2b0       _FileAvailable64           3000d2b0 f   prfile.obj
+ 0001:0000c330       _FileInfo                  3000d330 f   prfile.obj
+ 0001:0000c350       _FileInfo64                3000d350 f   prfile.obj
+ 0001:0000c370       _FileSync                  3000d370 f   prfile.obj
+ 0001:0000c380       _FileClose                 3000d380 f   prfile.obj
+ 0001:0000c3e0       _FilePoll                  3000d3e0 f   prfile.obj
+ 0001:0000c3e0       _SocketPoll                3000d3e0 f   prsocket.obj
+ 0001:0000ca20       _SocketWritev              3000da20 f   prsocket.obj
+ 0001:0000ccf0       _SocketConnect             3000dcf0 f   prsocket.obj
+ 0001:0000cd70       _SocketAccept              3000dd70 f   prsocket.obj
+ 0001:0000cec0       _SocketBind                3000dec0 f   prsocket.obj
+ 0001:0000cf10       _SocketListen              3000df10 f   prsocket.obj
+ 0001:0000cf30       _SocketShutdown            3000df30 f   prsocket.obj
+ 0001:0000cf50       _SocketRecv                3000df50 f   prsocket.obj
+ 0001:0000d020       _SocketRead                3000e020 f   prsocket.obj
+ 0001:0000d0f0       _SocketSend                3000e0f0 f   prsocket.obj
+ 0001:0000d1e0       _SocketWrite               3000e1e0 f   prsocket.obj
+ 0001:0000d2c0       _SocketClose               3000e2c0 f   prsocket.obj
+ 0001:0000d320       _SocketAvailable           3000e320 f   prsocket.obj
+ 0001:0000d330       _SocketAvailable64         3000e330 f   prsocket.obj
+ 0001:0000d340       _SocketSync                3000e340 f   prsocket.obj
+ 0001:0000d350       _SocketSendTo              3000e350 f   prsocket.obj
+ 0001:0000d410       _SocketRecvFrom            3000e410 f   prsocket.obj
+ 0001:0000d4a0       _SocketAcceptRead          3000e4a0 f   prsocket.obj
+ 0001:0000d5b0       _SocketTransmitFile        3000e5b0 f   prsocket.obj
+ 0001:0000d660       _SocketGetName             3000e660 f   prsocket.obj
+ 0001:0000d680       _SocketGetPeerName         3000e680 f   prsocket.obj
+ 0001:0000d6a0       _SocketGetSockOpt          3000e6a0 f   prsocket.obj
+ 0001:0000d780       _SocketSetSockOpt          3000e780 f   prsocket.obj
+ 0001:0000e9cc       $LN20                      3000f9cc     prcthr.obj
+ 0001:0000edb0       _DumpThreadQueue           3000fdb0 f   prdump.obj
+ 0001:0000f810       __PR_CPU_Idle              30010810 f   prucpu.obj
+ 0001:0000f960       __PR_CreateCPU             30010960 f   prucpu.obj
+ 0001:0000fb80       __PR_RunCPU                30010b80 f   prucpu.obj
+ 0001:000117b8       $LN59                      300127b8     pruthr.obj
+ 0001:00011a74       $LN57                      30012a74     pruthr.obj
+ 0001:00011d40       __PR_AttachThread          30012d40 f   pruthr.obj
+ 0001:00012320       __PR_DecrActiveThreadCount 30013320 f   pruthr.obj
+ 0001:00012640       __PR_InitializeRecycledThread 30013640 f   pruthr.obj
+ 0001:00012fa8       $LN51                      30013fa8     pruthr.obj
+ 0001:00013050       __PR_UserRunThread         30014050 f   pruthr.obj
+ 0001:000132c0       _ContinuationThread        300142c0 f   ntio.obj
+ 0001:00013920       _IsRootDirectory           30014920 f   ntio.obj
+ 0001:00013a50       __NT_IO_WAIT               30014a50 f   ntio.obj
+ 0001:00014e84       $LN32                      30015e84     ntio.obj
+ 0001:00016de0       __md_get_recycled_socket   30017de0 f   ntio.obj
+ 0001:000176e0       _pt_Continue               300186e0 f   ntio.obj
+ 0001:00017830       _pt_recvfrom_cont          30018830 f   ntio.obj
+ 0001:00017880       _pt_sendto_cont            30018880 f   ntio.obj
+ 0001:00017f54       $LN19                      30018f54     ntthread.obj
+ 0001:000186b0       _assembleCmdLine           300196b0 f   ntmisc.obj
+ 0001:000187f0       _assembleEnvBlock          300197f0 f   ntmisc.obj
+ 0001:00018940       _compare                   30019940 f   ntmisc.obj
+ 0001:00018ae0       $LN20                      30019ae0     win32_errors.obj
+ 0001:00018af4       $LN19                      30019af4     win32_errors.obj
+ 0001:00018bb0       $LN14                      30019bb0     win32_errors.obj
+ 0001:00018bd0       $LN13                      30019bd0     win32_errors.obj
+ 0001:00018d50       $LN14                      30019d50     win32_errors.obj
+ 0001:00018d70       $LN13                      30019d70     win32_errors.obj
+ 0001:00018f24       $LN20                      30019f24     win32_errors.obj
+ 0001:00018f58       $LN19                      30019f58     win32_errors.obj
+ 0001:00019014       $LN16                      3001a014     win32_errors.obj
+ 0001:00019020       $LN15                      3001a020     win32_errors.obj
+ 0001:0001910c       $LN22                      3001a10c     win32_errors.obj
+ 0001:00019124       $LN21                      3001a124     win32_errors.obj
+ 0001:00019214       $LN16                      3001a214     win32_errors.obj
+ 0001:00019224       $LN15                      3001a224     win32_errors.obj
+ 0001:000192e0       $LN12                      3001a2e0     win32_errors.obj
+ 0001:000192f8       $LN11                      3001a2f8     win32_errors.obj
+ 0001:000193a0       $LN11                      3001a3a0     win32_errors.obj
+ 0001:000193b4       $LN10                      3001a3b4     win32_errors.obj
+ 0001:00019470       $LN12                      3001a470     win32_errors.obj
+ 0001:00019470       $LN12                      3001a470     win32_errors.obj
+ 0001:00019488       $LN11                      3001a488     win32_errors.obj
+ 0001:00019488       $LN11                      3001a488     win32_errors.obj
+ 0001:000195cc       $LN20                      3001a5cc     win32_errors.obj
+ 0001:000195e0       $LN19                      3001a5e0     win32_errors.obj
+ 0001:00019758       $LN28                      3001a758     win32_errors.obj
+ 0001:00019784       $LN27                      3001a784     win32_errors.obj
+ 0001:00019974       $LN31                      3001a974     win32_errors.obj
+ 0001:000199a0       $LN30                      3001a9a0     win32_errors.obj
+ 0001:00019b50       $LN25                      3001ab50     win32_errors.obj
+ 0001:00019b70       $LN24                      3001ab70     win32_errors.obj
+ 0001:00019d68       $LN31                      3001ad68     win32_errors.obj
+ 0001:00019d84       $LN30                      3001ad84     win32_errors.obj
+ 0001:00019fd8       $LN24                      3001afd8     win32_errors.obj
+ 0001:00019ffc       $LN23                      3001affc     win32_errors.obj
+ 0001:0001a1b8       $LN24                      3001b1b8     win32_errors.obj
+ 0001:0001a1dc       $LN23                      3001b1dc     win32_errors.obj
+ 0001:0001a400       $LN19                      3001b400     win32_errors.obj
+ 0001:0001a400       $LN19                      3001b400     win32_errors.obj
+ 0001:0001a414       $LN18                      3001b414     win32_errors.obj
+ 0001:0001a414       $LN18                      3001b414     win32_errors.obj
+ 0001:0001a648       $LN33                      3001b648     win32_errors.obj
+ 0001:0001a66c       $LN32                      3001b66c     win32_errors.obj
+ 0001:0001a8a4       $LN39                      3001b8a4     win32_errors.obj
+ 0001:0001a8c4       $LN38                      3001b8c4     win32_errors.obj
+ 0001:0001a994       $LN41                      3001b994     win32_errors.obj
+ 0001:0001a9b0       $LN40                      3001b9b0     win32_errors.obj
+ 0001:0001ad50       __PR_MD_select_thread      3001bd50 f   w32poll.obj
+ 0001:0001ae80       $$000000                   3001be80     MSVCRT:ulldiv.obj
+ 0001:0001aea2       L1                         3001bea2     MSVCRT:ulldiv.obj
+ 0001:0001aeb0       L3                         3001beb0     MSVCRT:ulldiv.obj
+ 0001:0001aede       L4                         3001bede     MSVCRT:ulldiv.obj
+ 0001:0001aedf       L5                         3001bedf     MSVCRT:ulldiv.obj
+ 0001:0001aee3       L2                         3001bee3     MSVCRT:ulldiv.obj
+ 0001:0001aef0       $$000000                   3001bef0     MSVCRT:ullrem.obj
+ 0001:0001af11       L1                         3001bf11     MSVCRT:ullrem.obj
+ 0001:0001af1f       L3                         3001bf1f     MSVCRT:ullrem.obj
+ 0001:0001af4a       L4                         3001bf4a     MSVCRT:ullrem.obj
+ 0001:0001af52       L5                         3001bf52     MSVCRT:ullrem.obj
+ 0001:0001af61       L2                         3001bf61     MSVCRT:ullrem.obj
+ 0001:0001af70       $$000000                   3001bf70     MSVCRT:llmul.obj
+ 0001:0001af89       hard                       3001bf89     MSVCRT:llmul.obj
+ 0001:0001afb0       $$000000                   3001bfb0     MSVCRT:ftol3.obj
+ 0001:0001afce       _dtol3_default             3001bfce     MSVCRT:ftol3.obj
+ 0001:0001aff8       _dtol3_getbits             3001bff8     MSVCRT:ftol3.obj
+ 0001:0001b021       _dtol3_trunc               3001c021     MSVCRT:ftol3.obj
+ 0001:0001b028       _dtol3_lshift              3001c028     MSVCRT:ftol3.obj
+ 0001:0001b02e       _dtol3_notsafe             3001c02e     MSVCRT:ftol3.obj
+ 0001:0001b047       _dtol3_large               3001c047     MSVCRT:ftol3.obj
+ 0001:0001b04f       _dtol3_NaN                 3001c04f     MSVCRT:ftol3.obj
+ 0001:0001b057       _dtol3_retmin              3001c057     MSVCRT:ftol3.obj
+ 0001:0001b060       $$000000                   3001c060     MSVCRT:lldiv.obj
+ 0001:0001b081       L1                         3001c081     MSVCRT:lldiv.obj
+ 0001:0001b09d       L2                         3001c09d     MSVCRT:lldiv.obj
+ 0001:0001b0b9       L3                         3001c0b9     MSVCRT:lldiv.obj
+ 0001:0001b0c7       L5                         3001c0c7     MSVCRT:lldiv.obj
+ 0001:0001b0f5       L6                         3001c0f5     MSVCRT:lldiv.obj
+ 0001:0001b0f6       L7                         3001c0f6     MSVCRT:lldiv.obj
+ 0001:0001b0fa       L4                         3001c0fa     MSVCRT:lldiv.obj
+ 0001:0001b104       L8                         3001c104     MSVCRT:lldiv.obj
+ 0001:0001b110       $$000000                   3001c110     MSVCRT:lldvrm.obj
+ 0001:0001b134       L1                         3001c134     MSVCRT:lldvrm.obj
+ 0001:0001b150       L2                         3001c150     MSVCRT:lldvrm.obj
+ 0001:0001b17c       L3                         3001c17c     MSVCRT:lldvrm.obj
+ 0001:0001b18a       L5                         3001c18a     MSVCRT:lldvrm.obj
+ 0001:0001b1b8       L6                         3001c1b8     MSVCRT:lldvrm.obj
+ 0001:0001b1c1       L7                         3001c1c1     MSVCRT:lldvrm.obj
+ 0001:0001b1c3       L4                         3001c1c3     MSVCRT:lldvrm.obj
+ 0001:0001b1d5       L9                         3001c1d5     MSVCRT:lldvrm.obj
+ 0001:0001b1e9       L8                         3001c1e9     MSVCRT:lldvrm.obj
+ 0001:0001b1f0       ?dllmain_crt_dispatch@@YGHQAUHINSTANCE__@@KQAX@Z 3001c1f0 f   MSVCRT:dll_dllmain.obj
+ 0001:0001b24c       $LN9                       3001c24c     MSVCRT:dll_dllmain.obj
+ 0001:0001b260       ?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 3001c260 f   MSVCRT:dll_dllmain.obj
+ 0001:0001b3b0       ?dllmain_crt_process_detach@@YAH_N@Z 3001c3b0 f   MSVCRT:dll_dllmain.obj
+ 0001:0001b4b0       ?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 3001c4b0 f   MSVCRT:dll_dllmain.obj
+ 0001:0001b5f0       ?dllmain_raw@@YGHQAUHINSTANCE__@@KQAX@Z 3001c5f0 f   MSVCRT:dll_dllmain.obj
+ 0001:0001baa0       ?find_pe_section@@YAPAU_IMAGE_SECTION_HEADER@@QAEI@Z 3001caa0 f   MSVCRT:utility.obj
+ 0002:00000300       ?prime_number@?1??MW_ExpandHashInternal@@9@9 3001d300     prmwait.obj
+ 0002:000005b0       ?BASE_MAX@?1??_pr_strtoull@@9@9 3001d5b0     prscanf.obj
+ 0002:000005b4       ?digits@?1??_pr_strtoull@@9@9 3001d5b4     prscanf.obj
+ 0002:000005c8       ?digits@?1??GetInt@@9@9    3001d5c8     prscanf.obj
+ 0002:00000770       ?p05@?1??pow5mult@@9@9     3001d770     prdtoa.obj
+ 0002:00000780       _tens                      3001d780     prdtoa.obj
+ 0002:00000838       _bigtens                   3001d838     prdtoa.obj
+ 0002:00000860       _tinytens                  3001d860     prdtoa.obj
+ 0002:00000df0       __pr_filetime_offset       3001ddf0     ntio.obj
+ 0002:00000e50       _bias_low                  3001de50     MSVCRT:ftol3.obj
+ 0002:00000e60       _bias_high                 3001de60     MSVCRT:ftol3.obj
+ 0002:00000e70       _DP2to32                   3001de70     MSVCRT:ftol3.obj
+ 0002:00000e78       _NaN                       3001de78     MSVCRT:ftol3.obj
+ 0002:00000e7c       _onept5                    3001de7c     MSVCRT:ftol3.obj
+ 0002:000012e0       __sehtable$?dllmain_crt_process_attach@@YAHQAUHINSTANCE__@@QAX@Z 3001e2e0     MSVCRT:dll_dllmain.obj
+ 0002:00001300       __sehtable$?dllmain_crt_process_detach@@YAH_N@Z 3001e300     MSVCRT:dll_dllmain.obj
+ 0002:00001328       __sehtable$?dllmain_dispatch@@YAHQAUHINSTANCE__@@KQAX@Z 3001e328     MSVCRT:dll_dllmain.obj
+ 0002:00001348       __sehtable$___scrt_is_nonwritable_in_current_image 3001e348     MSVCRT:utility.obj
+ 0002:00001370       .edata                     3001e370     libnspr21.exp
+ 0002:00001398       rgpv                       3001e398     libnspr21.exp
+ 0002:00001844       rgszName                   3001e844     libnspr21.exp
+ 0002:00001cf0       rgwOrd                     3001ecf0     libnspr21.exp
+ 0002:00001f46       szName                     3001ef46     libnspr21.exp
+ 0002:00001f54       $N00001                    3001ef54     libnspr21.exp
+ 0002:00001f6c       $N00002                    3001ef6c     libnspr21.exp
+ 0002:00001f76       $N00003                    3001ef76     libnspr21.exp
+ 0002:00001f80       $N00004                    3001ef80     libnspr21.exp
+ 0002:00001f88       $N00005                    3001ef88     libnspr21.exp
+ 0002:00001fa0       $N00006                    3001efa0     libnspr21.exp
+ 0002:00001fb3       $N00007                    3001efb3     libnspr21.exp
+ 0002:00001fc3       $N00008                    3001efc3     libnspr21.exp
+ 0002:00001fd1       $N00009                    3001efd1     libnspr21.exp
+ 0002:00001fe5       $N00010                    3001efe5     libnspr21.exp
+ 0002:00001ff1       $N00011                    3001eff1     libnspr21.exp
+ 0002:00001ffa       $N00012                    3001effa     libnspr21.exp
+ 0002:00002004       $N00013                    3001f004     libnspr21.exp
+ 0002:00002012       $N00014                    3001f012     libnspr21.exp
+ 0002:0000201c       $N00015                    3001f01c     libnspr21.exp
+ 0002:0000202f       $N00016                    3001f02f     libnspr21.exp
+ 0002:00002040       $N00017                    3001f040     libnspr21.exp
+ 0002:0000204a       $N00018                    3001f04a     libnspr21.exp
+ 0002:0000205d       $N00019                    3001f05d     libnspr21.exp
+ 0002:00002070       $N00020                    3001f070     libnspr21.exp
+ 0002:0000207d       $N00021                    3001f07d     libnspr21.exp
+ 0002:0000208d       $N00022                    3001f08d     libnspr21.exp
+ 0002:000020a3       $N00023                    3001f0a3     libnspr21.exp
+ 0002:000020b0       $N00024                    3001f0b0     libnspr21.exp
+ 0002:000020bf       $N00025                    3001f0bf     libnspr21.exp
+ 0002:000020c7       $N00026                    3001f0c7     libnspr21.exp
+ 0002:000020df       $N00027                    3001f0df     libnspr21.exp
+ 0002:000020f0       $N00028                    3001f0f0     libnspr21.exp
+ 0002:00002100       $N00029                    3001f100     libnspr21.exp
+ 0002:0000210b       $N00030                    3001f10b     libnspr21.exp
+ 0002:00002119       $N00031                    3001f119     libnspr21.exp
+ 0002:00002122       $N00032                    3001f122     libnspr21.exp
+ 0002:0000212e       $N00033                    3001f12e     libnspr21.exp
+ 0002:00002138       $N00034                    3001f138     libnspr21.exp
+ 0002:0000214e       $N00035                    3001f14e     libnspr21.exp
+ 0002:00002161       $N00036                    3001f161     libnspr21.exp
+ 0002:00002170       $N00037                    3001f170     libnspr21.exp
+ 0002:0000218e       $N00038                    3001f18e     libnspr21.exp
+ 0002:00002199       $N00039                    3001f199     libnspr21.exp
+ 0002:000021ab       $N00040                    3001f1ab     libnspr21.exp
+ 0002:000021c0       $N00041                    3001f1c0     libnspr21.exp
+ 0002:000021c9       $N00042                    3001f1c9     libnspr21.exp
+ 0002:000021d5       $N00043                    3001f1d5     libnspr21.exp
+ 0002:000021e5       $N00044                    3001f1e5     libnspr21.exp
+ 0002:000021f0       $N00045                    3001f1f0     libnspr21.exp
+ 0002:000021ff       $N00046                    3001f1ff     libnspr21.exp
+ 0002:00002210       $N00047                    3001f210     libnspr21.exp
+ 0002:00002225       $N00048                    3001f225     libnspr21.exp
+ 0002:00002236       $N00049                    3001f236     libnspr21.exp
+ 0002:00002244       $N00050                    3001f244     libnspr21.exp
+ 0002:00002255       $N00051                    3001f255     libnspr21.exp
+ 0002:0000226e       $N00052                    3001f26e     libnspr21.exp
+ 0002:0000227e       $N00053                    3001f27e     libnspr21.exp
+ 0002:00002294       $N00054                    3001f294     libnspr21.exp
+ 0002:000022a7       $N00055                    3001f2a7     libnspr21.exp
+ 0002:000022b1       $N00056                    3001f2b1     libnspr21.exp
+ 0002:000022c1       $N00057                    3001f2c1     libnspr21.exp
+ 0002:000022d3       $N00058                    3001f2d3     libnspr21.exp
+ 0002:000022e2       $N00059                    3001f2e2     libnspr21.exp
+ 0002:000022f4       $N00060                    3001f2f4     libnspr21.exp
+ 0002:00002306       $N00061                    3001f306     libnspr21.exp
+ 0002:0000231c       $N00062                    3001f31c     libnspr21.exp
+ 0002:0000232e       $N00063                    3001f32e     libnspr21.exp
+ 0002:0000233c       $N00064                    3001f33c     libnspr21.exp
+ 0002:00002350       $N00065                    3001f350     libnspr21.exp
+ 0002:00002361       $N00066                    3001f361     libnspr21.exp
+ 0002:00002371       $N00067                    3001f371     libnspr21.exp
+ 0002:0000238b       $N00068                    3001f38b     libnspr21.exp
+ 0002:0000239b       $N00069                    3001f39b     libnspr21.exp
+ 0002:000023af       $N00070                    3001f3af     libnspr21.exp
+ 0002:000023c3       $N00071                    3001f3c3     libnspr21.exp
+ 0002:000023d2       $N00072                    3001f3d2     libnspr21.exp
+ 0002:000023e1       $N00073                    3001f3e1     libnspr21.exp
+ 0002:000023eb       $N00074                    3001f3eb     libnspr21.exp
+ 0002:000023f7       $N00075                    3001f3f7     libnspr21.exp
+ 0002:00002402       $N00076                    3001f402     libnspr21.exp
+ 0002:0000240f       $N00077                    3001f40f     libnspr21.exp
+ 0002:0000241a       $N00078                    3001f41a     libnspr21.exp
+ 0002:00002424       $N00079                    3001f424     libnspr21.exp
+ 0002:0000242f       $N00080                    3001f42f     libnspr21.exp
+ 0002:0000243d       $N00081                    3001f43d     libnspr21.exp
+ 0002:00002456       $N00082                    3001f456     libnspr21.exp
+ 0002:00002465       $N00083                    3001f465     libnspr21.exp
+ 0002:00002473       $N00084                    3001f473     libnspr21.exp
+ 0002:0000248b       $N00085                    3001f48b     libnspr21.exp
+ 0002:00002498       $N00086                    3001f498     libnspr21.exp
+ 0002:000024a6       $N00087                    3001f4a6     libnspr21.exp
+ 0002:000024bd       $N00088                    3001f4bd     libnspr21.exp
+ 0002:000024c5       $N00089                    3001f4c5     libnspr21.exp
+ 0002:000024d5       $N00090                    3001f4d5     libnspr21.exp
+ 0002:000024e8       $N00091                    3001f4e8     libnspr21.exp
+ 0002:000024f9       $N00092                    3001f4f9     libnspr21.exp
+ 0002:0000250d       $N00093                    3001f50d     libnspr21.exp
+ 0002:00002521       $N00094                    3001f521     libnspr21.exp
+ 0002:00002538       $N00095                    3001f538     libnspr21.exp
+ 0002:00002547       $N00096                    3001f547     libnspr21.exp
+ 0002:0000255f       $N00097                    3001f55f     libnspr21.exp
+ 0002:00002569       $N00098                    3001f569     libnspr21.exp
+ 0002:00002575       $N00099                    3001f575     libnspr21.exp
+ 0002:00002587       $N00100                    3001f587     libnspr21.exp
+ 0002:00002597       $N00101                    3001f597     libnspr21.exp
+ 0002:000025ad       $N00102                    3001f5ad     libnspr21.exp
+ 0002:000025bc       $N00103                    3001f5bc     libnspr21.exp
+ 0002:000025cd       $N00104                    3001f5cd     libnspr21.exp
+ 0002:000025df       $N00105                    3001f5df     libnspr21.exp
+ 0002:000025f1       $N00106                    3001f5f1     libnspr21.exp
+ 0002:00002602       $N00107                    3001f602     libnspr21.exp
+ 0002:00002613       $N00108                    3001f613     libnspr21.exp
+ 0002:00002622       $N00109                    3001f622     libnspr21.exp
+ 0002:00002638       $N00110                    3001f638     libnspr21.exp
+ 0002:0000264d       $N00111                    3001f64d     libnspr21.exp
+ 0002:0000265f       $N00112                    3001f65f     libnspr21.exp
+ 0002:00002671       $N00113                    3001f671     libnspr21.exp
+ 0002:00002689       $N00114                    3001f689     libnspr21.exp
+ 0002:0000269f       $N00115                    3001f69f     libnspr21.exp
+ 0002:000026ad       $N00116                    3001f6ad     libnspr21.exp
+ 0002:000026c0       $N00117                    3001f6c0     libnspr21.exp
+ 0002:000026d5       $N00118                    3001f6d5     libnspr21.exp
+ 0002:000026e5       $N00119                    3001f6e5     libnspr21.exp
+ 0002:000026f4       $N00120                    3001f6f4     libnspr21.exp
+ 0002:00002703       $N00121                    3001f703     libnspr21.exp
+ 0002:00002715       $N00122                    3001f715     libnspr21.exp
+ 0002:00002729       $N00123                    3001f729     libnspr21.exp
+ 0002:00002732       $N00124                    3001f732     libnspr21.exp
+ 0002:00002746       $N00125                    3001f746     libnspr21.exp
+ 0002:00002758       $N00126                    3001f758     libnspr21.exp
+ 0002:0000276b       $N00127                    3001f76b     libnspr21.exp
+ 0002:0000277a       $N00128                    3001f77a     libnspr21.exp
+ 0002:00002788       $N00129                    3001f788     libnspr21.exp
+ 0002:0000279b       $N00130                    3001f79b     libnspr21.exp
+ 0002:000027ab       $N00131                    3001f7ab     libnspr21.exp
+ 0002:000027c0       $N00132                    3001f7c0     libnspr21.exp
+ 0002:000027d1       $N00133                    3001f7d1     libnspr21.exp
+ 0002:000027e2       $N00134                    3001f7e2     libnspr21.exp
+ 0002:000027fb       $N00135                    3001f7fb     libnspr21.exp
+ 0002:0000280c       $N00136                    3001f80c     libnspr21.exp
+ 0002:0000281b       $N00137                    3001f81b     libnspr21.exp
+ 0002:00002830       $N00138                    3001f830     libnspr21.exp
+ 0002:00002844       $N00139                    3001f844     libnspr21.exp
+ 0002:00002856       $N00140                    3001f856     libnspr21.exp
+ 0002:00002868       $N00141                    3001f868     libnspr21.exp
+ 0002:00002879       $N00142                    3001f879     libnspr21.exp
+ 0002:0000288a       $N00143                    3001f88a     libnspr21.exp
+ 0002:0000289f       $N00144                    3001f89f     libnspr21.exp
+ 0002:000028ae       $N00145                    3001f8ae     libnspr21.exp
+ 0002:000028bd       $N00146                    3001f8bd     libnspr21.exp
+ 0002:000028cb       $N00147                    3001f8cb     libnspr21.exp
+ 0002:000028de       $N00148                    3001f8de     libnspr21.exp
+ 0002:000028f1       $N00149                    3001f8f1     libnspr21.exp
+ 0002:000028f9       $N00150                    3001f8f9     libnspr21.exp
+ 0002:00002907       $N00151                    3001f907     libnspr21.exp
+ 0002:0000291c       $N00152                    3001f91c     libnspr21.exp
+ 0002:0000292b       $N00153                    3001f92b     libnspr21.exp
+ 0002:00002938       $N00154                    3001f938     libnspr21.exp
+ 0002:00002947       $N00155                    3001f947     libnspr21.exp
+ 0002:00002961       $N00156                    3001f961     libnspr21.exp
+ 0002:0000297b       $N00157                    3001f97b     libnspr21.exp
+ 0002:00002990       $N00158                    3001f990     libnspr21.exp
+ 0002:0000299e       $N00159                    3001f99e     libnspr21.exp
+ 0002:000029ad       $N00160                    3001f9ad     libnspr21.exp
+ 0002:000029b7       $N00161                    3001f9b7     libnspr21.exp
+ 0002:000029c6       $N00162                    3001f9c6     libnspr21.exp
+ 0002:000029db       $N00163                    3001f9db     libnspr21.exp
+ 0002:000029f2       $N00164                    3001f9f2     libnspr21.exp
+ 0002:000029fa       $N00165                    3001f9fa     libnspr21.exp
+ 0002:00002a06       $N00166                    3001fa06     libnspr21.exp
+ 0002:00002a12       $N00167                    3001fa12     libnspr21.exp
+ 0002:00002a1e       $N00168                    3001fa1e     libnspr21.exp
+ 0002:00002a28       $N00169                    3001fa28     libnspr21.exp
+ 0002:00002a36       $N00170                    3001fa36     libnspr21.exp
+ 0002:00002a40       $N00171                    3001fa40     libnspr21.exp
+ 0002:00002a4c       $N00172                    3001fa4c     libnspr21.exp
+ 0002:00002a66       $N00173                    3001fa66     libnspr21.exp
+ 0002:00002a80       $N00174                    3001fa80     libnspr21.exp
+ 0002:00002a89       $N00175                    3001fa89     libnspr21.exp
+ 0002:00002a9a       $N00176                    3001fa9a     libnspr21.exp
+ 0002:00002aaf       $N00177                    3001faaf     libnspr21.exp
+ 0002:00002ad8       $N00178                    3001fad8     libnspr21.exp
+ 0002:00002af6       $N00179                    3001faf6     libnspr21.exp
+ 0002:00002b08       $N00180                    3001fb08     libnspr21.exp
+ 0002:00002b17       $N00181                    3001fb17     libnspr21.exp
+ 0002:00002b2a       $N00182                    3001fb2a     libnspr21.exp
+ 0002:00002b38       $N00183                    3001fb38     libnspr21.exp
+ 0002:00002b43       $N00184                    3001fb43     libnspr21.exp
+ 0002:00002b53       $N00185                    3001fb53     libnspr21.exp
+ 0002:00002b61       $N00186                    3001fb61     libnspr21.exp
+ 0002:00002b74       $N00187                    3001fb74     libnspr21.exp
+ 0002:00002b86       $N00188                    3001fb86     libnspr21.exp
+ 0002:00002b94       $N00189                    3001fb94     libnspr21.exp
+ 0002:00002b9e       $N00190                    3001fb9e     libnspr21.exp
+ 0002:00002bae       $N00191                    3001fbae     libnspr21.exp
+ 0002:00002bc2       $N00192                    3001fbc2     libnspr21.exp
+ 0002:00002bdb       $N00193                    3001fbdb     libnspr21.exp
+ 0002:00002beb       $N00194                    3001fbeb     libnspr21.exp
+ 0002:00002bfc       $N00195                    3001fbfc     libnspr21.exp
+ 0002:00002c06       $N00196                    3001fc06     libnspr21.exp
+ 0002:00002c13       $N00197                    3001fc13     libnspr21.exp
+ 0002:00002c27       $N00198                    3001fc27     libnspr21.exp
+ 0002:00002c38       $N00199                    3001fc38     libnspr21.exp
+ 0002:00002c3f       $N00200                    3001fc3f     libnspr21.exp
+ 0002:00002c47       $N00201                    3001fc47     libnspr21.exp
+ 0002:00002c52       $N00202                    3001fc52     libnspr21.exp
+ 0002:00002c65       $N00203                    3001fc65     libnspr21.exp
+ 0002:00002c6d       $N00204                    3001fc6d     libnspr21.exp
+ 0002:00002c7b       $N00205                    3001fc7b     libnspr21.exp
+ 0002:00002c86       $N00206                    3001fc86     libnspr21.exp
+ 0002:00002c95       $N00207                    3001fc95     libnspr21.exp
+ 0002:00002ca4       $N00208                    3001fca4     libnspr21.exp
+ 0002:00002cac       $N00209                    3001fcac     libnspr21.exp
+ 0002:00002cb7       $N00210                    3001fcb7     libnspr21.exp
+ 0002:00002cc2       $N00211                    3001fcc2     libnspr21.exp
+ 0002:00002cca       $N00212                    3001fcca     libnspr21.exp
+ 0002:00002cd6       $N00213                    3001fcd6     libnspr21.exp
+ 0002:00002ce0       $N00214                    3001fce0     libnspr21.exp
+ 0002:00002cee       $N00215                    3001fcee     libnspr21.exp
+ 0002:00002d02       $N00216                    3001fd02     libnspr21.exp
+ 0002:00002d0f       $N00217                    3001fd0f     libnspr21.exp
+ 0002:00002d18       $N00218                    3001fd18     libnspr21.exp
+ 0002:00002d2d       $N00219                    3001fd2d     libnspr21.exp
+ 0002:00002d42       $N00220                    3001fd42     libnspr21.exp
+ 0002:00002d4a       $N00221                    3001fd4a     libnspr21.exp
+ 0002:00002d54       $N00222                    3001fd54     libnspr21.exp
+ 0002:00002d5e       $N00223                    3001fd5e     libnspr21.exp
+ 0002:00002d66       $N00224                    3001fd66     libnspr21.exp
+ 0002:00002d70       $N00225                    3001fd70     libnspr21.exp
+ 0002:00002d7c       $N00226                    3001fd7c     libnspr21.exp
+ 0002:00002d92       $N00227                    3001fd92     libnspr21.exp
+ 0002:00002da4       $N00228                    3001fda4     libnspr21.exp
+ 0002:00002db0       $N00229                    3001fdb0     libnspr21.exp
+ 0002:00002dc0       $N00230                    3001fdc0     libnspr21.exp
+ 0002:00002dd1       $N00231                    3001fdd1     libnspr21.exp
+ 0002:00002de3       $N00232                    3001fde3     libnspr21.exp
+ 0002:00002df6       $N00233                    3001fdf6     libnspr21.exp
+ 0002:00002e04       $N00234                    3001fe04     libnspr21.exp
+ 0002:00002e12       $N00235                    3001fe12     libnspr21.exp
+ 0002:00002e25       $N00236                    3001fe25     libnspr21.exp
+ 0002:00002e39       $N00237                    3001fe39     libnspr21.exp
+ 0002:00002e52       $N00238                    3001fe52     libnspr21.exp
+ 0002:00002e67       $N00239                    3001fe67     libnspr21.exp
+ 0002:00002e78       $N00240                    3001fe78     libnspr21.exp
+ 0002:00002e8b       $N00241                    3001fe8b     libnspr21.exp
+ 0002:00002ea0       $N00242                    3001fea0     libnspr21.exp
+ 0002:00002eb4       $N00243                    3001feb4     libnspr21.exp
+ 0002:00002ecc       $N00244                    3001fecc     libnspr21.exp
+ 0002:00002eda       $N00245                    3001feda     libnspr21.exp
+ 0002:00002ee6       $N00246                    3001fee6     libnspr21.exp
+ 0002:00002eef       $N00247                    3001feef     libnspr21.exp
+ 0002:00002ef9       $N00248                    3001fef9     libnspr21.exp
+ 0002:00002f01       $N00249                    3001ff01     libnspr21.exp
+ 0002:00002f14       $N00250                    3001ff14     libnspr21.exp
+ 0002:00002f22       $N00251                    3001ff22     libnspr21.exp
+ 0002:00002f2a       $N00252                    3001ff2a     libnspr21.exp
+ 0002:00002f37       $N00253                    3001ff37     libnspr21.exp
+ 0002:00002f4e       $N00254                    3001ff4e     libnspr21.exp
+ 0002:00002f5d       $N00255                    3001ff5d     libnspr21.exp
+ 0002:00002f78       $N00256                    3001ff78     libnspr21.exp
+ 0002:00002f8a       $N00257                    3001ff8a     libnspr21.exp
+ 0002:00002f9a       $N00258                    3001ff9a     libnspr21.exp
+ 0002:00002fb5       $N00259                    3001ffb5     libnspr21.exp
+ 0002:00002fcf       $N00260                    3001ffcf     libnspr21.exp
+ 0002:00002fe0       $N00261                    3001ffe0     libnspr21.exp
+ 0002:00002fea       $N00262                    3001ffea     libnspr21.exp
+ 0002:00002ff8       $N00263                    3001fff8     libnspr21.exp
+ 0002:00003008       $N00264                    30020008     libnspr21.exp
+ 0002:00003010       $N00265                    30020010     libnspr21.exp
+ 0002:0000301f       $N00266                    3002001f     libnspr21.exp
+ 0002:0000302e       $N00267                    3002002e     libnspr21.exp
+ 0002:0000303f       $N00268                    3002003f     libnspr21.exp
+ 0002:0000304a       $N00269                    3002004a     libnspr21.exp
+ 0002:00003053       $N00270                    30020053     libnspr21.exp
+ 0002:0000305d       $N00271                    3002005d     libnspr21.exp
+ 0002:00003066       $N00272                    30020066     libnspr21.exp
+ 0002:0000306f       $N00273                    3002006f     libnspr21.exp
+ 0002:00003077       $N00274                    30020077     libnspr21.exp
+ 0002:00003082       $N00275                    30020082     libnspr21.exp
+ 0002:0000308b       $N00276                    3002008b     libnspr21.exp
+ 0002:00003095       $N00277                    30020095     libnspr21.exp
+ 0002:0000309e       $N00278                    3002009e     libnspr21.exp
+ 0002:000030a7       $N00279                    300200a7     libnspr21.exp
+ 0002:000030b1       $N00280                    300200b1     libnspr21.exp
+ 0002:000030ba       $N00281                    300200ba     libnspr21.exp
+ 0002:000030c6       $N00282                    300200c6     libnspr21.exp
+ 0002:000030d7       $N00283                    300200d7     libnspr21.exp
+ 0002:000030e3       $N00284                    300200e3     libnspr21.exp
+ 0002:000030f5       $N00285                    300200f5     libnspr21.exp
+ 0002:000030ff       $N00286                    300200ff     libnspr21.exp
+ 0002:00003109       $N00287                    30020109     libnspr21.exp
+ 0002:00003115       $N00288                    30020115     libnspr21.exp
+ 0002:00003121       $N00289                    30020121     libnspr21.exp
+ 0002:0000312e       $N00290                    3002012e     libnspr21.exp
+ 0002:0000313b       $N00291                    3002013b     libnspr21.exp
+ 0002:0000314e       $N00292                    3002014e     libnspr21.exp
+ 0002:0000315b       $N00293                    3002015b     libnspr21.exp
+ 0002:00003173       $N00294                    30020173     libnspr21.exp
+ 0002:00003185       $N00295                    30020185     libnspr21.exp
+ 0002:00003193       $N00296                    30020193     libnspr21.exp
+ 0002:000031a4       $N00297                    300201a4     libnspr21.exp
+ 0002:000031b2       $N00298                    300201b2     libnspr21.exp
+ 0002:000031c7       $N00299                    300201c7     libnspr21.exp
+ 0002:000035bc       .idata$6                   300205bc     wsock32:WSOCK32.dll
+ 0002:000035d6       .idata$6                   300205d6     winmm:WINMM.dll
+ 0002:00003b8e       .idata$6                   30020b8e     kernel32:KERNEL32.dll
+ 0002:00003c12       .idata$6                   30020c12     vcruntime:VCRUNTIME140.dll
+ 0002:00003ea4       .idata$6                   30020ea4     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00003ec4       .idata$6                   30020ec4     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00003ee6       .idata$6                   30020ee6     ucrt:api-ms-win-crt-environment-l1-1-0.dll
+ 0002:00003f0c       .idata$6                   30020f0c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00003f2e       .idata$6                   30020f2e     ucrt:api-ms-win-crt-convert-l1-1-0.dll
+ 0002:00003f50       .idata$6                   30020f50     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00003f70       .idata$6                   30020f70     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:00003f90       .idata$6                   30020f90     ucrt:api-ms-win-crt-filesystem-l1-1-0.dll
+ 0002:00003fb6       .idata$6                   30020fb6     ucrt:api-ms-win-crt-utility-l1-1-0.dll
+ 0003:00000000       ?socketOptions@?1??_PR_MapOptionName@@9@9 30021000     prmapopt.obj
+ 0003:0000003c       ?socketLevels@?1??_PR_MapOptionName@@9@9 3002103c     prmapopt.obj
+ 0003:00000078       _pl_methods                30021078     prlayer.obj
+ 0003:000000f0       ?hex@?1??dosprintf@@9@9    300210f0     prprf.obj
+ 0003:000000f4       ?HEX@?1??dosprintf@@9@9    300210f4     prprf.obj
+ 0003:00000110       _ll_maxint                 30021110     prlong.obj
+ 0003:00000118       _ll_minint                 30021118     prlong.obj
+ 0003:00000120       _lastDayOfMonth            30021120     prtime.obj
+ 0003:00000188       _nDays                     30021188     prtime.obj
+ 0003:000001a0       _abbrevDays                300211a0     prtime.obj
+ 0003:000001bc       _days                      300211bc     prtime.obj
+ 0003:000001d8       _abbrevMonths              300211d8     prtime.obj
+ 0003:00000208       _months                    30021208     prtime.obj
+ 0003:000002b0       _tcpMethods                300212b0     prsocket.obj
+ 0003:00000328       _udpMethods                30021328     prsocket.obj
+ 0003:000003a0       ?warning@?1??PR_Select@@9@9 300213a0     prsocket.obj
+ 0003:000003a4       ?warning@?1??PR_Yield@@9@9 300213a4     prcthr.obj
+ 0003:000003b4       __nt_use_async             300213b4     ntio.obj
+ 0003:00000440       _mw_lock                   30021440     prmwait.obj
+ 0003:00000444       _mw_state                  30021444     prmwait.obj
+ 0003:00000448       _max_polling_interval      30021448     prmwait.obj
+ 0003:0000044c       _identity_cache            3002144c     prlayer.obj
+ 0003:0000045c       __pr_logLock               3002145c     prlog.obj
+ 0003:00000460       _logModules                30021460     prlog.obj
+ 0003:00000464       _logBuf                    30021464     prlog.obj
+ 0003:00000468       _logp                      30021468     prlog.obj
+ 0003:0000046c       _logEndp                   3002146c     prlog.obj
+ 0003:00000470       _logFile                   30021470     prlog.obj
+ 0003:00000474       _l10n_debug_init           30021474     prprf.obj
+ 0003:00000478       _l10n_debug                30021478     prprf.obj
+ 0003:0000047c       _hash_mask                 3002147c     prcmon.obj
+ 0003:00000480       _num_hash_buckets          30021480     prcmon.obj
+ 0003:00000484       _num_hash_buckets_log2     30021484     prcmon.obj
+ 0003:00000488       _hash_buckets              30021488     prcmon.obj
+ 0003:0000048c       _free_entries              3002148c     prcmon.obj
+ 0003:00000490       _num_free_entries          30021490     prcmon.obj
+ 0003:00000494       _expanding                 30021494     prcmon.obj
+ 0003:00000498       _pr_loadmap                30021498     prlink.obj
+ 0003:0000049c       _pr_exe_loadmap            3002149c     prlink.obj
+ 0003:000004a0       _pr_linker_lock            300214a0     prlink.obj
+ 0003:000004a4       __pr_currentLibPath        300214a4     prlink.obj
+ 0003:000004a8       _errStrBuf                 300214a8     prlink.obj
+ 0003:000004b0       _freelist                  300214b0     prdtoa.obj
+ 0003:000004f0       _freelist_lock             300214f0     prdtoa.obj
+ 0003:000004f4       _p5s                       300214f4     prdtoa.obj
+ 0003:000004f8       _p5s_lock                  300214f8     prdtoa.obj
+ 0003:000004fc       __pr_envLock               300214fc     prenv.obj
+ 0003:00000504       _mod_init                  30021504     prinit.obj
+ 0003:00000510       _ll_zero                   30021510     prlong.obj
+ 0003:00000520       _monitor                   30021520     prtime.obj
+ 0003:0000052c       __pr_tpd_highwater         3002152c     prtpd.obj
+ 0003:00000530       __pr_tpd_length            30021530     prtpd.obj
+ 0003:00000534       __pr_threadPrivateIndexLock 30021534     prtpd.obj
+ 0003:00000540       __pr_cpuID                 30021540     prucpu.obj
+ 0003:000005c0       __pr_completion_port       300215c0     ntio.obj
+ 0003:000005c4       __pr_recycle_lock          300215c4     ntio.obj
+ 0003:000005dc       __pr_recycle_tail          300215dc     ntio.obj
+ 0003:000005e0       __pr_recycle_array         300215e0     ntio.obj
+ 0003:00000de0       _pt_tq                     30021de0     ntio.obj
+ 0003:00000e04       _missing_completions       30021e04     ntio.obj
+ 0003:00000e08       _max_wait_loops            30021e08     ntio.obj
+ 0003:00000e28       ?__proc_attached@@3HA      30021e28     MSVCRT:dll_dllmain.obj
+ 0003:00000e48       ?is_initialized_as_dll@@3_NA 30021e48     MSVCRT:utility.obj
+ 0003:00000e49       ?module_local_atexit_table_initialized@@3_NA 30021e49     MSVCRT:utility.obj
+ 0003:00000e4c       ?module_local_atexit_table@@3U_onexit_table_t@@A 30021e4c     MSVCRT:utility.obj
+ 0003:00000e58       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 30021e58     MSVCRT:utility.obj
+ 0004:00000060       $R000000                   30022060     nspr.res
